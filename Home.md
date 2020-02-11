@@ -4,7 +4,7 @@ This page and its subpages will (hopefully within a reasonable time frame) be fi
 
 In the meantime take a look at [WeaponThread](https://github.com/sstixrud/WeaponThread) to get a general sense of how your files should be structured.
 
-To set up the initial structure of your future WeaponCore mod, we suggest downloading WeaponThread, and moving the entirety of the "Scripts" folder into your own mods Data folder. You can then delete most of the files excluding "Masterconfig.cs" "scripts" and one weapon configuration file that you will modify to suit your needs. (LargeGatlingTurret is pretty simple, as its just a modified keen gatling turret)
+To set up the initial structure of your future WeaponCore mod, we suggest downloading [WeaponThread](https://github.com/sstixrud/WeaponThread), and moving the entirety of the "Scripts" folder into your own mods Data folder. You can then delete most of the files excluding "Masterconfig.cs" "scripts" and one weapon configuration file that you will modify to suit your needs. (LargeGatlingTurret is pretty simple, as its just a modified keen gatling turret)
 
 Then, edit the configuration file, one of the first things to change is the "WeaponDefinition"
 
