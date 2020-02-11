@@ -1,1 +1,1 @@
-Work in progress
+* [Home](https://github.com/sstixrud/WeaponCore/wiki)
