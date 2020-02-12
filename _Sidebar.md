@@ -1,1 +1,1 @@
-* [Home](https://github.com/sstixrud/WeaponCore/wiki)
+* [Wiki Home](https://github.com/sstixrud/WeaponCore/wiki)
