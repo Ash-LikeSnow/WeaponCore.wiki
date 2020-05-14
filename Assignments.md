@@ -28,4 +28,4 @@ Assignments = new ModelAssignmentsDef
 
 If your weapon is static (not a turret,) set everything but `SubtypeId` to be "None" (case-sensitive)
 
-You can have multiple **MountPointDef**'s
+You can have multiple mount point definitions! [See here](https://github.com/sstixrud/WeaponThread/blob/master/Data/Scripts/WeaponThread/Gatling.cs#L14-L31)
