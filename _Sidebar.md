@@ -1,5 +1,5 @@
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
-* [Weapon Config /     Master Config](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Config-(and-MasterConfig.cs))
+* [Weapon Configuration / Master Config file](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Config-(and-MasterConfig.cs))
   * [Assignments](https://github.com/sstixrud/WeaponCore/wiki/Assignments)
   * Targeting
   * HardPoint
