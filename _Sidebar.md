@@ -1,6 +1,6 @@
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
 * [Configuration File](https://github.com/sstixrud/WeaponCore/wiki/Configuration-File)
-  * Assignments
+  * [Assignments](https://github.com/sstixrud/WeaponCore/wiki/Assignments)
   * Targeting
   * HardPoint
   * Ui
