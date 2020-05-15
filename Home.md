@@ -17,4 +17,6 @@ Mod Folder
     └── [SBC files]
 ```
 
-More specific information can be found in the sidebar!
+Note: everything except for `MasterConfig.cs` is *loosely named* - meaning they can be named whatever you want, for organizations sake.
+
+More specific information can be found in the sidebar.
