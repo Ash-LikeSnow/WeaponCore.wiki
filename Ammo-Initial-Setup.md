@@ -19,7 +19,7 @@
 
 ### **AmmoMagazine**
 
-- The Magazine Item The Ammo uses \ Consumes, when firing. 
+- The Magazine item the Ammo uses / consumes, when firing. 
 - If Set to "Energy", the weapon is considered an energy weapon.
 - While set to "Energy", this switches the "Weapon"s "Reload Time" into a Charge System.
 
@@ -38,7 +38,7 @@
 ### **EnergyCost**
 
 - This is a Modifier value, being used as a Multiplier. 
-- 1, means 1x the energy equation created from the Ammo's stats.
+- 1, means 1* the energy equation created from the Ammo's stats.
 - This math is `( ( EnergyCost * DefaultDamage ) * ShotsPerSecond ) * BarrelsPerShot ) * ShotsPerBarrel )`
   - Default Damage is your Damage Value without the Modifiers. 
   - Barrels Per Shot, Refers to the number of Active Barrels firing per shot, 
