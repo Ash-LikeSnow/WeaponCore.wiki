@@ -6,14 +6,14 @@ In the meantime take a look at [WeaponThread](https://github.com/sstixrud/Weapon
 
 ```
 Mod Folder
-└── data
+└── Data
     ├── Scripts/WeaponThread
-    │   ├── script
-    │   │   └──[slave files]
-    │   ├── AdvancedAnimation.cs
-    │   ├── AmmoTypes.cs
-    │   ├── Weapon.cs
-    │   ├── MasterConfig.cs
+    │           ├── script
+    │           │   └──[slave files]
+    │           ├── AdvancedAnimation.cs
+    │           ├── AmmoTypes.cs
+    │           ├── Weapon.cs
+    │           ├── MasterConfig.cs
     └── [SBC files]
 ```
 
