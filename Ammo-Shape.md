@@ -11,7 +11,7 @@
 ## Variable Descriptions
 
 ### **Shape**
-- The actual shape of the weapon as it hits. Options:
+- The actual shape of the projectile, tracer, or beam as it hits. Options:
   - LineShape
   - SphereShape
 
