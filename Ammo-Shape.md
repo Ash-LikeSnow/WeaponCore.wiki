@@ -18,3 +18,5 @@
 ### **Diameter**
 - For LineShape, it's the length of the line.
 - For SphereShape, its the diameter of the sphere.
+
+> 0 Diameter will default to 1
