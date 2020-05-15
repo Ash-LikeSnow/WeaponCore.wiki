@@ -1,10 +1,12 @@
-# Snippet
+## Snippet
 ```cs
 Ammos = new [] {
                 AmmoType1,
                 AmmoType2
             },
 ```
+
+## Description
 
 This block is where you tell the weapon what [ammo definitions](https://github.com/sstixrud/WeaponThread/blob/master/Data/Scripts/WeaponThread/AmmoTypes.cs#L17) you want it to be able to use.
 
