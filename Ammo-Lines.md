@@ -21,7 +21,7 @@
                         VisualFadeEnd = 420, 
 ```
 
-## Segmentation
+## Segmentation (Tracer sub-option)
 
 ```cs
                         Segmentation = new SegmentDef
