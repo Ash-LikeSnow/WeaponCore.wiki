@@ -1,5 +1,5 @@
 ## Snippet:
-```
+```cs
 Assignments = new ModelAssignmentsDef 
             {
                 MountPoints = new[] {
