@@ -13,7 +13,7 @@ Mod Folder
     │           ├── AdvancedAnimation.cs
     │           ├── AmmoTypes.cs
     │           ├── Weapon.cs
-    │           ├── MasterConfig.cs
+    │           └── MasterConfig.cs
     └── [SBC files]
 ```
 
