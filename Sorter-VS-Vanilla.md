@@ -11,6 +11,7 @@ It is, quite literally, just using the conveyor sorter as a block definition.
  * Multi-Turret compatibility! 
  * Custom subpart and empty names
  * Least impactful block that still has an inventory
+ * Harder to steal without WeaponCore present, crappy remakes are thus killed.
 
 ### Cons
 
