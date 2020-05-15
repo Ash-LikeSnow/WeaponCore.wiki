@@ -4,4 +4,17 @@ This page and its subpages will (hopefully within a reasonable time frame) be fi
 
 In the meantime take a look at [WeaponThread](https://github.com/sstixrud/WeaponThread) to get a general sense of how your files should be structured.
 
+```
+Mod Folder
+└── data
+    ├── Scripts/WeaponThread
+    │   ├── script
+    │   │   └──[slave files]
+    │   ├── AdvancedAnimation.cs
+    │   ├── AmmoTypes.cs
+    │   ├── Weapon.cs
+    │   ├── MasterConfig.cs
+    └── [SBC files]
+```
+
 More specific information can be found in the sidebar!
