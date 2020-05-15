@@ -13,6 +13,6 @@
   * [Audio](https://github.com/sstixrud/WeaponCore/wiki/Audio)
   * [Graphics](https://github.com/sstixrud/WeaponCore/wiki/Graphics)
   * [Ammos](https://github.com/sstixrud/WeaponCore/wiki/Ammos)
-* Ammo Config
-* [Animation Config](https://github.com/sstixrud/WeaponCore/wiki/Animation)
+* Ammo Configuration
+* [Animation Configuration](https://github.com/sstixrud/WeaponCore/wiki/Animation)
   * Work in progress
