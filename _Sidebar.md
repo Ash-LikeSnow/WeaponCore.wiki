@@ -1,4 +1,5 @@
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
+* [Sorter VS Vanilla](https://github.com/sstixrud/WeaponCore/Sorter-VS-Vanilla)
 * [Weapon Configuration / Master Config file](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Config-(and-MasterConfig.cs))
   * [Assignments (Sorter)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Sorter))
   * [Assignments (Vanilla)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Vanilla))
