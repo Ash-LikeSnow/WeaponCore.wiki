@@ -1,16 +1,16 @@
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
 * [Weapon Configuration / Master Config file](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Config-(and-MasterConfig.cs))
   * [Assignments](https://github.com/sstixrud/WeaponCore/wiki/Assignments)
-  * Targeting
-  * HardPoint
-  * Ui
-  * Ai
-  * Hardware
-  * Other
-  * Loading
-  * Audio
-  * Graphics
-  * Ammos
+  * [Targeting](https://github.com/sstixrud/WeaponCore/wiki/Targeting)
+  * [HardPoint](https://github.com/sstixrud/WeaponCore/wiki/HardPoint)
+  * [Ui](https://github.com/sstixrud/WeaponCore/wiki/Ui)
+  * [Ai](https://github.com/sstixrud/WeaponCore/wiki/Ai)
+  * [Hardware](https://github.com/sstixrud/WeaponCore/wiki/Hardware)
+  * [Other](https://github.com/sstixrud/WeaponCore/wiki/Other)
+  * [Loading](https://github.com/sstixrud/WeaponCore/wiki/Loading)
+  * [Audio](https://github.com/sstixrud/WeaponCore/wiki/Audio)
+  * [Graphics](https://github.com/sstixrud/WeaponCore/wiki/Graphics)
+  * [Ammos](https://github.com/sstixrud/WeaponCore/wiki/Ammos)
 * Ammo Config
 * [Animation Config](https://github.com/sstixrud/WeaponCore/wiki/Animation)
-  * Subpage
+  * Work in progress
