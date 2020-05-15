@@ -1,6 +1,7 @@
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
 * [Weapon Configuration / Master Config file](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Config-(and-MasterConfig.cs))
-  * [Assignments](https://github.com/sstixrud/WeaponCore/wiki/Assignments)
+  * [Assignments (Sorter)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Sorter))
+  * [Assignments (Vanilla)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Vanilla))
   * [Targeting](https://github.com/sstixrud/WeaponCore/wiki/Targeting)
   * [HardPoint](https://github.com/sstixrud/WeaponCore/wiki/HardPoint)
   * [Ui](https://github.com/sstixrud/WeaponCore/wiki/Ui)
