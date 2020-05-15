@@ -1,6 +1,6 @@
 ## Snippet
 ```cs
-            Targeting = new TargetingDef  
+         Targeting = new TargetingDef  
             {
                 Threats = new[] {
                     Grids,
