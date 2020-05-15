@@ -1,7 +1,7 @@
 ## Snippet
 
 ```cs
-Particles = new AmmoParticleDef
+                Particles = new AmmoParticleDef
                 {
                     Ammo = new ParticleDef
                     {
