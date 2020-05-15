@@ -61,7 +61,7 @@
 ```cs
                     OffsetEffect = new OffsetEffectDef
                     {
-                        MaxOffset = 0f,// 0 offset value disables this effect
+                        MaxOffset = 0f,
                         MinLength = 1,
                         MaxLength = 1,
                     },
