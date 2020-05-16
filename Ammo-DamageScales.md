@@ -9,7 +9,7 @@ This page will cover all of the damage scales.
 - 0.5f = half damage
 - 1 = 100% of available damage
 - 2 = 200% of available damage
-
+- You can have any float you want, 0.01f to 10000 and higher if you desire
 
 ***
 
