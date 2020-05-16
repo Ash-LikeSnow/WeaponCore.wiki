@@ -124,8 +124,10 @@ Large-Grid & Small-Grid, respond to their respective grid-sizes, and are indepen
 - Your options for the kind of damage you want to do to shields 
   - Kinetic
   - Energy
+  - Emp
   - Bypass
 - Note that Kinetic and Energy can be affected by a user's shield modulation.
+- EMP will progressively damage/disable the shield block directly
 
 ### BypassModifier
 - A percentage reduction of the ammo as it bypasses shields
