@@ -6,7 +6,7 @@ This page will cover all of the damage scales.
 
 - -1  = disabled
 - 0 = no damage
-- 0.5f = half damage (a
+- 0.5f = half damage
 - 1 = 100% of available damage
 - 2 = 200% of available damage
 
