@@ -11,5 +11,37 @@
                 Random = false,
                 RandomMin = 0,
                 RandomMax = 0,
-                Ski
+                SkipParent = false,
 ```
+
+## Variable Descriptions
+
+### **Ammos**
+- This is an array where you list each ammo you want in the pattern
+- You can have as many ammos as you want:
+```cs
+Ammos = new[] {
+    "YourAmmo1",
+    "YourAmmo2",
+    "YourAmmo3",
+    "YourAmmo4",
+},
+```
+
+### **Enable**
+- [True|False] Enables the pattern sector.
+
+### **TriggerChance**
+- [0-1 Float] The chance that the pattern will play.
+
+### **Random**
+- [True|False] On each fire, pick a random ammo.
+
+### **RandomMin**
+- Minimum number of ammos to randomly pick from
+
+### **RandomMax**
+- Maximum numbers of ammo to randomly pick from
+
+### **SkipParent**
+- [True|False] On fire, skip the ammo that the pattern originated from.
