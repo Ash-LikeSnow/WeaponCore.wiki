@@ -1,5 +1,7 @@
 ## Snippet
 
+> This is fucking insanity.
+
 ```cs
             Pattern = new AmmoPatternDef
             {
