@@ -1,6 +1,5 @@
 ## Snippet
 
-> This is fucking insanity.
 
 ```cs
             Pattern = new AmmoPatternDef
@@ -50,3 +49,5 @@ Ammos = new[] {
   - If false, it is included in the random ammo selection
 
 ![explanation](http://protogen.ga/p/rBl2JMZvX5.png)
+
+> This is fucking insanity.
