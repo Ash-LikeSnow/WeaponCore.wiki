@@ -1,3 +1,4 @@
+***
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
 * [Sorter VS Vanilla](https://github.com/sstixrud/WeaponCore/wiki/Sorter-VS-Vanilla)
 ***
@@ -35,3 +36,4 @@
   * [Rotation](https://github.com/sstixrud/WeaponCore/wiki/Rotation-Animation)
   * [Emissives](https://github.com/sstixrud/WeaponCore/wiki/Emissive-Animation)
   * [Particles](https://github.com/sstixrud/WeaponCore/wiki/Particle-Animation)
+***
