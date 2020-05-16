@@ -4,6 +4,8 @@ This page will cover all of the damage scales.
 
 ## Modifier Values Cheat Sheet
 
+Note that modifiers are CUMULATIVE!
+
 - -1  = disabled
 - 0 = no damage
 - 0.5f = half damage
