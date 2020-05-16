@@ -35,13 +35,16 @@ Ammos = new[] {
 - [0-1 Float] The chance that the pattern will play.
 
 ### **Random**
-- [True|False] On each fire, pick a random ammo.
+- [True|False] On each fire, pick a random ammo. (Overrides min and max)
 
 ### **RandomMin**
-- Minimum number of ammos to randomly pick from
+- (With random off) Minimum number of ammos to randomly pick from
 
 ### **RandomMax**
-- Maximum numbers of ammo to randomly pick from
+- (With random off) Maximum number of ammos to randomly pick from
 
 ### **SkipParent**
 - [True|False] On fire, skip the ammo that the pattern originated from.
+  - If false, it is included in the random ammo selection
+
+![explanation](http://protogen.ga/p/rBl2JMZvX5.png)
