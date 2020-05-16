@@ -4,7 +4,7 @@ This page will cover all of the damage scales.
 
 ## Modifier Values Cheat Sheet
 
-Note that modifiers are CUMULATIVE!
+Note that modifiers are CUMULATIVE as they stack!
 
 - -1  = disabled
 - 0 = no damage
