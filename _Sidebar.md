@@ -1,6 +1,6 @@
 ***
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
-* [Home Page](https://github.com/sstixrud/WeaponCore/wiki/Writing-good-issues)
+* [Writing good issues](https://github.com/sstixrud/WeaponCore/wiki/Writing-good-issues)
 * [Sorter VS Vanilla](https://github.com/sstixrud/WeaponCore/wiki/Sorter-VS-Vanilla)
 ***
 * [Weapon Configuration](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Config-(and-MasterConfig.cs))
