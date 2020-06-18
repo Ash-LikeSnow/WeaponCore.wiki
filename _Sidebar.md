@@ -1,5 +1,6 @@
 ***
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
+* [Before you post an issue](https://github.com/sstixrud/WeaponCore/wiki/Before-you-post-an-issue)
 * [Issue Posting Guidelines](https://github.com/sstixrud/WeaponCore/wiki/Issue-Posting-Guidelines)
 * [Sorter VS Vanilla](https://github.com/sstixrud/WeaponCore/wiki/Sorter-VS-Vanilla)
 ***
