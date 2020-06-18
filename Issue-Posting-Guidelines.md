@@ -1,6 +1,6 @@
-## This page will cover the do's and don'ts of writing issues.
+### This page will cover the do's and don'ts of writing issues.
 
-### Templates:
+## Templates:
 
 When you begin creating a [new issue](https://github.com/sstixrud/WeaponCore/issues/new/choose), you will be presented with the option of choosing a template:
 
@@ -12,7 +12,7 @@ The templates are inherently designed to instruct you into showing us exactly wh
 
 ***
 
-### Titles:
+## Titles:
 
 Far too often I see titles that are just '(Bug)'
 
@@ -26,7 +26,7 @@ Instead, leave a title that shortly describes the main problem with your issue:
 
 ***
 
-### Contents:
+## Contents:
 
 ![contents1](http://protogen.ga/p/w06R6m1FmR.png)
 
@@ -40,7 +40,7 @@ A semi-properly formatted issue would look like this:
 
 ***
 
-### Log files
+## Log files
 
 WeaponCore log files are found at the following location:
 
