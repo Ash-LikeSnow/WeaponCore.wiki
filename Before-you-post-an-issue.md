@@ -22,6 +22,8 @@
 
 ***
 
+## Creating your report
+
 If the above does not work then submit your issue at [this link](https://github.com/sstixrud/WeaponCore/issues/new/choose)
 
 In order to help address you issue I need to be able to replicate the issue myself. 
