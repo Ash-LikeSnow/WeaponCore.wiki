@@ -17,7 +17,54 @@
 		MaxTrajectoryTime = 0, 
 ```
 
-## Smart Guidance
+### Guidance
+ * **None**: No guidance.
+ * **Smart**: Homing projectile.
+ * **Remote**: Unimplemented.
+ * **TravelTo**: If the player is tracking a target manually, fly towards that target, otherwise fly until MaxTrajectory is reached.
+ * **DetectFixed**: Enables mine functionality, this one spawns and stays in a position.
+ * **DetectSmart**: Enables mine functionality, this one will home in on targets.
+ * **DetectTravelTo**: Enables mine functionality, this one will fly to a point and then become a fixed mine.
+
+### TargetLossDegree
+ * Treat this like a cone where your projectile can see, if the target goes outside this cone, the projectile will lose the target.
+   * 0 value disables this option
+
+### TargetLossTime
+ * Amount of active ticks the projectile is allowed to not have a target.
+   * 0 value disables this option
+
+### MaxLifeTime
+ * Amount of active ticks the projectile is allowed to exist for, will be removed when time is reached.
+
+### AccelPerSec
+ * Starting speed, and how much it should accelerate per second until DesiredSpeed is reached.
+
+### DesiredSpeed
+ * Max possible speed of the projectile.
+
+### MaxTrajectory
+ * Maximum flight range of the projectile
+
+### FieldTime
+ * A value in seconds, that causes the projectile to come to rest, spawn a field and remain for a time
+   * 0 value disables this option
+
+### GravityMultiplier
+ * Influences the trajectory of the projectile downwards based on the amount of gravity present
+   * 0 value disables this option
+
+### SpeedVariance
+ * Random subtraction from DesiredSpeed within the range specified.
+
+### RangeVariance
+ * Random subtraction from MaxTrajectory within the range specified.
+
+### MaxTrajectoryTime
+ * How long the weapon must fire before it reaches MaxTrajectory.
+    * not sure why this option is a thing (wizard)
+
+# Smart Guidance
 
 ```cs
                 Smarts = new SmartsDef
@@ -32,15 +79,64 @@
                 },
 ```
 
-## Mines
+### Inaccuracy
+ * 0 is perfect, hit accuracy will be a random number of meters between 0 and this value.
+   * 0 value disables this option.
+
+### Aggressiveness
+ * Controls how responsive tracking is.
+
+### MaxLateralThrust
+ * Controls how sharply the trajectile may turn.
+
+### TrackingDelay
+ * How far the projectile must travel before tracking can begin.
+   * Measured in Shape diameter units traveled.
+
+### MaxChaseTime
+ * How much time the projectile can spend tracking and following a target.
+   * Measured in game ticks.
+
+### OverideTarget
+ * When set to true, the ammo picks its own target, does not use the target determined by the weapon itself.
+
+### MaxTargets 
+ * Number of targets allowed before despawning.
+   * 0 value makes this option unlimited.
+
+### NoTargetExpire 
+ * Allows the projectile to expire without ever having a target after exceeding TargetLossTime when spawned.
+
+### Roam
+ * The projectile will roam the current area after target loss.
+
+
+# Mines
 
 ```cs
                 Mines = new MinesDef
                 {
                     DetectRadius = 200,
                     DeCloakRadius = 100,
-                    FieldTime = 1800,
+                    FieldTime = 0,
                     Cloak = false,
                     Persist = false,
                 },
 ```
+
+### DetectRadius
+ * Spherical detection radius in meters, mine will trigger if a grid passes into this radius.
+
+### DeCloakRadius
+ * How close a grid/player has to be to the mine before it will become visible
+   * Dependent on cloak
+
+### FieldTime
+ * A value in seconds, that causes the mine to spawn a field and remain for a time.
+   * 0 value disables this option
+
+### Cloak
+ * The mine will become invisible once active
+
+### Persist
+ * The mine will remain in place after world reload, or game load.  If this is false. This mine will despawn upon reload, and won't exist after a save is loaded
