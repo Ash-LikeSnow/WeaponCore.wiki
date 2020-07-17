@@ -3,7 +3,6 @@
 ```cs
                 Lines = new LineDef
                 {
-                    TracerMaterial = "WeaponLaser",
                     ColorVariance = Random(start: 0.75f, end: 2f), 
                     WidthVariance = Random(start: 0f, end: 0f), 
 ```
@@ -15,10 +14,14 @@
                     {
                         Enable = true,
                         Length = 1f,
-                        Width = .75f,
-                        Color = Color(red: 38.25f, green: 12.5f, blue: 101f, alpha: 1),
-			VisualFadeStart = 300, 
-                        VisualFadeEnd = 420, 
+                        Width = 0.4f,
+                        Color = Color(red: 1, green: 1, blue: 1, alpha: 1),
+                        VisualFadeStart = 0, 
+                        VisualFadeEnd = 0, 
+                        Textures = new[] {
+                            "WeaponLaser",
+                        },
+                        TextureMode = Normal,
 ```
 
 ## Segmentation (Tracer sub-option)
@@ -26,14 +29,19 @@
 ```cs
                         Segmentation = new SegmentDef
                         {
-                            Material = "WeaponLaser",
-                            SegmentLength = 5f,
-                            SegmentGap = 3f,
-                            Speed = 15f,
-                            Color = Color(red: 57.375f, green: 18.75f, blue: 151.5f, alpha: 1),
+                            Enable = true, 
+                            Textures = new[] {
+                                "SegmentTexture1",
+                                "SegmentTexture2",
+                                "etc",
+                            },
+                            SegmentLength = 30f, 
+                            SegmentGap = 0f, 
+                            Speed = 150f, 
+                            Color = Color(red: 1, green: 1, blue: 1, alpha: 1),
                             WidthMultiplier = 1f,
                             Reverse = false,
-                            UseLineVariance = false,
+                            UseLineVariance = true,
                             WidthVariance = Random(start: 0f, end: 0f),
                             ColorVariance = Random(start: 0f, end: 0f)
                         }
@@ -46,9 +54,12 @@
                     Trail = new TrailDef
                     {
                         Enable = false,
-                        Material = "WeaponLaser",
-                        DecayTime = 20,
-                        Color = Color(red: 153f, green: 50f, blue: 204f, alpha: 1),
+                        Textures = new[] {
+                            "WeaponLaser",
+                        },
+                        TextureMode = Normal,
+                        DecayTime = 128,
+                        Color = Color(red: 0, green: 0, blue: 1, alpha: 1),
                         Back = false,
                         CustomWidth = 0,
                         UseWidthVariance = false,
