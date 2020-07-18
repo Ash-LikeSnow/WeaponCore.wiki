@@ -50,8 +50,8 @@
 
 *Unsure if these still work due to Keen's recent change to exclusively CPU particles, and some "other" changes*
 
-### Loop
- * Enables particle looping.
+### ! Loop
+ * DEPRECATED - DO NOT USE
 
 ### Restart
  * Should the particle fully restart if called again.
