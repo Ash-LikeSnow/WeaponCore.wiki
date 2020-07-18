@@ -1,6 +1,6 @@
 ## Snippet:
 ```cs
-Assignments = new ModelAssignmentsDef 
+            Assignments = new ModelAssignmentsDef 
             {
                 MountPoints = new[] {
                     new MountPointDef {
@@ -9,11 +9,14 @@ Assignments = new ModelAssignmentsDef
                         MuzzlePartId = "",
                         AzimuthPartId = "",
                         ElevationPartId = "",
+                        DurabilityMod = 1f,
+                        IconName = ""
                     },
                 },
                 Barrels = new [] {
                     "muzzle_barrel_001",
                     "muzzle_barrel_002",
+                    "etc"
                 },
             },
 ```
@@ -28,6 +31,10 @@ Assignments = new ModelAssignmentsDef
 **AzimuthPartId** - The subpart on your model that rotates left and right
 
 **ElevationPartId** - The subpart on your model that rotates up and down
+
+**DurabilityMod** - Durability modifier for subpart sections of a weapon
+
+**IconName** - a dds icon, unsure of use at time of writing
 
 *Note: you can exclude the `subpart_` tag from any entries (`subpart_my_object` would just be `my_object`)*
 
