@@ -1,4 +1,4 @@
-## Snippet
+# Snippet
 
 ```cs
                 Particles = new AmmoParticleDef
@@ -37,3 +37,7 @@
                     },
                 },
 ```
+
+# Ammo Particle Effect
+
+### Name
