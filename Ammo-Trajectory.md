@@ -85,9 +85,11 @@
 
 ### Aggressiveness
  * Controls how responsive tracking is.
+    * Should not be more than 2
 
 ### MaxLateralThrust
  * Controls how sharply the trajectile may turn.
+    * Should not be more than 1
 
 ### TrackingDelay
  * How far the projectile must travel before tracking can begin.
