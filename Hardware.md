@@ -13,7 +13,8 @@
                     Offset = Vector(x: 0, y: 0, z: 0),
                 },
 ```
-## All of the numbers are in degrees, rates in degrees per second
+
+### All of the numbers are in degrees, rates in degrees per second
 
 ## A lot of these shouldnt need specific explanations, so here are the ones that might not be clear:
 
