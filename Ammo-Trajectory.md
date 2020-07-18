@@ -21,7 +21,7 @@
  * **None**: No guidance.
  * **Smart**: Homing projectile.
  * **Remote**: Unimplemented.
- * **TravelTo**: If the player is tracking a target manually, fly towards that target, otherwise fly until MaxTrajectory is reached.
+ * **TravelTo**: If the weapon has a target, fly towards that target, otherwise fly until MaxTrajectory is reached.
  * **DetectFixed**: Enables mine functionality, this one spawns and stays in a position.
  * **DetectSmart**: Enables mine functionality, this one will home in on targets.
  * **DetectTravelTo**: Enables mine functionality, this one will fly to a point and then become a fixed mine.
@@ -47,7 +47,7 @@
  * Maximum flight range of the projectile
 
 ### FieldTime
- * A value in seconds, that causes the projectile to come to rest, spawn a field and remain for a time
+ * A value in ticks, that causes the projectile to come to rest, spawn a field and remain for a time
    * 0 value disables this option
 
 ### GravityMultiplier
@@ -62,7 +62,7 @@
 
 ### MaxTrajectoryTime
  * How long the weapon must fire before it reaches MaxTrajectory.
-    * not sure why this option is a thing (wizard)
+    * This is most useful for long beam weapons, as the beam will start with no length and then take the specified amount of time to reach the end, instead of immediately being full length on fire
 
 # Smart Guidance
 
@@ -132,7 +132,7 @@
    * Dependent on cloak
 
 ### FieldTime
- * A value in seconds, that causes the mine to spawn a field and remain for a time.
+ * A value in ticks, that causes the mine to spawn a field and remain for a time.
    * 0 value disables this option
 
 ### Cloak
