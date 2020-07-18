@@ -1,24 +1,24 @@
-## Snippet
+# Graphics - Particles to make your weapon look cool!
 
 ```cs
                 Graphics = new HardPointParticleDef {
 
                     Barrel1 = new ParticleDef {
                         Name = "", 
-                        Color = Color(red: 255, green: 255, blue: 255, alpha: 1),
+                        Color = Color(red: 0, green: 0, blue: 0, alpha: 1),
                         Offset = Vector(x: 0, y: -1, z: 0),
 
                         Extras = new ParticleOptionDef {
                             Loop = false,
                             Restart = false,
-                            MaxDistance = 150,
+                            MaxDistance = 50,
                             MaxDuration = 6,
                             Scale = 1f,
                         },
                     },
                     Barrel2 = new ParticleDef {
                         Name = "",
-                        Color = Color(red: 255, green: 255, blue: 255, alpha: 1),
+                        Color = Color(red: 0, green: 0, blue: 0, alpha: 1),
                         Offset = Vector(x: 0, y: -1, z: 0),
 
                         Extras = new ParticleOptionDef {
@@ -32,3 +32,35 @@
                 },
             },
 ```
+
+## Main:
+
+### Name
+ * Name of the particle you want played, for instance: `Smoke_LargeGunShot` or `Muzzle_Flash_Large` or `BlockDestroyedExplosion_Tiny`.
+
+### Color
+ * RGBA value for the tracer effect, the RGB values are unlimited, and the higher the value, the higher the emisssivity / bloom is.
+
+### Offset
+ * XYZ offset value for where the particle should be spawned, offset from the center of the muzzle empty.
+
+***
+
+## Extras:
+
+*Unsure if these still work due to Keen's recent change to exclusively CPU particles, and some "other" changes*
+
+### Loop
+ * Enables particle looping.
+
+### Restart
+ * Should the particle fully restart if called again.
+
+### MaxDistance
+ * How far away the player can be until the particle stops rendering
+
+### MaxDuration
+ * How long in ticks the particle should last for.
+
+### Scale
+ * Scale of the particle, 1 is normal sized.
