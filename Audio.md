@@ -13,25 +13,25 @@
 ```
 
 ### PreFiringSound 
- * To be populated
+ * Sound to be played in DelayUntilFire period.
 
 ### FiringSound 
- * To be populated
+ * Sound to be played upon firing
 
 ### FiringSoundPerShot 
- * To be populated
+ * Create a sound effect for each shot
 
 ### ReloadSound 
- * To be populated
+ * Sound to be played during reload time
 
 ### NoAmmoSound
- * To be populated
+ * Sound to be played when out of ammo
 
 ### HardPointRotationSound
- * To be populated
+ * Turret rotation sounds
 
 ### BarrelRotationSound
- * To be populated
+ * Barrel spinning sound
 
 ### FireSoundEndDelay
- * To be populated
+ * Delays stopping the FiringSound by x ticks after Firing event ends
