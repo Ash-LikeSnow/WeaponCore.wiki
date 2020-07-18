@@ -31,9 +31,9 @@ After that is the first part of the file that you will edit, to make it unique:
 
 - `KR_SuperLaserBlaster`
 
-- `HS_MissileLauncher`
+- `HS_MissileLauncher`  
 
-*Tip: name the config file the same as your unique weapon name, to keep things clean*
+*Tip: name your weapon file the same as YourUniqueWeaponName, to keep things clean*
 
 # Masterconfig.cs File
 
@@ -49,10 +49,29 @@ namespace WeaponThread
             // Enable your config files using the follow syntax, don't include the ".cs" extension:
             // ConfigFiles(Your1stConfigFile, Your2ndConfigFile, Your3rdConfigFile);
 
-            ConfigFiles(Gatling);
+            ConfigFiles(YourUniqueWeaponName);
         }
     }
 }
 ```
 
 Very straightforward, and if you followed that tip above, you should simply have`ConfigFiles(YourUniqueWeaponName)` - since YourUniqueWeaponName is the definition and the file name, causing no issues.
+
+***
+
+# Getting Started
+
+With all that out of the way, you can look to the sidebar for more specific help, or pick one of the links below
+
+  * [Assignments (Sorter)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Sorter))
+  * [Assignments (Vanilla)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Vanilla))
+  * [Targeting](https://github.com/sstixrud/WeaponCore/wiki/Targeting)
+  * [HardPoint](https://github.com/sstixrud/WeaponCore/wiki/HardPoint)
+    * [Ui](https://github.com/sstixrud/WeaponCore/wiki/Ui)
+    * [Ai](https://github.com/sstixrud/WeaponCore/wiki/Ai)
+    * [Hardware](https://github.com/sstixrud/WeaponCore/wiki/Hardware)
+    * [Other](https://github.com/sstixrud/WeaponCore/wiki/Other)
+    * [Loading](https://github.com/sstixrud/WeaponCore/wiki/Loading)
+    * [Audio](https://github.com/sstixrud/WeaponCore/wiki/Audio)
+    * [Graphics](https://github.com/sstixrud/WeaponCore/wiki/Graphics)
+  * [Ammos](https://github.com/sstixrud/WeaponCore/wiki/Ammos)
