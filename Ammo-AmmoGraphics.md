@@ -6,6 +6,7 @@
                 ShieldHitDraw = true,
 ```
 
+
 ### ModelName
  * Model path for your projectile
 
@@ -14,6 +15,8 @@
 
 ### ShieldHitDraw
  * On shield hit (with DefenseShields) - should the shot cause the shield hit effect.
+
+***
 
 # Particles
 
