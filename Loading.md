@@ -60,13 +60,13 @@
  *  Progressively lower rate of fire after 80% of heat threshold (80% of max heat)
 
 ### ShotsInBurst
- * `waiting for clarification`
+ * How many shots are in your magazine
 
 ### DelayAfterBurst
  * How long in ticks should the weapon wait before it can fire again
 
 ### FireFullBurst
- * `waiting for clarification`
+ * Tells the weapon to always empty the magazine completely, if told to fire.
 
 ### GiveUpAfterBurst
- * `waiting for clarification`
+ * Switch targets after burst completion
