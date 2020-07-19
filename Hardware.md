@@ -19,10 +19,10 @@
 ## A lot of these shouldnt need specific explanations, so here are the ones that might not be clear:
 
 ### FixedOffset
- * to be populated
+ * unknown
 
 ### InventorySize
- * to be populated
+ * Modifies weapon cargo capacity, probably in litres.
 
 ### Offset
- * to be populated
+ * lets you offset the turret subparts by an XYZ amount.
