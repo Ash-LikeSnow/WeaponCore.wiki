@@ -1,1 +1,1 @@
-This wiki was written by [Wizard Lizard](https://github.com/TheWizardLizard)
+This wiki was written by [Wizard Lizard](https://github.com/TheWizardLizard) - [Buy me a coffee?](https://ko-fi.com/atlastheproto) | Or give your money to [DarkStar!](https://www.patreon.com/user?u=14228932)
