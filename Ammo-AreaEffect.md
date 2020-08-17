@@ -40,12 +40,17 @@
   - Field Effect, Damage Value is converted to Severity, interacts & dampens Gyro power & Thrust ability. 
 - **DotField**
   - Damage-Over-Time Field, Damage is applied via the Pulse System, to grids & projectiles within the Field.
+- **PushField**
+  - Reverse tractor effect, pushes away from the center of the field, AreaEffectDamage is force.
+- **PushField**
+  - Tractor effect, pulls towards the center of the field, AreaEffectDamage is force.
+
 
 ## AreaEffectDamage
 - This is the BaseDamage Value , used for the AreaEffect 
-  - If it is 0, it will use the original BaseDamage Value', after Said BaseDamage has depleted the block the projectile first hits.
-  - This means, it will use the remaining Value.
-- When you set this Value above 0, It will instead use the Given Value independently of the BaseDamage Value's Remaining Points.
+  - If it is 0, it will use the original BaseDamage Value', after the aforementioned BaseDamage has depleted the block the projectile first hits.
+  - This means, it will use the remaining overflow damage from the ammo's BaseDamage.
+- When you set this Value above 0, It will instead use that value independently of the BaseDamage remaining damage potential.
 
 ***
 ## Explosions
