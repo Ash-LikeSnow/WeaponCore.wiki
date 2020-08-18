@@ -48,7 +48,7 @@
 
 ## AreaEffectDamage
 - This is the BaseDamage Value , used for the AreaEffect 
-  - If it is 0, it will use the original BaseDamage Value', after the aforementioned BaseDamage has depleted the block the projectile first hits.
+  - If it is 0, it will use the original BaseDamage value, after the aforementioned BaseDamage has depleted the block the projectile hits first.
   - This means, it will use the remaining overflow damage from the ammo's BaseDamage.
 - When you set this Value above 0, It will instead use that value independently of the BaseDamage remaining damage potential.
 
