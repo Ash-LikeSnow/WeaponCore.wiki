@@ -14,15 +14,8 @@ The templates are inherently designed to instruct you into showing us exactly wh
 
 # Titles:
 
-Far too often I see titles that are just '(Bug)'
+Please leave a title that shortly describes the main problem with your issue
 
-![title1](http://protogen.ga/p/G6rNqKaEy1.png)
-
-This is not meant to be the entire title, but just a label, if you forget to title your issue, it will be lower priority due to lack of information
-
-Instead, leave a title that shortly describes the main problem with your issue:
-
-![title2](http://protogen.ga/p/IDU61JTmYo.png)
 
 ***
 
@@ -48,8 +41,8 @@ WeaponCore log files are found at the following location:
 
 It may look like this:
 
-![logs1](http://protogen.ga/p/RnakgF2PAo.png)
+![logs1](http://protogen.ga/p/2Z8E9uSQZs.png)
 
-In this case it is often best to use an archiving application to zip up the file, and link it in the logs section of your issue
+It is often best to use an archiving application to zip up the file (1918681825.sbm_WeaponCore), and link it in the logs section of your issue
 
 Log file with date stamps on the filenames are saved for safety, so that you dont accidentally overwrite them if you start a game after WeaponCore causes a crash, or otherwise.
