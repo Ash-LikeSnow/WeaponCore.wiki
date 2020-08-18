@@ -42,7 +42,7 @@
   - Damage-Over-Time Field, Damage is applied via the Pulse System, to grids & projectiles within the Field.
 - **PushField**
   - Reverse tractor effect, pushes away from the center of the field, AreaEffectDamage is force.
-- **PushField**
+- **PullField**
   - Tractor effect, pulls towards the center of the field, AreaEffectDamage is force.
 
 
