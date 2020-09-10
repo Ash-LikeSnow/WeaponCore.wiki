@@ -13,8 +13,8 @@
                         {
                             Loop = true,
                             Restart = false,
-                            MaxDistance = 5000,
-                            MaxDuration = 1,
+                            MaxDistance = 5000, // does not work
+                            MaxDuration = 1, // does not work
                             Scale = 1,
                         },
                     },
@@ -29,8 +29,8 @@
                         {
                             Loop = false,
                             Restart = true,
-                            MaxDistance = 5000,
-                            MaxDuration = 1,
+                            MaxDistance = 5000, // does not work
+                            MaxDuration = 1, // does not work
                             Scale = 5,
                             HitPlayChance = 0.3f,
                         },
