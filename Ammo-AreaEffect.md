@@ -30,7 +30,7 @@
 - **EnergySinkField**
   - Field Effect, damage converted to Energy Units, removes energy of Grids inside Field.
 - **AnchorField**
-  - Field Effect, damage converted to Thruster-Force units, Applies Force to Grids inside Field, towards Field Center.
+  - Field Effect, disables thrust inside field.
 - **EmpField**
   - Field Effect, Damage Value is used in Non-Traditional Way, "Damage" is now checked against Affected Block HP, once Block HP is depleted, EMP Effects are triggered.
 - **OffenseField**
