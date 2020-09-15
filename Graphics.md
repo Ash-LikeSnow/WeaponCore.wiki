@@ -50,7 +50,7 @@
 
 *Unsure if these still work due to Keen's recent change to exclusively CPU particles, and some "other" changes*
 
-### ! Loop
+### [!] Loop
  * DEPRECATED - DO NOT USE
 
 ### Restart
@@ -59,7 +59,7 @@
 ### MaxDistance
  * How far away the player can be until the particle stops rendering
 
-### MaxDuration
+### [!] MaxDuration
  * DEPRECATED - DO NOT USE
 
 ### Scale
