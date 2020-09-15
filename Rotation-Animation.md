@@ -7,7 +7,7 @@ LinearPoints = new[]
 ```
 breaks rotation
 
-
+***
 
 The following:
 ```cs
