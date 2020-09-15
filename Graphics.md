@@ -9,10 +9,10 @@
                         Offset = Vector(x: 0, y: -1, z: 0),
 
                         Extras = new ParticleOptionDef {
-                            Loop = false,
+                            Loop = false, //DEPRECATED DO NOT USE
                             Restart = false,
                             MaxDistance = 50,
-                            MaxDuration = 6,
+                            MaxDuration = 6, //DEPRECATED DO NOT USE
                             Scale = 1f,
                         },
                     },
@@ -22,10 +22,10 @@
                         Offset = Vector(x: 0, y: -1, z: 0),
 
                         Extras = new ParticleOptionDef {
-                            Loop = false,
+                            Loop = false, //DEPRECATED DO NOT USE
                             Restart = false,
                             MaxDistance = 150,
-                            MaxDuration = 6,
+                            MaxDuration = 6, //DEPRECATED DO NOT USE
                             Scale = 1f,
                         },
                     },
@@ -60,7 +60,7 @@
  * How far away the player can be until the particle stops rendering
 
 ### MaxDuration
- * How long in ticks the particle should last for.
+ * DEPRECATED - DO NOT USE
 
 ### Scale
  * Scale of the particle, 1 is normal sized.
