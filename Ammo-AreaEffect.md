@@ -18,30 +18,42 @@
 ### AreaEffect
 - **Disabled**
   - No AOE effect will be created by this projectile. 
+
 - **Explosive** 
   - Standard Area-of-Effect damage, has natural damage-falloff from explosion Center.
+
 - **Radiant** 
   - Area-of-Effect damage, without damage-falloff.
+
 - **AntiSmart** 
   - Anti-Missile/Anti-Projectile Field, replaces the tracked targets of any homing projectile to field center. 
   - Damage converted to effectiveness.
+
 - **JumpNullField**
   - Field effect, damage converted to Degree. Disables jump systems of grids inside field.
+
 - **EnergySinkField**
   - Field Effect, damage converted to Energy Units, removes energy of Grids inside Field.
+
 - **AnchorField**
   - Field Effect, disables thrust inside field.
+
 - **EmpField**
   - Field Effect, Damage Value is used in Non-Traditional Way, "Damage" is now checked against Affected Block HP, once Block HP is depleted, EMP Effects are triggered.
+
 - **OffenseField**
   - Field Effect, Damage Value is used for Severity of Effects. Effect is chosen at random from Pool, Pool includes Block Shutdown, Ownership Transfer, Setting Scramble.
-  - Akin to EMP, Block HP must be "Depleted" by Effect Damage, before Effecs occur.
+  - Akin to EMP, Block HP must be "Depleted" by Effect Damage, before effects occur.
+
 - **NavField**
   - Field Effect, Damage Value is converted to Severity, interacts & dampens Gyro power & Thrust ability. 
+
 - **DotField**
   - Damage-Over-Time Field, Damage is applied via the Pulse System, to grids & projectiles within the Field.
+
 - **PushField**
   - Reverse tractor effect, pushes away from the center of the field, AreaEffectDamage is force.
+
 - **PullField**
   - Tractor effect, pulls towards the center of the field, AreaEffectDamage is force.
 
