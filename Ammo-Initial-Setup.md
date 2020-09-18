@@ -31,7 +31,7 @@
 
 ### **HybridRound**
 
-- This enables or disables, the "EnergyCost" variable. 
+- This enables or disables, the "EnergyCost" variable if the ammo fired is an actual physical ammo.
 - When Hybrid is 'True', the Ammunition when fired, takes both the "AmmoMagazine" and the energy drain rating.
 
 
@@ -47,28 +47,28 @@
 
 ### **BaseDamage**
 
-- This is your Ammunition's Damage before Modifiers. 
-- To give a Baseline, A Steel Plate is 100. So BaseDamage of 100, would kill 1 Steel plate before modifiers.
+- This is your ammunition's damage before modifiers. 
+- To give a baseline, A Steel Plate is 100. So BaseDamage of 100, would do 1 Steel plate worth of integrity damage before modifiers.
  
 
 ### **Mass**
 
-- This is the Impulse, or Velocity applied onto your target, when the ammunition hits.
-- At 100, this is a force of 100 units applied onto them; This is enough to hit max speed on an engineer without dampeners-on.
+- This is the impulse, or velocity applied onto your target, when the ammunition hits.
+- At 100, this is a force of 100 units applied onto them; This is enough to hit max speed on an player without dampeners on.
 
 
 ### **Health**
 
 - If this is above 0, it allows your Ammunition to be targeted by Weapons.
-- When Above 0, this is how much Damage your Ammunition can take from other Weapons, before dying, exploding, or similar.
+- When above 0, this is how much damage your projectile can take from other weapons, before dying, exploding, or similar.
 
 ### **BackKickForce**
 
-- This is the force, applied onto the Parent Grid, when the Ammunition is fired.
-- At 100, this is enough to hit max speed, without dampeners on an Engineer.
+- This is the reactionary force applied onto the Parent Grid when the ammunition is fired.
+
 
 ### **HardPointUsable**
 
-- If False, prevents Players from switching to, or seeing this Ammunition as an option in a weapon.
-- If true, this allows players to see & select this ammunition as an option in supported weapons.
-- This value should be false, when using it for "Shrapnel" Effects.
+- If False, prevents players from cycling to, or seeing this ammunition as an option in a weapon.
+- If true, this allows players to see & cycle to this ammunition as an option in supported weapons.
+- This value should be false, when using it for "Shrapnel" or "Pattern" effects.
