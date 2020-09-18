@@ -125,13 +125,13 @@
  * Time in ticks that the EWAR Field is active
 
 ### StackDuration
- *
+ * Adds duration to remaining duration each EWAR pulse hit (citation needed)
 
 ### Depletable
  * 
 
 ### MaxStacks
- * 
+ * Maximum amount of times that duration can get stacked
 
 ### TriggerRange
- * 
+ * Activates field effect once target is this range away from the projectile (citation needed)
