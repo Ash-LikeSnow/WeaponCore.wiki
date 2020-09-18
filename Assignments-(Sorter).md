@@ -24,7 +24,7 @@
 
 **SubtypeId** - The SubTypeID you set in your block's `Cubeblock.sbc` file
 
-**!AimPartId** - THIS IS ESSENTIALLY OBSOLETE, SET TO "None"
+**! AimPartId** - THIS IS ESSENTIALLY OBSOLETE, SET TO "None"
 
 **MuzzlePartId** - The subpart, if present, that contains all of your muzzle empties
 
