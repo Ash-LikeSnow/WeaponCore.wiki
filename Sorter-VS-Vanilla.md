@@ -15,8 +15,7 @@ It is, quite literally, just using the conveyor sorter as a block definition.
 
 ### Cons
 
- * No camera support yet
- * yeah thats really it
+ * No camera-based manual control support yet
 
 # SBC Setup
 
