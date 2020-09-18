@@ -19,10 +19,10 @@
 ## A lot of these shouldnt need specific explanations, so here are the ones that might not be clear:
 
 ### FixedOffset
- * Awaiting explanation
+ * Use if the weapon is static
 
 ### InventorySize
  * Modifies weapon cargo capacity, probably in litres.
 
 ### Offset
- * Lets you offset the turret subparts by an XYZ amount.
+ * Offsets the aim-path calculation from the center of the turret by an XYZ amount
