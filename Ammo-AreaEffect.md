@@ -78,6 +78,7 @@
                 },
 ```
 
+ * Most of this is hopefully self explanatory, it's mostly visual.
 
 
 ***
@@ -93,6 +94,17 @@
                 },
 ```
 
+### DetonateOnEnd
+ * Should the ammo detonate (as if its hit a target) at the end of its MaxTrajectory
+
+### ArmOnlyOnHit 
+ * Should the ammo only truly detonate when a valid hit is registered (not being shot down)
+
+### DetonationDamage
+ * Amount of damage the detonation effect should do to blocks around it
+
+### DetonationRadius
+ * Effective damage radius in meters of the detonation effect
 
 
 ***
@@ -108,3 +120,18 @@
                     TriggerRange = 5f,
                 },
 ```
+
+### Duration
+ * Time in ticks that the EWAR Field is active
+
+### StackDuration
+ *
+
+### Depletable
+ * 
+
+### MaxStacks
+ * 
+
+### TriggerRange
+ * 
