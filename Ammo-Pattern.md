@@ -30,13 +30,13 @@ Ammos = new[] {
 ```
 
 ### **Enable**
-- [True|False] Enables the pattern sector.
+- Enables the pattern sector.
 
 ### **TriggerChance**
-- [0-1 Float] The chance that the pattern will play.
+- The chance that the pattern will play. [0 to 1, and any floating point number in-between]
 
 ### **Random**
-- [True|False] On each fire, pick a random ammo. (Overrides min and max completely)
+- On each fire, pick a random ammo. (Overrides min and max completely)
 
 ### **RandomMin** and **RandomMax**
 - (With random off) This is the RANGE of ammos that is available to the random ammo picker.
@@ -49,5 +49,3 @@ Ammos = new[] {
 ![explanation](http://protogen.ga/p/rBl2JMZvX5.png)
 
 ![other explanation](http://protogen.ga/p/r1gspnJw06.png)
-
-> This is utter insanity.
