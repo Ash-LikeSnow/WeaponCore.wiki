@@ -1,4 +1,4 @@
-# Welcome to the WeaponCore Wiki! - Nearly finished!
+# Welcome to the WeaponCore Modder Wiki! - Nearly finished!
 This page and its subpages will (hopefully within a reasonable time frame) be filled with general information to help Modders out!
 
 In the meantime take a look at [WeaponThread](https://github.com/sstixrud/WeaponThread) to get a general sense of how your files should be structured.
