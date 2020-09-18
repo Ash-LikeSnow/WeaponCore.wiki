@@ -48,4 +48,4 @@ This array is where you list all of the available barrel empties you expect the 
 
    * This tells the weapon that empties like barrels are on the main model (not a subpart) and that it shouldnt be looking for other subparts.
 
- * You can have multiple mount point definitions! [See here](https://github.com/sstixrud/WeaponThread/blob/master/Data/Scripts/WeaponThread/Gatling.cs#L17-L35)
+ * You can have multiple mount point definitions! [See here](https://github.com/sstixrud/WeaponThread/blob/master/Data/Scripts/WeaponThread/Gatling.cs#L16-L37)
