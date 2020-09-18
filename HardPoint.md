@@ -18,7 +18,7 @@
  * Every shot, deviate the accuracy by x degrees
 
 ### AimingTolerance
- * Envision a cone, this cone in x degrees dictates how far off target the weapon is allowed to start firing from.
+ * Envision a cone, this cone's diameter in x degrees dictates how far off target the weapon is allowed to start firing from.
     * Useful if you find your weapon tracking fine but waiting to fire, for no discernible reason
 
 ### AimLeadingPrediciton
@@ -32,3 +32,4 @@
 
 ### AddToleranceToTracking 
  * Lets limited movement weapons target faster by letting them target at their max extents PLUS this variable
+    * Weapon will still only fire once the target is within it's actual aim cone, but it lets the weapon anticipate better.
