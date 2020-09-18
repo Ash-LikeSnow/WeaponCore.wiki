@@ -24,7 +24,7 @@
 
 **SubtypeId** - The SubTypeID you set in your block's `Cubeblock.sbc` file
 
-**AimPartId** - Where the turret "sees" from, this can usually be "None" or your elevation subpart
+**!AimPartId** - THIS IS ESSENTIALLY OBSOLETE, SET TO "None"
 
 **MuzzlePartId** - The subpart, if present, that contains all of your muzzle empties
 
@@ -34,7 +34,7 @@
 
 **DurabilityMod** - Durability modifier for subpart sections of a weapon
 
-**IconName** - a dds icon, unsure of use at time of writing
+**IconName** - a dds icon, this will be set as the icon in the inventory slots of your weapon when nothing is populating them
 
 *Note: you can exclude the `subpart_` tag from any entries (`subpart_my_object` would just be `my_object`)*
 
