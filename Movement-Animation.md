@@ -1,24 +1,25 @@
 triggers: 
-                        Reloading,
 
-                        Firing,
+Reloading
 
-                        Tracking,
+Firing
 
-                        Overheated,
+Tracking
 
-                        TurnOn,
+Overheated
 
-                        TurnOff,
+TurnOn
 
-                        BurstReload,
+TurnOff
 
-                        OutOfAmmo,
+BurstReload
 
-                        PreFire,
+OutOfAmmo
 
-                        EmptyOnGameLoad,
+PreFire
 
-                        StopFiring,
+EmptyOnGameLoad
 
-                        StopTracking
+StopFiring
+
+StopTracking
