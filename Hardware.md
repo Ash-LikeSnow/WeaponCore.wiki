@@ -19,7 +19,7 @@
 ## A lot of these shouldnt need specific explanations, so here are the ones that might not be clear:
 
 ### FixedOffset
- * Undocumented behavior
+ * Awaiting explanation
 
 ### InventorySize
  * Modifies weapon cargo capacity, probably in litres.
