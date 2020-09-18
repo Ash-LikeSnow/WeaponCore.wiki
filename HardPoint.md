@@ -28,7 +28,7 @@
  * Advanced - Like accurate but accounts for gravity and more.
 
 ### DelayCeaseFire
- * How long after firing should the weapon continue firing, useful for beams.
+ * How long in ticks after firing should the weapon continue firing, useful for beams.
 
 ### AddToleranceToTracking 
  * Lets limited movement weapons target faster by letting them target at their max extents PLUS this variable
