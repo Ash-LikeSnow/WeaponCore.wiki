@@ -1,1 +1,1 @@
-vanilla sucks use sorter
+Theres not much difference, just use the vanilla subpart names as they are available.
