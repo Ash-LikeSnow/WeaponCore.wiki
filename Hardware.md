@@ -14,15 +14,15 @@
                 },
 ```
 
-### All of the numbers are in degrees, rates in degrees per second
+### All of the numbers are in degrees, rates in degrees per second 
 
 ## A lot of these shouldnt need specific explanations, so here are the ones that might not be clear:
 
 ### FixedOffset
- * unknown
+ * Undocumented behavior
 
 ### InventorySize
  * Modifies weapon cargo capacity, probably in litres.
 
 ### Offset
- * lets you offset the turret subparts by an XYZ amount.
+ * Lets you offset the turret subparts by an XYZ amount.
