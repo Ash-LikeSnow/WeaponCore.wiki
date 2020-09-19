@@ -1,7 +1,9 @@
+## Snippet
 ```cs
-Emissives = new []
+            Emissives = new []
             {
 
+// Copy starting here
                 Emissive(
                     EmissiveName: "MyAwesomeEmissive",
                     Colors: new []
@@ -17,8 +19,14 @@ Emissives = new []
                     EmissivePartNames: new []
                     {
                         "MyEmissiveMaterialName"
-                    }),
+                    }
+                 ),
+// Copy up to here
+
              },
 
 
+
 ```
+
+This block declares an 
