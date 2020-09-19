@@ -128,7 +128,7 @@
  * Adds duration to remaining duration each EWAR pulse hit (citation needed)
 
 ### Depletable
- * 
+ * "Depletable will subtract from baseHealth of the projectile on hit, otherwise it will exist until its time expires"
 
 ### MaxStacks
  * Maximum amount of times that duration can get stacked
