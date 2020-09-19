@@ -34,8 +34,8 @@
   * [AmmoAudio](https://github.com/sstixrud/WeaponCore/wiki/Ammo-AmmoAudio)
 ***
 * [Animation Configuration](https://github.com/sstixrud/WeaponCore/wiki/Animation)
-  * [Movement](https://github.com/sstixrud/WeaponCore/wiki/Movement-Animation)
-  * [Rotation](https://github.com/sstixrud/WeaponCore/wiki/Rotation-Animation)
   * [Emissives](https://github.com/sstixrud/WeaponCore/wiki/Emissive-Animation)
+  * [Movement Types](https://github.com/sstixrud/WeaponCore/wiki/Movement-Animation)
+  * [Rotation](https://github.com/sstixrud/WeaponCore/wiki/Rotation-Animation)
   * [Particles](https://github.com/sstixrud/WeaponCore/wiki/Particle-Animation)
 ***
