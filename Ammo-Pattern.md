@@ -43,7 +43,7 @@ Ammos = new[] {
 
 
 ### **SkipParent**
-- [True|False] On fire, skip the ammo that the pattern originated from.
+- On fire, skip the ammo that the pattern originated from.
   - If false, it is included in the random ammo selection
 
 ![explanation](http://protogen.ga/p/rBl2JMZvX5.png)
