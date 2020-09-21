@@ -3,7 +3,7 @@
 ```cs
         private AmmoDef AmmoType1 => new AmmoDef
         {
-            AmmoMagazine = "Energy",
+            AmmoMagazine = "",
             AmmoRound = "MyAmmoName",
             HybridRound = false, 
             EnergyCost = 0.88f,
@@ -66,6 +66,9 @@
 
 - This is the reactionary force applied onto the Parent Grid when the ammunition is fired.
 
+### **EnergyMagazineSize**
+
+- If you are not using any physical ammo, you can use this to set how many shots this ammo type can fire before reloading.
 
 ### **HardPointUsable**
 
