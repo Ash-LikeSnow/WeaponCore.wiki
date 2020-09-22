@@ -5,7 +5,7 @@
             Pattern = new AmmoPatternDef
             {
                 Ammos = new[] {
-                    "YourAmmoDefName",
+                    "YourAmmoRoundName",
                 },
                 Enable = true,
                 TriggerChance = 1f,
@@ -18,14 +18,14 @@
 ## Variable Descriptions
 
 ### **Ammos**
-- This is an array where you list each ammo you want in the pattern
+- This is an array where you list each AmmoRound you want in the pattern
 - You can have as many ammos as you want:
 ```cs
 Ammos = new[] {
-    "YourAmmo1",
-    "YourAmmo2",
-    "YourAmmo3",
-    "YourAmmo4",
+    "YourAmmoRoundName1",
+    "YourAmmoRoundName2",
+    "YourAmmoRoundName3",
+    "YourAmmoRoundName4",
 },
 ```
 
