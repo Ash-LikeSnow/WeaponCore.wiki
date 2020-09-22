@@ -22,7 +22,7 @@ In simple terms, this is a way for ammo to turn into another ammo. Some use case
 
 ### **AmmoRound**
 
-- The ammo that the initial ammo will shrapnel into.
+- The AmmoRound that the parent ammo will shrapnel into.
 
 ### **Fragments**
 
