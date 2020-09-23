@@ -58,11 +58,10 @@
   - Tractor effect, pulls towards the center of the field, AreaEffectDamage is force.
 
 
-## AreaEffectDamage
-- This is the BaseDamage Value , used for the AreaEffect 
-  - If it is 0, it will use the original BaseDamage value, after the aforementioned BaseDamage has depleted the block the projectile hits first.
-  - This means, it will use the remaining overflow damage from the ammo's BaseDamage.
-- When you set this Value above 0, It will instead use that value independently of the BaseDamage remaining damage potential.
+### AreaEffectDamage
+* This is the damage applied to any entity/block within the radius of effect every tick those entities are within the area of influence.
+* If it is 0, no area effect damage occurs per tick (but ewar pulse and detonation will still apply).
+* If radiant is selected (unless damage value is 0) then it will use the remaining overflow damage from the ammo's BaseDamage in its area effect.
 
 ***
 ## Explosions
@@ -95,7 +94,7 @@
 ```
 
 ### DetonateOnEnd
- * Should the ammo detonate (as if its hit a target) at the end of its MaxTrajectory
+ * Should the ammo detonate (if the projectile ends, due to hitting its target, hitting maxlifetime or reaching maxTrajectory)
 
 ### ArmOnlyOnHit 
  * Should the ammo only truly detonate when a valid hit is registered (not being shot down)
