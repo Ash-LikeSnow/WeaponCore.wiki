@@ -5,7 +5,6 @@
                 MountPoints = new[] {
                     new MountPointDef {
                         SubtypeId = "",
-                        AimPartId = "",
                         MuzzlePartId = "",
                         AzimuthPartId = "",
                         ElevationPartId = "",
@@ -24,8 +23,6 @@
 
 **SubtypeId** - The SubTypeID you set in your block's `Cubeblock.sbc` file
 
-**! AimPartId** - *OBSOLUTE AND DEPRECATED - DO NOT USE*
-
 **MuzzlePartId** - The subpart, if present, that contains all of your muzzle empties
 
 **AzimuthPartId** - The subpart on your model that rotates left and right
@@ -37,6 +34,8 @@
 **IconName** - a dds icon, this will be set as the icon in the inventory slots of your weapon when nothing is populating them
 
 *Note: you can exclude the `subpart_` tag from any entries (`subpart_my_object` would just be `my_object`)*
+
+*Note: AimPartID has been deprecated.*
 
 ## Barrels:
 
