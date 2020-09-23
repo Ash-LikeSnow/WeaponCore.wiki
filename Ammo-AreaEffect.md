@@ -67,6 +67,11 @@
                 },
 ```
 
+### NoShrapnel
+* Keen variable, undocumented other than name, seems to disable shrapnelling, needs testing
+
+# NoDeformation
+* Keen variable, probably disables the block damage deformation
 
 
 
