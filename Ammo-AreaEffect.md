@@ -71,13 +71,15 @@
                 {
                     NoVisuals = false,
                     NoSound = false,
+                    NoShrapnel = false,
+                    NoDeformation = false,
                     Scale = 1,
                     CustomParticle = "",
                     CustomSound = "",
                 },
 ```
 
- * Most of this is hopefully self explanatory, it's mostly visual.
+
 
 
 ***
