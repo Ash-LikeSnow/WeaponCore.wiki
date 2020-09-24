@@ -15,6 +15,8 @@
             HardPointUsable = true, 
 ```
 
+***
+
 `private AmmoDef AmmoType1 => new AmmoDef` 
 
 - This line creates the root of your ammo
