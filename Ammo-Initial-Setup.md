@@ -22,11 +22,12 @@
 - The Magazine item the Ammo uses / consumes, when firing. 
 - If Set to "Energy", the weapon is considered an energy weapon.
 - While set to "Energy", this switches the "Weapon"s "Reload Time" into a Charge System.
+- This is the name also displayed to the player
 
 
 ### **AmmoRound**
 
-- The Name displayed In-game to the Player, when Switching Ammunition Types, if multiple are available, to the weapon.
+- Internal variable for use with pattern and shrapnel
 
 
 ### **HybridRound**
