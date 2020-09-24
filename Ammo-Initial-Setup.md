@@ -15,6 +15,12 @@
             HardPointUsable = true, 
 ```
 
+`private AmmoDef AmmoType1 => new AmmoDef` 
+
+- This line creates the root of your ammo
+- You can change `AmmoType1` to anything you want, as its just an identifier
+- This name is what you put in the `Ammos` section of your main weapon definition
+
 ## Variable Descriptions
 
 ### **AmmoMagazine**
