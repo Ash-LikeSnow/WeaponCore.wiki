@@ -89,7 +89,7 @@
 
 ### MaxLateralThrust
  * Controls how sharply the trajectile may turn.
-    * Should not be more than 1
+    * Range is between 0 and 1
     * Multiplied by the AccelPerSecond to determine maximum lateral acceleration
 
 ### TrackingDelay
