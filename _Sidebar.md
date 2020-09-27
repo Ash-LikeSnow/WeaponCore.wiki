@@ -5,6 +5,7 @@
 * [Sorter VS Vanilla](https://github.com/sstixrud/WeaponCore/wiki/Sorter-VS-Vanilla)
 ***
 * [Weapon Configuration](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Config-(and-MasterConfig.cs))
+
   * [Assignments (Sorter)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Sorter))
   * [Assignments (Vanilla)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Vanilla))
   * [Targeting](https://github.com/sstixrud/WeaponCore/wiki/Targeting)
@@ -19,6 +20,7 @@
   * [Ammos](https://github.com/sstixrud/WeaponCore/wiki/Ammos)
 ***
 * [Ammo Configuration](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Configuration)
+
   * [Initial Setup](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Initial-Setup)
   * [Shape](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Shape)
   * [ObjectsHit](https://github.com/sstixrud/WeaponCore/wiki/Ammo-ObjectsHit)
@@ -34,6 +36,7 @@
   * [AmmoAudio](https://github.com/sstixrud/WeaponCore/wiki/Ammo-AmmoAudio)
 ***
 * [Animation Configuration](https://github.com/sstixrud/WeaponCore/wiki/Animation)
+
   * [Emissives](https://github.com/sstixrud/WeaponCore/wiki/Emissive-Animation)
   * [Movement Types](https://github.com/sstixrud/WeaponCore/wiki/Movement-Animation)
   * [Rotation](https://github.com/sstixrud/WeaponCore/wiki/Rotation-Animation)
