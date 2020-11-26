@@ -14,6 +14,8 @@
 - The actual shape of the projectile, tracer, or beam as it hits. Options:
   - LineShape
   - SphereShape
+    - SphereShape suffers from distortion at high speeds, this means that the minimum Diameter of a SphereShape should always end up being equal to speed/60.
+
 
 ### **Diameter**
 - For LineShape, it's the length of the line.
