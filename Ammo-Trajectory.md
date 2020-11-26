@@ -42,7 +42,7 @@
 
 ### DesiredSpeed
  * Max possible speed of the projectile.
-
+   * DO NOT SET HIGHER THAN 4100 - there's a limit to speed due to the inability to detect voxel intersections accurately at higher speeds
 ### MaxTrajectory
  * Maximum flight range of the projectile
 
