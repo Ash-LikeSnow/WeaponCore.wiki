@@ -1,1 +1,1 @@
-This wiki was written by [Wizard Lizard](https://github.com/TheWizardLizard) - Buy me a [coffee?](https://ko-fi.com/atlastheproto) - With help from [Kreeg](https://github.com/lordkreeg) | Please donate to [DarkStar's Patreon!](https://www.patreon.com/user?u=14228932)
+Please donate to [DarkStar's Patreon!](https://www.patreon.com/user?u=14228932)
