@@ -85,6 +85,7 @@
                     ArmOnlyOnHit = false,
                     DetonationDamage = 1000000,
                     DetonationRadius = 75,
+                    MinArmingTime = 0,
                 },
 ```
 
@@ -99,6 +100,9 @@
 
 ### DetonationRadius
  * Effective damage radius in meters of the detonation effect
+
+### MinArmingTime
+ * Specifies a time value, in ticks, that the projectile has to be active for before it will be armed.
 
 
 ***
