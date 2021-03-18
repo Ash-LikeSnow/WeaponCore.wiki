@@ -4,4 +4,6 @@ If you have suggestions or implementations, you can clone the wiki locally and P
 
 Clone https://github.com/sstixrud/WeaponCore.wiki.git through [Github Desktop](https://desktop.github.com) or the client of your choice.
 
-Please donate to [DarkStar's Patreon!](https://www.patreon.com/user?u=14228932)
+[Please donate to DarkStar's Patreon!](https://www.patreon.com/user?u=14228932)
+
+[Join the Discord!](https://discord.gg/qyEtQwPC5K)
