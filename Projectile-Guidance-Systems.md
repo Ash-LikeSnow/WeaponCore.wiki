@@ -51,10 +51,11 @@ This line, is found in the Weapons-CS, and can be used to cause automatic-firing
 
 ## **TravelTo**
 
-This mode, is used for limited-tracking projectiles, that lock-onto the coordinates when fired.
+This mode, is used for range-adjusted projectiles, that limits projectile range to the distance to the locked-on target when fired.
 
-These adjust, to better hit, those coordinates, making them quite useful for Flak-Weapons.
+These ensure it detonates at that distance, dynamically, making them quite useful for Flak-Weapons.
 
+Intended for Turrets, which feed the Target data, Unexpected results may occur on Non-Turret weaponry.
 
 
 
