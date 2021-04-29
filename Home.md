@@ -3,6 +3,9 @@ This page and its subpages will (hopefully within a reasonable time frame) be fi
 
 In the meantime take a look at [WeaponThread](https://github.com/sstixrud/WeaponThread) to get a general sense of how your files should be structured.
 
+
+# Note From Kreeg; Wiki is being re-written a bit. Some pages, have aged poorly, this may take awhile.
+
 ```
 Mod Folder
 └── Data
