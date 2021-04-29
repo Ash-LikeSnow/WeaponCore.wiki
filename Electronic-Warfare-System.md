@@ -52,6 +52,31 @@ Use this, handy short-hand, from the Tutorial Guide, as a helpful reference
 
 ***
 
+## EWAR Duration \ Debuff Timers
+
+When an EWAR has depleted Resistance on a Block, this section (EWARFields), comes into play, it controls how long after the last incoming source of EWAR, that the effect lingers, hence "Debuff".
+
+
+*                     Duration = 0, // Duration in Ticks (60 per Second) , per Stack of Debuff.
+*                     StackDuration = false, // if each Pulse, stacks their Debuff, combining duration.
+*                     Depletable = false, // If Stacks deplete
+*                     MaxStacks = 0, // Max Number of Stacking Effects
+*                     TriggerRange = 0f, // Trigger Range of AOE Pulse
+
+If the duration Stacks, each Source (Of the same type, not same weapon), will combine their respectful durations together , which if Depletable is false, will combine their effects as well; If you slam them for 3 stacks, it will do 3x the effects for 3x the duration.
+
+Max Stacks, controls how many of these Debuffs can merge, or exist on the target; If they don't stack duration, and they do Deplete, this will cause a stack of debuffs, that weakens over time.
+
+In the inverse case, it will be growing Debuff, that grows in strength, and will remain at that strength until the full combined duration ends.
+
+**If you have StackDuration set to True, ensure to account for your Max Stack value.**
+
+
+***
+
+
+***
+
 ## Anti-Smart
 
 Anti-Smart, is an EWAR Type, that interacts with Tracking Projectiles (The SMARTs, Area, Guidance Projectiles)
@@ -75,6 +100,21 @@ Pulse Chance, is % of affecting blocks in the field's radius; 10 is 10%, 100 is 
 
 Charge Damage, may require the EWAR to deplete the EWAR Resistance value of the block, unlike the Cancellation Effect; More testing needed.
 
+EWAR Debuff timers, maybe have a notable effect.
+
 
 ***
+
+***
+
+## Anchor
+
+Anchor, is an EWAR Type, that interacts with Thrusters, once it depletes Resistance, it disables Thrusters it hits, for the Duration of the EWAR Debuff, which can keep a thruster offline.
+
+Pulse Chance, controls the hit-rate of each pulse against Thrusters in the field.
+
+This EWAR, has been confirmed to pierce Shields.
+
+***
+
 
