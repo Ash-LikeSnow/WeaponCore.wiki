@@ -1,0 +1,80 @@
+# **Electronic Warfare System**
+
+Electronic Warfare System, or EWAR, is a special series of AOE Effects, used by WeaponCore.
+
+Now, it is complicated, in application, and uses several different sections that mix together.
+
+As EWAR, is relatively 'new'ish, this page will be updated, and will need to be, as Development & Refinement of EWAR continues.
+
+The types, are 
+
+* Anti-Smart
+* JumpNullField
+* Anchor
+* EmpField
+* OffenseField
+* NavField
+* DotField
+* PullField
+* PushField
+
+The AOE Section, also Accepts 
+* Explosion
+* Radiant
+
+As Options, when used in this section, these two, will trigger their damage in radius along the projectile's entire path - which has considerable use.
+
+DOT, is a direct damage type, and does not pierce shields naturally, DOT is Damage-Over-Time.
+
+
+***
+
+## EWAR Resistance Value
+
+Every Functional Block has an EWAR Resistance value, that is generated from the Block's real HP.
+
+This Resistance, is a fake HP, that is 'damaged' by most EWAR Fields, and until depleted, prevents those Fields from creating their Debuffs on themselves.
+
+Strength Values, are the direct numbers, that deplete this resistance per successful pulse (Pulse Chance can allow misses)
+
+As Resistance is generated from Block HP, this will be variable between Blocks, and will be in the hundreds.
+
+Use this, handy short-hand, from the Tutorial Guide, as a helpful reference 
+
+* Damage , for reference; 100 HP per Steel Plate, a Light Armor block is 25 steel Plates, for 2.5k HP, 100 Damage is required to destroy 1 Steel Plate.
+* Damage is Per pulse Trigger, when used for DOT, a quick pulse, at 100 damage is 100(x)PulseRate, check your Math to ensure you don't over-do it.
+* Damage for Explosive has natural fall-off from blast center, Keep in Mind, and it is delivered at once, per Pulse.
+* Radiant is the raw Damage value applied once, to all valid surfaces exposed to blast. This is per Pulse.
+
+
+***
+
+
+***
+
+## Anti-Smart
+
+Anti-Smart, is an EWAR Type, that interacts with Tracking Projectiles (The SMARTs, Area, Guidance Projectiles)
+
+It does this, by overriding their target, typically to itself (own location), and can be set to be affected by the projectile's HP value.
+
+Pulse Chance, is % of affecting missiles in range, Strength in concept, is just extra, set above 0 to ensure not disabled. (10 is 10%, 100 is 100%)
+
+
+***
+
+
+
+## JumpNullField
+
+Jump Null Field, is an EWAR Type, that interacts with the Jumpdrive, shutting down in-progress jumps inside the field, and depletes the charge of drives in the field, using the Strength value (in order configs this is the Damage value)
+
+While it cancels Jumps-in-progress inside the field, it does not prevent jumping INTO the field.
+
+Pulse Chance, is % of affecting blocks in the field's radius; 10 is 10%, 100 is 100%
+
+Charge Damage, may require the EWAR to deplete the EWAR Resistance value of the block, unlike the Cancellation Effect; More testing needed.
+
+
+***
+
