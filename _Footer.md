@@ -2,9 +2,8 @@
 
 ## This Wiki needs work! 
 
-If you have suggestions or implementations, you can clone the wiki locally and [Pull Request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) your changes! Thank you! 
+If you have suggestions or implementations, please raise them in the [Discord!](https://discord.gg/qyEtQwPC5K) Thank you! 
 
-Clone https://github.com/sstixrud/WeaponCore.wiki.git through [Github Desktop](https://desktop.github.com) or the client of your choice.
 
 ***
 
