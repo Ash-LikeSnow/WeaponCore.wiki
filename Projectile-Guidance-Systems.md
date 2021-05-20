@@ -5,7 +5,7 @@ Guidance, has Several Modes, and is deeply connected to several different factor
 
 
 ***
-
+```
  Guidance = None,   //  Options; Smart , None, TravelTo, DetectFixed, DetectSmart ,DetectTravelTo
 				//  Smart, enables Tracking Definition area settings, allowing tracking of target(s), becomes Valid for Anti-Smart Fields, and targeting parameters detecting "Smart" projectiles.
 				// None, disables Smart Definition Settings. Projectile, Beam, or similar, is considered "Dumb" by targeters.
@@ -13,7 +13,7 @@ Guidance, has Several Modes, and is deeply connected to several different factor
 				// DetectFixed, is used by Mines, for their blast trigger.
 				//  DetectSmart, is smart-tracking enabled once the Mine is triggered.
 				// DetectTravelTo, is used by Mines, to travel to detected coordinates, once the mine is triggered.
-
+```
 ***
 
 
