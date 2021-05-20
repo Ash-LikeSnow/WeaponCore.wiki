@@ -1,4 +1,4 @@
-**Ammo Properties **
+**Ammo Properties**
 
 ***
 
