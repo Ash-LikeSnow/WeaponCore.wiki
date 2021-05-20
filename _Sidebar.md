@@ -6,7 +6,7 @@
 
 * [Issue Posting Guidelines](https://github.com/sstixrud/WeaponCore/wiki/Issue-Posting-Guidelines)
 
-* [Sorter VS Vanilla](https://github.com/sstixrud/WeaponCore/wiki/Sorter-VS-Vanilla)
+* [Your Weapon Block (Cubeblock Set-up)](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Block-Types-(Sorters,-Gatling,-MissileTurret,-Interior,-RocketLauncher))
 
 ***
 
