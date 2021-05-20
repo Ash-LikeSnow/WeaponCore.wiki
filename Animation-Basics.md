@@ -20,6 +20,7 @@ Animations, function via subpart motion, this means all your animations are base
 ## Animation Definition Creation
 
 **"**
+```
     WeaponAnimationSets = new[]
             {
           new PartAnimationSetDef
@@ -31,6 +32,7 @@ Animations, function via subpart motion, this means all your animations are base
 					TriggerOnce = Events(Tracking, StopTracking),
                     Loop = Events(),
                     EventMoveSets = new Dictionary<PartAnimationSetDef.EventTriggers, RelMove[]>
+```
 **"**
 
 This is the first part, of a basic Animation set, an block can have countless sets; Each is a set, that holds typically, the opposite motion to the first, the "On", and "Off", the "Recoil", and "Recoil Reset", usually.
@@ -84,6 +86,7 @@ Events, are used in the Header of an MoveSet, and are what set-off \ Activate sa
 This is the Start of the MoveSet Area, do not delete or modify this line.
 
 **"**
+```
  [Tracking] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
                             {
                                 new RelMove
@@ -100,6 +103,7 @@ This is the Start of the MoveSet Area, do not delete or modify this line.
                                     RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
                                 },
                             },
+```
 **"**
 
 This is, an Motion or Movement based MoveSet, it moves the Subpart in meters, when activated; It is in Meters, XYZ Axis Directions.
@@ -108,7 +112,8 @@ This one is controlled by the "Tracking" Event, which means once the Turret has 
 It moves, the Subpart Upwards (X, Y, Z) by 2 meters.
 
 **"**
- [StopTracking] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
+``` 
+[StopTracking] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
                             {
                                 new RelMove
                                 {
@@ -124,6 +129,7 @@ It moves, the Subpart Upwards (X, Y, Z) by 2 meters.
                                     RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
                                 },
                             },
+```
 **"**
 
 This is the Opposite, these two MoveSet Entries, are one after the other, or in secession.
@@ -135,7 +141,7 @@ Without the "TriggerOnce", this animation in such a situation, could move the su
 **Not all animations need a trigger-once, such as barrel-spinners, but it is something you need to consider.**
 
 **"**
-
+```
      EventMoveSets = new Dictionary<PartAnimationSetDef.EventTriggers, RelMove[]>
                     {
                         [Firing] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
@@ -164,7 +170,7 @@ Without the "TriggerOnce", this animation in such a situation, could move the su
                                     RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
                                 },
                             },
-
+```
 **"**
 
 This is a Rotation Version, of a MoveSet Pair, as the Controls, differ, from Linear Motion.
@@ -178,7 +184,7 @@ The "StopFiring" event, is on an "0" Degree rotation, to stop the rotation, use 
 
 
 **"**
-
+```
      [Firing] =
                             new[] //Firing, Reloading, Overheated, Tracking, On, Off, BurstReload, OutOfAmmo, PreFire define a new[] for each
                             {
@@ -226,7 +232,7 @@ The "StopFiring" event, is on an "0" Degree rotation, to stop the rotation, use 
                                 },
                                 
                             },
-
+```
 **"**
 
 This is an Hide\Show Type, that removes the visual subpart that it is aimed at.
@@ -237,7 +243,7 @@ The TickstoMove, in this case, is the speed of the concealment.
 
 
 **"**
-
+```
 [EmptyOnGameLoad] = new[] //Firing, Reloading, Overheated, Tracking, On, Off, BurstReload, OutOfAmmo, PreFire, EmptyOnGameLoad define a new[] for each
                         {
                             new RelMove
@@ -255,7 +261,7 @@ The TickstoMove, in this case, is the speed of the concealment.
 
 
                         },
-
+```
 **"**
 
 This is an Game-Load Event type.
