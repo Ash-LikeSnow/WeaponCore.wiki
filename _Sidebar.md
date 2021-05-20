@@ -16,7 +16,7 @@
 
 Weapon Properties (Page in Progress)
 
-Ammo Properties (Page in Progress)
+[Ammo Properties](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Properties)
 
 Damage Modifiers (Page in Progress)
 
