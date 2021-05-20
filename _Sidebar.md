@@ -1,3 +1,4 @@
+**WeaponCore Quick Links**
 ***
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
 
@@ -8,41 +9,43 @@
 * [Sorter VS Vanilla](https://github.com/sstixrud/WeaponCore/wiki/Sorter-VS-Vanilla)
 
 ***
-* [Weapon Configuration](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Config-(and-MasterConfig.cs))
 
-  * [Assignments (Sorter)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Sorter))
-  * [Assignments (Vanilla)](https://github.com/sstixrud/WeaponCore/wiki/Assignments-(Vanilla))
-  * [Targeting](https://github.com/sstixrud/WeaponCore/wiki/Targeting)
-  * [HardPoint](https://github.com/sstixrud/WeaponCore/wiki/HardPoint)
-    * [Ui](https://github.com/sstixrud/WeaponCore/wiki/Ui)
-    * [Ai](https://github.com/sstixrud/WeaponCore/wiki/Ai)
-    * [Hardware](https://github.com/sstixrud/WeaponCore/wiki/Hardware)
-    * [Other](https://github.com/sstixrud/WeaponCore/wiki/Other)
-    * [Loading](https://github.com/sstixrud/WeaponCore/wiki/Loading)
-    * [Audio](https://github.com/sstixrud/WeaponCore/wiki/Audio)
-    * [Graphics](https://github.com/sstixrud/WeaponCore/wiki/Graphics)
-  * [Ammos](https://github.com/sstixrud/WeaponCore/wiki/Ammos)
-***
-* [Ammo Configuration](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Configuration)
+**Weapon Configuration**
 
-  * [Initial Setup](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Initial-Setup)
-  * [Shape](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Shape)
-  * [ObjectsHit](https://github.com/sstixrud/WeaponCore/wiki/Ammo-ObjectsHit)
-  * [Pattern](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Pattern)
-  * [Shrapnel](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Shrapnel)
-  * [DamageScales](https://github.com/sstixrud/WeaponCore/wiki/Ammo-DamageScales)
-  * [AreaEffect](https://github.com/sstixrud/WeaponCore/wiki/Ammo-AreaEffect)
-  * [Beams](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Beams)
-  * [Trajectory](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Trajectory)
-  * [AmmoGraphics](https://github.com/sstixrud/WeaponCore/wiki/Ammo-AmmoGraphics)
-    * [Particles](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Particles)
-    * [Lines](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Lines)
-  * [AmmoAudio](https://github.com/sstixrud/WeaponCore/wiki/Ammo-AmmoAudio)
 ***
-* [Animation Configuration](https://github.com/sstixrud/WeaponCore/wiki/Animation)
 
-  * [Emissives](https://github.com/sstixrud/WeaponCore/wiki/Emissive-Animation)
-  * [Movement Types](https://github.com/sstixrud/WeaponCore/wiki/Movement-Animation)
-  * [Rotation](https://github.com/sstixrud/WeaponCore/wiki/Rotation-Animation)
-  * [Particles](https://github.com/sstixrud/WeaponCore/wiki/Particle-Animation)
+Weapon Properties (Page in Progress)
+
+Ammo Properties (Page in Progress)
+
+Damage Modifiers (Page in Progress)
+
+[Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting:-Turret-AI)
+
+Multi-Turret Creation (Page in Progress)
+
+Ammo Visual Effects (Page in Progress)
+
 ***
+
+**System Features**
+
+***
+
+[Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System)
+
+[Shrapnel System (MIRV, Cluster-Weapons, Multi-Stage](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System)
+
+[SMART Projectile System (Homing, Mines, Self-Guided)](https://github.com/sstixrud/WeaponCore/wiki/Projectile-Guidance-Systems)
+
+Armor System (Page in Progress)
+
+***
+
+**Animation System**
+
+***
+
+[Animation Basics](https://github.com/sstixrud/WeaponCore/wiki/Animation-Basics)
+
+
