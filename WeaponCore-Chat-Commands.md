@@ -1,10 +1,10 @@
 # **WeaponCore Chat Commands**
 
-* /wc rebind
+* /wc rebind (action, mouse, keyboard, info)
 
-* /wc remap
+* /wc remap (action, mouse, keyboard, info)
 
-* /wc Changehud 
+* /wc changehud 
 
 * /wc drawlimit (value)
 
