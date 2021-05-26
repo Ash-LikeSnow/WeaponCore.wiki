@@ -1,5 +1,5 @@
 # Welcome to the WeaponCore Modder Wiki!
-This page and its subpages will (hopefully within a reasonable time frame) be filled with general information to help Modders out!
+This Wiki, contains additional Information, intended to be paired (for best results, Optional), with the Tutorial Files available on the WeaponCore Discord; Pages are constantly being updated, expanded, and added, as the Systems are changed, refined, and expanded.
 
 
 While we work, on Transitioning to WeaponCore 2.0 & New Documention, we still have this older generation tutorial, available as a reference point:  [WeaponThread Examples](https://cdn.discordapp.com/attachments/804196401675501588/840338937296977930/WeaponThreadExamples.zip) to get a general sense of how your files should be structured.
