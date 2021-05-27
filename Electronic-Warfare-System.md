@@ -29,6 +29,18 @@ DOT, is a direct damage type, and does not pierce shields naturally, DOT is Dama
 
 ***
 
+## EWAR & Shield Interactions
+
+EMP & DOT EWAR Field Effects, require the target Shields to be offline, to begin effecting the target grid.
+
+All Other EWAR Effects, ignore shielding, and begin affecting the target grid through shields.
+
+An Exception, is EWAR Beams, which bypass shields regardless of type.
+
+Explosions & Radiant, of course, are not EWAR Types.
+
+***
+
 ## EWAR Resistance Value
 
 Every Functional Block has an EWAR Resistance value, that is generated from the Block's real HP.
