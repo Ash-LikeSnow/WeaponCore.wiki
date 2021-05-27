@@ -20,7 +20,7 @@ Weapon Properties (Page in Progress)
 
 [Ammo Properties](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Properties)
 
-Damage Modifiers (Page in Progress)
+[Damage Modifiers](https://github.com/sstixrud/WeaponCore/wiki/Damage-Modifiers)
 
 [Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting:-Turret-AI)
 
