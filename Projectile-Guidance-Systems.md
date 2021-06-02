@@ -207,3 +207,12 @@ MaxChaseTime is in Ticks, so 60 per Second; Keep in mind, your MaxLifeTime Value
 MaxChaseTime does not reset, on target loss, or re-targeting.
 
 ***
+
+```
+OffsetRatio = 0.5f, // The ratio to offset the random dir (0 to 1) 
+OffsetTime = 180, // how often to offset degree, measured in game ticks (6 = 100ms, 60 = 1 seconds, etc..)
+```
+This Offset Feature, is used to create the "Drunk" Effect on missiles, causing them to have randomized deviations in their travel paths.
+
+***
+
