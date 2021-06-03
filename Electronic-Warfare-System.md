@@ -129,4 +129,65 @@ This EWAR, has been confirmed to pierce Shields.
 
 ***
 
+## EmpField
 
+EMPField, is an EWAR that respects Shields, and once resistance is depleted, shuts down affected blocks for the EWAR Duration.
+
+In theory, there are other effects, but the prime effect documented is Block Shutdown; Treat this as the only effect.
+
+This is a relatively under-documented EWAR; Please report behaviors, let alone unexpected ones.
+
+***
+
+## OffenseField
+
+OffenseField, is an EWAR that respects Shields, and once resistance is depleted, it preforms relatively undocumented actions.
+
+In concept, it should  steal block ownership , Shutdown blocks, scramble gyros, and other effects, but has not been extensively tested.
+
+This is a relatively under-documented EWAR; Please report behaviors, let alone unexpected ones.
+
+***
+
+
+## NavField
+
+NavField, is an EWAR that respects Shields, and once resistance is depleted, will shutdown any Gyroscope in the field, for the EWAR Duration.
+
+Effectively locking the ship without the ability to turn, should enough Gyros be disabled.
+
+***
+
+
+## DotField
+
+DOT, Stands for Damage-Over-Time, and inflicts this effect once Shields are down, onto the target, applying damage to the grid.
+
+Damage is applied per EWAR Pulse, using the Effect strength as Damage output.
+
+Limited Documentation, and Field Trials, suggest the effect can spread across the targeted Ship, away from the original afflicted area.
+
+More Testing is Required, to Ensure that function is still not occurring.
+
+This is a relatively under-documented EWAR; Please report behaviors, let alone unexpected ones.
+
+***
+
+
+## PullField
+
+This generates Force onto the Grid, towards the Origin of the EWAR.
+
+This is a relatively under-documented EWAR.
+
+***
+
+
+
+## PushField
+
+This generates Force onto the Grid, away from the Origin of the EWAR.
+
+This is a relatively under-documented EWAR.
+
+***
