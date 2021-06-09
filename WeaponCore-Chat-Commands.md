@@ -17,3 +17,6 @@ by default action key is numpad0, numlock has to be enabled.  To move the hud yo
 to restore everything to defaults
 if keys are not working on your keyboard u can /wc remap them
 ```
+
+
+"Numpad ." , to effect WC Hud Info
