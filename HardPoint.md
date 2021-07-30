@@ -12,7 +12,9 @@
 ```
 
 ### WeaponName
- * Weapon name that is shown in the terminal info
+ * Weapon name that is shown in the terminal info.
+ * Must be different for every weapon definition that has the same SubtypeId as another weapon.
+     * For instance, each definition in a multiweapon must have a unique WeaponName.
 
 ### DeviateShotAngle
  * Every shot, deviate the accuracy by x degrees
