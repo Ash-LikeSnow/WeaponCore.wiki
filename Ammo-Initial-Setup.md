@@ -35,7 +35,9 @@
 
 ### **AmmoRound**
 
-- Internal variable for use with pattern and shrapnel
+- Unique identifier for each ammo definition.
+- Used to specify Shrapnel, Patterns, and server config Ammo Modifiers.
+- Is displayed as ammo name in terminal.
 
 
 ### **HybridRound**
