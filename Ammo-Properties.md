@@ -21,9 +21,13 @@ private AmmoDef ExampleAmmoClassID => new AmmoDef // Ammo Class ID
 The Basic Header, for an Ammo
 
 ` AmmoMagazine = "MagazineID",// Energy, for Energy-Based weapons`
-This is your AmmoMagazine SBC SubtypeID, allowing it to consume ammo mags', to make a weapon, an energy weapon (Pure energy, no magazine consumption), set this ID to "Energy".
+This is your AmmoMagazine SBC SubtypeID, allowing it to consume ammo mags'. To make a weapon an energy weapon (pure energy, no magazine consumption), set this ID to "Energy".
 
 **You do not need to make an Magazine named "Energy", "Energy" is an AmmoMagazine Entry in WeaponCore itself. Do not override it.**
+
+`AmmoRound = "AmmoName",`
+
+This is the unique identifier for each ammo type, and is displayed in the terminal as the name of the ammo. Use this to specify ammos in Shrapnel and Pattern defs, and for server config ammo modifiers.
 
 `HybridRound = false, //AmmoMagazine based weapon with energy cost`
 
