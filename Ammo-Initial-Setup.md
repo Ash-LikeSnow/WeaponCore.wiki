@@ -27,17 +27,16 @@
 
 ### **AmmoMagazine**
 
-- The Magazine item the Ammo uses / consumes, when firing. 
+- The physical magazine item the Ammo uses / consumes, when firing. 
 - If Set to "Energy", the weapon is considered an energy weapon.
 - While set to "Energy", this switches the "Weapon"s "Reload Time" into a Charge System.
-- This is the name also displayed to the player
 
 
 ### **AmmoRound**
 
 - Unique identifier for each ammo definition.
 - Used to specify Shrapnel, Patterns, and server config Ammo Modifiers.
-- Is displayed as ammo name in terminal.
+- Is displayed as the ammo name in terminal.
 
 
 ### **HybridRound**
