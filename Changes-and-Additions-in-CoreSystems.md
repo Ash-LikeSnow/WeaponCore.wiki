@@ -9,3 +9,11 @@
 
 ### In summary, weapon mods using the old config system **(WeaponThread)** will all default to dealing only **Energy** damage until updated to the new config system **(CoreParts)**.
 ### [Link to CoreParts repository](https://github.com/sstixrud/CoreParts)
+
+
+## Armor Definitions:
+Instead of specifying list of subtypeIds to be treated as light or heavy armor, CoreParts lets you create an individual definition for any block.
+[Link to example file](https://github.com/sstixrud/CoreParts/blob/master/Data/Scripts/CoreParts/Armor.cs)
+* "Kind" can be **Light**, **Heavy**, or **NonArmor**.
+* Each block can have unique resistances against Kinetic and Energy damage.
+* These are resistances, not damage multipliers, so higher values mean less damage taken.
