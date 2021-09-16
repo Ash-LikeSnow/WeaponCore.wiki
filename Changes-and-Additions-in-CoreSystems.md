@@ -1,6 +1,6 @@
 # Work in Progress
 
-## Incompatible changes:
+## Incompatible changes
 * Energy/Kinetic Damage is no longer unique to shields and has been moved out of the Shields section in AmmoDef.
 * It is now set in a new _DamageType_ section in DamageScales.
 * Damage type of ammo **Base**, **AreaEffect**, and **Detonation** can now be set independently.
@@ -11,7 +11,7 @@
 ### [Link to CoreParts repository](https://github.com/sstixrud/CoreParts)
 
 
-## Armor Definitions:
+## Armor Definitions
 Instead of specifying list of subtypeIds to be treated as light or heavy armor, CoreParts lets you create an individual definition for any block.
 [Link to example file](https://github.com/sstixrud/CoreParts/blob/master/Data/Scripts/CoreParts/Armor.cs)
 * "Kind" can be **Light**, **Heavy**, or **NonArmor**.
