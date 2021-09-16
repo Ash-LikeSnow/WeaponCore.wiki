@@ -8,4 +8,4 @@
 * Shields Type can now be either **Default**, **Heal**, **Bypass**, or **Emp**.
 
 ### In summary, weapon mods using the old config system **(WeaponThread)** will all default to dealing only **Energy** damage until updated to the new config system **(CoreParts)**.
-[Link to CoreParts repository:](https://github.com/sstixrud/CoreParts)
+### [Link to CoreParts repository](https://github.com/sstixrud/CoreParts)
