@@ -3,7 +3,8 @@
 ### The layour of *CoreSystemsServer.cfg* has changed somewhat and new options have been added. You can now modify certain weapon values in your server config, as well as ammo values.
 
 ## Example config section:
-```  <ServerModifiers>
+```xml
+  <ServerModifiers>
     <Ammos>
       <AmmoMod>
         <AmmoName>AmmoRound1</AmmoName>
@@ -38,7 +39,8 @@
         <Value>0.1</Value>
       </WeaponMod>
     </Weapons>
-  </ServerModifiers>```
+  </ServerModifiers>
+```
 
 ## Ammo Modifiers
 * BaseDamage
