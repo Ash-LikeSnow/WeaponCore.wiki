@@ -41,7 +41,8 @@
     </Weapons>
   </ServerModifiers>
 ```
-
+### You can find the config file in *YourWorldSave/Storage/2496225055.sbm_CoreSystems*
+### Currently available modifiers are listed below:
 ## Ammo Modifiers
 * BaseDamage
 > Accepts decimal values > 0
