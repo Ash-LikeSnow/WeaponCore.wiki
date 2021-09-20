@@ -1,3 +1,45 @@
+# CoreSystems Server Config Overhaul
+
+### The layour of *CoreSystemsServer.cfg* has changed somewhat and new options have been added. You can now modify certain weapon values in your server config, as well as ammo values.
+
+## Example config section:
+`  <ServerModifiers>
+    <Ammos>
+      <AmmoMod>
+        <AmmoName>AmmoRound1</AmmoName>
+        <Variable>BaseDamage</Variable>
+        <Value>1</Value>
+      </AmmoMod>
+      <AmmoMod>
+        <AmmoName>AmmoRound1</AmmoName>
+        <Variable>EnergyAreaEffectDamage</Variable>
+        <Value>false</Value>
+      </AmmoMod>
+      <AmmoMod>
+        <AmmoName>AmmoRound2</AmmoName>
+        <Variable>DesiredSpeed</Variable>
+        <Value>750</Value>
+      </AmmoMod>
+    </Ammos>
+    <Weapons>
+      <WeaponMod>
+        <PartName>WeaponSubtypeId1</PartName>
+        <Variable>MaxTargetDistance</Variable>
+        <Value>1500</Value>
+      </WeaponMod>
+      <WeaponMod>
+        <PartName>weaponSubtypeId2</PartName>
+        <Variable>DeviateShotAngle</Variable>
+        <Value>0.25</Value>
+      </WeaponMod>
+      <WeaponMod>
+        <PartName>weaponSubtypeId2</PartName>
+        <Variable>AimingTolerance</Variable>
+        <Value>0.1</Value>
+      </WeaponMod>
+    </Weapons>
+  </ServerModifiers>`
+
 ## Ammo Modifiers
 * BaseDamage
 > Accepts decimal values > 0
