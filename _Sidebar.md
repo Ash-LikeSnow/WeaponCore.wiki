@@ -4,6 +4,8 @@
 
 * [Changes and Additions in CoreSystems](https://github.com/sstixrud/WeaponCore/wiki/Changes-and-Additions-in-CoreSystems)
 
+* [CoreSystems Server Config Overhaul](https://github.com/sstixrud/WeaponCore/wiki/CoreSystems-Server-Config-Options)
+
 * [Before you post an issue](https://github.com/sstixrud/WeaponCore/wiki/Before-you-post-an-issue)
 
 * [Issue Posting Guidelines](https://github.com/sstixrud/WeaponCore/wiki/Issue-Posting-Guidelines)
