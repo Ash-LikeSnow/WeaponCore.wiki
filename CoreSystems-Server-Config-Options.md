@@ -42,7 +42,7 @@
   </ServerModifiers>
 ```
 ### You can find the config file in *YourWorldSave/Storage/2496225055.sbm_CoreSystems*
-### Note that *AmmoName* takes the __AmmoRound__ field from the AmmoDef rather than the name of the AmmoDef.
+### Note that *AmmoName* takes the --AmmoRound-- field from the AmmoDef rather than the name of the AmmoDef.
 ### Currently available modifiers are listed below:
 ## Ammo Modifiers
 * BaseDamage
