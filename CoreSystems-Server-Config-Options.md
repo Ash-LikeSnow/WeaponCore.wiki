@@ -90,6 +90,8 @@
 > Accepts decimal values >= 0
 * AimingTolerance
 > Accepts decimal values >= 0
+* IdlePower
+> Accepts decimal values > 0
 
 
 ### More options, including heat and placement limitations, will be added later.
