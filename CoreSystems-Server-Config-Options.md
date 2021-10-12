@@ -67,6 +67,8 @@
 > Accepts decimal values >= 0
 * ShieldModifier
 > Accepts decimal values >= 0
+* DisableClientPredictedAmmo
+> Accepts true/false
 ### Set these to true for Energy Damage, or false for Kinetic Damage:
 * EnergyBaseDamage
 > Accepts true/false
