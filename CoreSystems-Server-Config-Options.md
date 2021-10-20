@@ -69,6 +69,8 @@
 > Accepts decimal values >= 0
 * DisableClientPredictedAmmo
 > Accepts true/false
+* FallOffDistance
+> Accepts decimal values >= 0
 ### Set these to true for Energy Damage, or false for Kinetic Damage:
 * EnergyBaseDamage
 > Accepts true/false
@@ -96,6 +98,4 @@
 > Accepts decimal values > 0
 * HeatSinkRate
 > Accepts integer values >= 0
-* FallOffDistance
-> Accepts decimal values >= 0
 ### More options, including heat and placement limitations, will be added later.
