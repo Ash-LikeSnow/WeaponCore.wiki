@@ -94,6 +94,8 @@
 > Accepts decimal values >= 0
 * IdlePower
 > Accepts decimal values > 0
-
-
+* HeatSinkRate
+> Accepts integer values >= 0
+* FallOffDistance
+> Accepts decimal values >= 0
 ### More options, including heat and placement limitations, will be added later.
