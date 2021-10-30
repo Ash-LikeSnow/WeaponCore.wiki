@@ -2,7 +2,7 @@
 
 ### The layour of *CoreSystemsServer.cfg* has changed somewhat and new options have been added. You can now modify certain weapon values in your server config, as well as ammo values.
 
-## Example config section:
+## Example server modifiers section:
 ```xml
   <ServerModifiers>
     <Ammos>
