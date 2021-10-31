@@ -46,6 +46,8 @@ Fixed-Mount (Non-Turret) Weapons, rely on Parent-Grid Locks (The target selectio
 
 This line, is found in the Weapons-CS, and can be used to cause automatic-firing, if paired with self-targeting, or Parent-Grid Targeting, when Enabled.
 
+*Note* smart projectiles can phase through shooting grids hull, this is intended behavior. 
+
 ***
 
 
