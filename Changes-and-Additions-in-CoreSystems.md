@@ -1,6 +1,6 @@
 # Work in Progress
 
-### [Spreadsheet listing all changes from WeaponThread to CoreSystems](https://docs.google.com/spreadsheets/d/1GQf2qdEADOsqj3NkYY6lh9mcG6UutOR89yTZ8mJbiCc/edit#gid=0)
+### [Spreadsheet listing all changes from WeaponThread to CoreParts](https://docs.google.com/spreadsheets/d/1GQf2qdEADOsqj3NkYY6lh9mcG6UutOR89yTZ8mJbiCc/edit#gid=0)
 
 ## Incompatible changes
 * Energy/Kinetic Damage is no longer unique to shields and has been moved out of the Shields section in AmmoDef.
