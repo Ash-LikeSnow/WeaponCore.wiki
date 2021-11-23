@@ -9,11 +9,12 @@
 * Shield damage is still only one type per ammo, default value of "ShieldDefault" is treated as Energy.
 * Shields Type can now be either **Default**, **Heal**, **Bypass**, or **Emp**. **NOTE:** Bypass and Emp do nothing at the moment, and may be removed in future.
 
+### In summary, weapon mods using the old config system **(WeaponThread)** will all default to dealing only **Energy** damage until updated to the new config system **(CoreParts)**.
+
 * Burst will no longer work with a ShotsInBurst value greater than (or equal to) your magazine size.
 * Instead, you can set the weapon to load multiple magazines at once, and reload only after all have been fired.
 * If you were using this functionality, you can bring it up to date by moving your ShotsInBurst value to MagsToLoad and DelayAfterBurst to ReloadTime. Time between shots will be set by RoF as usual.
 
-### In summary, weapon mods using the old config system **(WeaponThread)** will all default to dealing only **Energy** damage until updated to the new config system **(CoreParts)**.
 ### [Link to CoreParts repository](https://github.com/sstixrud/CoreParts)
 
 
