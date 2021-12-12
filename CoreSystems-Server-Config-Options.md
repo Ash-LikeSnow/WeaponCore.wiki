@@ -75,6 +75,8 @@ In addition to **MinHudFocusDistance** there is now an option for **MaxHudFocusD
 > Accepts true/false
 * FallOffDistance
 > Accepts decimal values >= 0
+* FallOffMinMultipler
+> Accepts decimal values > 0
 ### Set these to true for Energy Damage, or false for Kinetic Damage:
 * EnergyBaseDamage
 > Accepts true/false
@@ -101,5 +103,8 @@ In addition to **MinHudFocusDistance** there is now an option for **MaxHudFocusD
 * IdlePower
 > Accepts decimal values > 0
 * HeatSinkRate
+> Accepts decimal values >= 0
+* HeatPerShot
 > Accepts integer values >= 0
+> 
 ### More options, including heat and placement limitations, will be added later.
