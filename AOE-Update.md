@@ -1,4 +1,4 @@
-# Background:
+# Background
 The legacy system of radiant, explosive, and detonation having some overlapping data and confusing options has led to a rewrite of AOE damage.  Keen explosions are no longer called, drastically increasing performance.
 
 
