@@ -34,7 +34,7 @@ Curve - drops off damage sharply as it approaches the max radius
 
 InvCurve - drops off sharply from the middle and tapers to max radius
 
-Spall - does little damage to the middle, but rapidly increases damage toward max radius
+Squeeze - does little damage to the impact point, but rapidly increases damage toward max radius.  IE, outer edge takes the most damage
 
 Pooled - each hit decreases the pool by the damage done, enforcing an upper limit
 
