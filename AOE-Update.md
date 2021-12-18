@@ -14,7 +14,7 @@ Explosive - another holdover from earlier iterations, but is roughly equivalent 
 
 
 ### Comparisons to Previous System
-Some legacy area damage types or detonation events called a Keen missile explosion method.  This Keen method generated 10 shrapnel, at a random vector, that flew at 100 m/s for up 1km and did a paltry 10 damage.
+Some legacy area damage types or detonation events called a Keen missile explosion method.  This Keen method generated 10 shrapnel, at a random vector, that flew at 100 m/s for up 1km and did 10 damage.  Each shrapnel hit of 10 damage then called a special deform method with did additional damage.
 
 ## AOE Settings
 ### Damage: (damage)
