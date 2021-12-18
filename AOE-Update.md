@@ -38,7 +38,7 @@ Spall - does little damage to the middle, but rapidly increases damage toward ma
 
 Pooled - each hit decreases the pool by the damage done, enforcing an upper limit
 
-Legacy - do not use for new weapon configs, this is an internal catch for older weapon configs
+Legacy - do not use for new weapon configs, this is an internal catch for older weapon configs (linear for explosions, pooled for radiant)
 
 ### Max Absorb: **optional** (damage)
 A soft cutoff that interrupts damage done beyond the current distance group, somewhat similar to pool, that can be applied to any falloff selection.  
