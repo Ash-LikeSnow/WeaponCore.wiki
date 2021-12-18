@@ -41,7 +41,9 @@ Pooled - each hit decreases the pool by the damage done, enforcing an upper limi
 Legacy - do not use for new weapon configs, this is an internal catch for older weapon configs
 
 ### Max Absorb: **optional** (damage)
-A soft cutoff that interrupts damage done beyond the current distance group, somewhat similar to pool, that can be applied to any falloff selection.  For example, if an AOE has blocks in range at distance 1, 2, and 3 but Max Absorb was reached/exceeded while applying damage to blocks in the distance 2 group.  In this case, the rest of the blocks at distance 2 would take damage, but further processing would stop and distance 3 would not take damage.   
+A soft cutoff that interrupts damage done beyond the current distance group, somewhat similar to pool, that can be applied to any falloff selection.  
+
+For example, an AOE impact has blocks in range at distance 1, 2, and 3.  While applying damage from lowest to highest distance, Max Absorb was reached/exceeded at some point in distance 2 group.  In this case, the rest of the blocks at distance 2 would take damage, but further processing would stop and distance 3 would not take damage.   
 
 ### Max Depth: **optional** (meters)
 Maximum depth to apply damage into the grid that was hit, along direction of hit.  Defaults to radius.
