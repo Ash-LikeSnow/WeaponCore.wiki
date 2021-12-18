@@ -8,6 +8,10 @@ AOE/Area of Effect- damage that is applied until the primary damage pool deplete
 
 Detonation- an AOE effect that only occurs once at end of projectile life
 
+Radiant- a dirty, messy old word, but can be approximated using either Pooled falloff or MaxAbsorb (more info below)
+
+Explosive - another holdover from earlier iterations, but is roughly equivalent to the new Linear falloff
+
 
 ### Comparisons to Previous System
 Some legacy area damage types or detonation events called a Keen missile explosion method.  This Keen method generated 10 shrapnel, at a random vector, that flew at 100 m/s for up 1km and did a paltry 10 damage.
