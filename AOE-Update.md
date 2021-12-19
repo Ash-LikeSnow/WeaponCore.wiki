@@ -4,9 +4,9 @@ The legacy system of radiant, explosive, and detonation having some overlapping 
 
 ## AOE & Detonation: Concepts
 ### Definitions: 
-AOE/Area of Effect (ByBlockHit)- damage that is applied until the primary damage pool depletes (in other words, until the main projectile dies)
+ByBlockHit - damage that is applied until the primary damage pool depletes (in other words, until the main projectile dies)
 
-Detonation (EndOfLife)- an AOE effect that only occurs once at end of projectile life, such as after the primary(base) damage pool is depleted
+EndOfLife - an AOE effect that only occurs once at end of projectile life, such as after the primary(base) damage pool is depleted.  Similar to "detonation"
 
 Radiant- a dirty, messy old word, but can be approximated using either Pooled falloff or MaxAbsorb (more info below)
 
