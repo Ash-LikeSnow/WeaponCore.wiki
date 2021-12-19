@@ -4,7 +4,7 @@ The legacy system of radiant, explosive, and detonation having some overlapping 
 
 ## AOE & Detonation: Concepts
 ### Definitions: 
-AOE/Area of Effect- damage that is applied until the primary damage pool depletes (in other words, until the main projectile dies)
+AOE/Area of Effect- damage that is applied upon hitting a block until the primary damage pool depletes (in other words, until the main projectile dies)
 
 Detonation- an AOE effect that only occurs once at end of projectile life
 
