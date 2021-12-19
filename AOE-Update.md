@@ -38,14 +38,13 @@ Squeeze - does little damage to the impact point, but rapidly increases damage t
 
 Pooled - each hit decreases the pool by the damage done, enforcing an upper limit (similar to legacy radiant or explosive effects)
 
-### Max Absorb: **optional** (damage)
+### Max Absorb: optional, defaults to no limit (damage)
 A soft cutoff that interrupts damage done beyond the current distance group, somewhat similar to pool, that can be applied to any falloff selection.  
 
 For example, an AOE impact has blocks in range at distance 1, 2, and 3.  While applying damage from lowest to highest distance, Max Absorb was reached/exceeded at some point in the distance 2 group.  In this case, the rest of the blocks at distance 2 would take damage, but further processing would stop and distance 3 would not take damage.   
 
-### Max Depth: **optional** (meters)
-Maximum depth to apply damage into the grid that was hit, along direction of hit.  Defaults to radius.
-Setting a high radius with a low depth would generate a "pancake" shaped hit on the surface of the target.  
+### Max Depth: optional, defaults to radius (meters)
+Maximum depth to apply damage into the grid that was hit, along direction of hit.  Setting a high radius with a low depth would generate a "pancake" shaped hit on the surface of the target.  
 
 ## AOE Shield Interactions
 ### Damage calculation:
