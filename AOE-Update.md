@@ -49,19 +49,19 @@ Setting a high radius with a low depth would generate a "pancake" shaped hit on 
 
 ## AOE Shield Interactions
 ### Damage calculation:
-AOE damage versus shields is calculated by multiplying the damage by the radius and by the falloff averages listed below.  
+AOE damage versus shields is calculated by multiplying the damage by the falloff averages listed below.  
 
-NoFalloff: 1
+NoFalloff: 1 * radius
 
-Linear: 0.55
+Linear: 0.55 * radius
 
-Curve: 0.81
+Curve: 0.81 * radius
 
-InvCurve: 0.39
+InvCurve: 0.39 * radius
 
-Spall: 0.22
+Squeeze: 0.22 * radius
 
-Pooled: Specified damage only, no modifiers.
+Pooled: 1 (no radius multiplier to respect damage as the total pool)
 
 
 
