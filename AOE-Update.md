@@ -36,9 +36,7 @@ InvCurve - drops off sharply from the middle and tapers to max radius
 
 Squeeze - does little damage to the impact point, but rapidly increases damage toward max radius.  IE, outer edge takes the most damage
 
-Pooled - each hit decreases the pool by the damage done, enforcing an upper limit
-
-Legacy - do not use for new weapon configs, this is an internal catch for older weapon configs (linear for explosions, pooled for radiant)
+Pooled - each hit decreases the pool by the damage done, enforcing an upper limit (similar to legacy radiant or explosive effects)
 
 ### Max Absorb: **optional** (damage)
 A soft cutoff that interrupts damage done beyond the current distance group, somewhat similar to pool, that can be applied to any falloff selection.  
@@ -62,6 +60,8 @@ Curve: 0.81
 InvCurve: 0.39
 
 Spall: 0.22
+
+Pooled: Specified damage only, no modifiers.
 
 
 
