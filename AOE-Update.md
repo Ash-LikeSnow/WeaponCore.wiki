@@ -4,9 +4,9 @@ The legacy system of radiant, explosive, and detonation having some overlapping 
 
 ## AOE & Detonation: Concepts
 ### Definitions: 
-ByBlockHit - damage that is applied until the primary damage pool depletes (in other words, until the main projectile dies)
+ByBlockHit - somewhat similar to the old radiant or explosive, this damage that is applied until the primary damage pool depletes (in other words, until the main projectile dies)
 
-EndOfLife - an AOE effect that only occurs once at end of projectile life, such as after the primary(base) damage pool is depleted.  Similar to "detonation"
+EndOfLife - equitable to the old "detonation," this is an AOE effect that only occurs once at end of projectile life, such as after the primary(base) damage pool is depleted.
 
 Radiant- a dirty, messy old word, but can be approximated using either Pooled falloff or MaxAbsorb (more info below)
 
@@ -14,7 +14,7 @@ Explosive - another holdover from earlier iterations, but is roughly equivalent 
 
 
 ### Comparisons to Previous System
-Some legacy area damage types or detonation events called a Keen missile explosion method.  This Keen method generated 10 shrapnel, at a random vector, that flew at 100 m/s for up 1km and did 10 damage.  Each shrapnel hit of 10 damage then called a special deform method with did additional damage.
+Some legacy area damage types or detonation events called a Keen missile explosion method.  This Keen method generated 10 shrapnel, at a random vector, that flew at 100 m/s for up 1km and did 10 damage.  Each shrapnel hit of 10 damage then called a special deform method with additional damage.  
 
 ## AOE Settings
 ### Damage: (damage)
