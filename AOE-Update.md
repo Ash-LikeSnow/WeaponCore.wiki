@@ -48,9 +48,9 @@ Maximum depth to apply damage into the grid that was hit, along direction of hit
 
 ### Shape: optional, defaults to diamond
 
-Diamond:
+Diamond - This is a high performance shape and should be utilized for ALL weapons with a radius less than 5 meters.
 
-Round:
+Round - A more circular, or spherical, shape that does have a higher processing cost.  Do NOT use for high rate of fire weapons.
 
 ## AOE Shield Interactions
 ### Damage calculation:
