@@ -46,6 +46,12 @@ For example, an AOE impact has blocks in range at distance 1, 2, and 3.  While a
 ### Max Depth: optional, defaults to radius (meters)
 Maximum depth to apply damage into the grid that was hit, along direction of hit.  Setting a high radius with a low depth would generate a "pancake" shaped hit on the surface of the target.  
 
+### Shape: optional, defaults to diamond
+
+Diamond:
+
+Round:
+
 ## AOE Shield Interactions
 ### Damage calculation:
 AOE damage versus shields is calculated by multiplying the damage by the falloff averages listed below.  
