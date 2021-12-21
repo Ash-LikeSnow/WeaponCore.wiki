@@ -12,7 +12,6 @@ Radiant- a dirty, messy old word, but can be approximated using either Pooled fa
 
 Explosive - another holdover from earlier iterations, but is roughly equivalent to the new Linear falloff
 
-
 ### Comparisons to Previous System
 Some legacy area damage types or detonation events called a Keen missile explosion method.  This Keen method generated 10 shrapnel, at a random vector, that flew at 100 m/s for up 1km and did 10 damage.  Each shrapnel hit of 10 damage then called a special deform method with additional damage.  
 
@@ -25,7 +24,7 @@ Maximum distance from impact point, in meters, that damage can be applied.
 
 ### Falloff:
 Options to control how damage is applied based upon distance from impact point.
-
+![](https://github.com/sstixrud/WeaponCore/blob/master/.github/Falloff.JPG)
 NoFallOff - applies the same damage to all blocks in radius
 
 Linear - drops evenly by distance from center out to max radius
@@ -48,9 +47,10 @@ Maximum depth to apply damage into the grid that was hit, along direction of hit
 
 ### Shape: optional, defaults to diamond
 
-Diamond - This is a high performance shape and should be utilized for ALL weapons with a radius less than 5 meters.
+Diamond - This is a high performance shape and should be utilized for ALL weapons with a radius less than 5 meters.![](https://github.com/sstixrud/WeaponCore/blob/master/.github/diamond.jpg)
 
 Round - A more circular, or spherical, shape that does have a higher processing cost.  Do NOT use for high rate of fire weapons.
+![](https://github.com/sstixrud/WeaponCore/blob/master/.github/round.jpg)
 
 ## AOE Shield Interactions
 ### Damage calculation:
