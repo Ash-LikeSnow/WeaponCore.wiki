@@ -47,10 +47,15 @@ Maximum depth to apply damage into the grid that was hit, along direction of hit
 
 ### Shape: optional, defaults to diamond
 
-Diamond - This is a high performance shape and should be utilized for ALL weapons with a radius less than 5 meters.![](https://github.com/sstixrud/WeaponCore/blob/master/.github/diamond.jpg)
+Diamond - This is a high performance shape and should be utilized for ALL weapons with a radius less than 5 meters.
+
+![](https://github.com/sstixrud/WeaponCore/blob/master/.github/diamond.jpg)
 
 Round - A more circular, or spherical, shape that does have a higher processing cost.  Do NOT use for high rate of fire weapons.
+
 ![](https://github.com/sstixrud/WeaponCore/blob/master/.github/round.jpg)
+
+_You can enable transparency on hits by setting debug to true in your weapon configuration.  Transparency is not permanent and will revert to normal on a reload_
 
 ## AOE Shield Interactions
 ### Damage calculation:
