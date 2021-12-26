@@ -3,13 +3,15 @@ The Shrapnel System, is an Ammo CS line set, that allows you to spawn another "P
 The System does not care, what kind of projectile, you spawn, it can be Beams, Missiles, bullets, EWAR, whatever you please, as long as you properly, identify it.
 
 ```
-            Shrapnel = new ShrapnelDef
+            Fragment = new FragmentDef // Formerly known as Shrapnel. Spawns specified ammo fragments on projectile death (via hit or detonation).
             {
-                AmmoRound = "AmmoNameHere",
-                Fragments = 100,
-                Degrees = 15,
-                Reverse = false,
-                RandomizeDir = false, 
+                AmmoRound = "", // AmmoRound field of the ammo to spawn.
+                Fragments = 100, // Number of projectiles to spawn.
+                Degrees = 15, // Cone in which to randomise direction of spawned projectiles.
+                Reverse = false, // Spawn projectiles backward instead of forward.
+                RandomizeDir = false, // Randomize between forward and backward directions.
+                DropVelocity = false, // fragments will not inherit velocity from parent.
+                Offset = 0f, // Offsets the fragment spawn by this amount, in meters (positive forward, negative for backwards).
             },
 ```
 
@@ -39,13 +41,15 @@ Your shrapnel must also have this line, set to false.
 In this case, "MyShrapnelPattern" is what you put down.
 
 ```
-            Shrapnel = new ShrapnelDef
+            Fragment = new FragmentDef
             {
                 AmmoRound = "MyShrapnelPattern",
                 Fragments = 100,
                 Degrees = 15,
                 Reverse = false,
-                RandomizeDir = false, 
+                RandomizeDir = false,
+                DropVelocity = false, 
+                Offset = 0f,
             },
 ```
 This will now spawn, your Shrapnel, 100 of them, at randomized between 0 & 15 degrees forward.
