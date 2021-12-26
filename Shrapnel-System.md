@@ -12,6 +12,7 @@ The System does not care, what kind of projectile, you spawn, it can be Beams, M
                 RandomizeDir = false, // Randomize between forward and backward directions.
                 DropVelocity = false, // fragments will not inherit velocity from parent.
                 Offset = 0f, // Offsets the fragment spawn by this amount, in meters (positive forward, negative for backwards).
+                Radial = false, // Determines if Degrees are in direction of travel, or radial/perpendicular to travel direction
             },
 ```
 
@@ -50,6 +51,7 @@ In this case, "MyShrapnelPattern" is what you put down.
                 RandomizeDir = false,
                 DropVelocity = false, 
                 Offset = 0f,
+                Radial = false,
             },
 ```
 This will now spawn, your Shrapnel, 100 of them, at randomized between 0 & 15 degrees forward.
