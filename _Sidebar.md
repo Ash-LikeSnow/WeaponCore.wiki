@@ -24,7 +24,9 @@ Weapon Properties (Page in Progress)
 
 [Ammo Properties](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Properties)
 
-[AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update) WIP
+[AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
+
+[Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System)
 
 [Damage Modifiers](https://github.com/sstixrud/WeaponCore/wiki/Damage-Modifiers)
 
