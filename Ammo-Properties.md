@@ -82,19 +82,9 @@ ObjectsHit, is an Old & alternate method of handling Penetration weapons, and ca
 
 ***
 
-## **Shrapnel Section**
+## **Shrapnel/Fragment Section**
 
-```
-  Shrapnel = new ShrapnelDef //
-            {
-                AmmoRound = "ShrapnelID",
-                Fragments = 25,
-                Degrees = 320,
-                Reverse = false,
-                RandomizeDir = false,
-            },
-```
-This is the Shrapnel System, Please visit the [Shrapnel Page.](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System)
+Fragments, or shrapnel, are spawned upon the death of the current projectile.  There are many options to control the quantity and distribution of fragments, detailed at the [Ammo - Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System) page.
 
 
 ***
