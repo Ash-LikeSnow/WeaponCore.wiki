@@ -22,21 +22,29 @@
 
 Weapon Properties (Page in Progress)
 
-[Ammo Properties](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Properties)
-
-[AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
-
-[Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System)
-
-[Damage Modifiers](https://github.com/sstixrud/WeaponCore/wiki/Damage-Modifiers)
-
-[Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting:-Turret-AI)
-
-[Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System)
-
-[SMART Projectile System (Homing, Mines, Self-Guided)](https://github.com/sstixrud/WeaponCore/wiki/Projectile-Guidance-Systems)
-
 Multi-Turret Creation (Page in Progress)
+
+[Weapon - Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting:-Turret-AI)
+
+***
+
+**Ammo Configuration**
+
+***
+
+[Ammo - General Properties](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Properties)
+
+[Ammo - AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
+
+[Ammo - Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System)
+
+[Ammo - Damage Modifiers](https://github.com/sstixrud/WeaponCore/wiki/Damage-Modifiers)
+
+[Ammo - Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System)
+
+[Ammo - Guidance System (Homing, Mines, Self-Guided)](https://github.com/sstixrud/WeaponCore/wiki/Projectile-Guidance-Systems)
+
+
 
 Ammo Visual Effects (Page in Progress)
 
