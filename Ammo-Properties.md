@@ -227,51 +227,10 @@ Damage reduced in this fashion, is dealt to the Shield as Energy Type Damage.
 ***
 ## **Area Of Effect Section**
 
-```
-    AreaEffect = new AreaDamageDef
-            {
-                AreaEffect = Disabled, // Disabled = do not use area effect at all, Explosive, Radiant, AntiSmart, JumpNullField, JumpNullField, EnergySinkField, AnchorField, EmpField, OffenseField, NavField, DotField.
-                AreaEffectDamage = 0f, // 0 = use spillover from BaseDamage, otherwise use this value.
-                AreaEffectRadius = 1f,
-                Pulse = new PulseDef // interval measured in game ticks (60 == 1 second), pulseChance chance (0 - 100) that an entity in field will be hit
-                {
-                    Interval = 30,
-                    PulseChance = 0,
-                },
+These effects can apply damage to a range of blocks based upon custom settings.  They can be thought of as blast, explosive, splash, etc.
 
-```
-Please visit the [EWAR Page](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System), for Specifics on Entries that aren't Explosion, or Radiant.
+Please visit the [Ammo - AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update) for specifics.
 
-If Enabled, with Explosion, and a radius above 0, the Projectile will trigger this Damage AOE along its trajectory, as it travels. (Including if a Beam, across the entire length)
-
-* Explosion, uses Keen Fall-off system.
-* Radiant, deals damage to a target with the full value per.
-
-
-```
-   Explosions = new ExplosionDef
-                {
-                    NoVisuals = false,
-                    NoSound = false,
-                    Scale = 1,
-                    CustomParticle = "",
-                    CustomSound = "",
-                },
-                Detonation = new DetonateDef
-                {
-                    DetonateOnEnd = true,
-                    ArmOnlyOnHit = false,
-                    DetonationDamage = 0,
-                    DetonationRadius = 0,
-                },
-
-```
-
-CustomParticle & CustomSound, are SubtypeID Slots from your Particle SBC & Audio SBC, to select custom audio & particles for when this Projectile explodes.
-
-Detonation, is triggered when the projectile's BaseDamage Pool is depleted, Radius is in meters.
-
-Damage Numbers follows the standard, and is measured in hundreds (1 Steel plate, is 100 HP)
 
 
 ***
