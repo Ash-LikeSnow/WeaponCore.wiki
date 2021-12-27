@@ -4,8 +4,6 @@ This Wiki, contains additional Information, intended to be paired (for best resu
 
 While we work, on Transitioning to WeaponCore 2.0 & New Documention, we still have this older generation tutorial, available as a reference point:  [WeaponThread Examples](https://cdn.discordapp.com/attachments/804196401675501588/840338937296977930/WeaponThreadExamples.zip) to get a general sense of how your files should be structured.
 
-Please visit , the Thread, for more updated lines, while we work on 2.0, available here: [Weapon Thread](https://github.com/sstixrud/WeaponThread)
-
 
 ## Note From Kreeg; Wiki is Content is still being updated, checked, expanded, and Re-worked, from previous Generations, and for the new Major version.
 
