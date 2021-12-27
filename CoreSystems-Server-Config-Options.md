@@ -1,6 +1,6 @@
 # CoreSystems Server Config Overhaul
 
-### The layour of *CoreSystemsServer.cfg* has changed somewhat and new options have been added.
+### The layout of *CoreSystemsServer.cfg* has changed somewhat and new options have been added.
 In addition to **MinHudFocusDistance** there is now an option for **MaxHudFocusDistance**. This sets the maximum range at which players can HUD select an enemy grid, and defaults to 10km:
 `<MaxHudFocusDistance>10000</MaxHudFocusDistance>`
 
