@@ -3,9 +3,6 @@ This Wiki, contains additional Information, intended to be paired (for best resu
 
 WeaponCore 2.X, or CoreSystems, comprises the APIs and code base, whereas CoreParts contains the weapon, armor, or system modder-level "blueprint" for creation.  Take a look at [CoreParts](https://github.com/sstixrud/CoreParts) for the proper structure and sample files. 
 
-While we work, on Transitioning to WeaponCore 2.0 & New Documention, we still have this older generation tutorial, available as a reference point:  [WeaponThread Examples](https://cdn.discordapp.com/attachments/804196401675501588/840338937296977930/WeaponThreadExamples.zip) to get a general sense of how your files should be structured.
-
-
 ## Note From Kreeg; Wiki is Content is still being updated, checked, expanded, and Re-worked, from previous Generations, and for the new Major version.
 
 ```
