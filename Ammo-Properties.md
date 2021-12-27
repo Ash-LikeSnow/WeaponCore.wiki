@@ -276,7 +276,8 @@ Trajectory = new TrajectoryDef
                 RangeVariance = Random(start: 0, end: 0), // subtracts value from MaxTrajectory
 
 ```
-Visit the [SMART Page](https://github.com/sstixrud/WeaponCore/wiki/Projectile-Guidance-Systems), for use of the Guidance Line.
+Visit the [Ammo - Guidance System (Homing, Mines, Self-Guided)](https://github.com/sstixrud/WeaponCore/wiki/Projectile-Guidance-Systems)
+ for details on the options for the Guidance Line.
 
 `MaxLifeTime = 1500, // 0 is disabled, Measured in game ticks (6 = 100ms, 60 = 1 seconds, etc..).`, is the Max life spawn, in ticks, for the projectile, this is typically used to ensure the death of a projectile, should it fail to hit either a target or MaxTrajectory Distance.
 
