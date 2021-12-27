@@ -10,8 +10,6 @@
 
 * [Issue Posting Guidelines](https://github.com/sstixrud/WeaponCore/wiki/Issue-Posting-Guidelines)
 
-* [Your Weapon Block (Cubeblock Set-up)](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Block-Types-(Sorters,-Gatling,-MissileTurret,-Interior,-RocketLauncher))
-
 * [Chat Commands](https://github.com/sstixrud/WeaponCore/wiki/WeaponCore-Chat-Commands)
 
 ***
@@ -19,6 +17,8 @@
 **Weapon Configuration**
 
 ***
+
+[Weapon - Cubeblock Set-up](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Block-Types-(Sorters,-Gatling,-MissileTurret,-Interior,-RocketLauncher))
 
 Weapon Properties (Page in Progress)
 
