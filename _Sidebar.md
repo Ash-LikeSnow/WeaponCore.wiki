@@ -32,21 +32,21 @@ Weapon Properties (Page in Progress)
 
 [Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting:-Turret-AI)
 
+[Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System)
+
+[SMART Projectile System (Homing, Mines, Self-Guided)](https://github.com/sstixrud/WeaponCore/wiki/Projectile-Guidance-Systems)
+
 Multi-Turret Creation (Page in Progress)
 
 Ammo Visual Effects (Page in Progress)
 
 ***
 
-**System Features**
+**Additional System Details**
 
 ***
 
-[Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System)
 
-[Shrapnel System (MIRV, Cluster-Weapons, Multi-Stage](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System)
-
-[SMART Projectile System (Homing, Mines, Self-Guided)](https://github.com/sstixrud/WeaponCore/wiki/Projectile-Guidance-Systems)
 
 Armor System (Page in Progress)
 
