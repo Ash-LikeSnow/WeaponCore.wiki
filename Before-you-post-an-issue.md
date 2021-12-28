@@ -6,13 +6,13 @@
 
 * Clear all contents in User Temp Folder:
 
-`UserName\AppData\Roaming\SpaceEngineers\Storage\`
+`C:\Users\UserName\AppData\Roaming\SpaceEngineers\Storage\`
 
 ***
 
 * Clear all contents in Mod Cache:
 
-`Program Files (x86)\Steam\steamapps\workshop\content\244850\`
+`C:\Program Files (x86)\Steam\steamapps\workshop\content\244850\`
 
 ***
 
@@ -34,4 +34,4 @@ In order to help address you issue I need to be able to replicate the issue myse
 
 Be sure to include a zip of all logs in WC storage folder, it can be found at:
 
-`Users\UserName\AppData\Roaming\SpaceEngineers\Storage\1918681825.sbm_WeaponCore`
+`C:\Users\UserName\AppData\Roaming\SpaceEngineers\Storage\1918681825.sbm_WeaponCore`
