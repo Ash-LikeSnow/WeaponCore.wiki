@@ -51,7 +51,7 @@ In this case, "MyShrapnelPattern" is what you put down.
                 RandomizeDir = false,
                 DropVelocity = false, 
                 Offset = 0f,
-                Radial = false,
+                Radial = 0f,
             },
 ```
 This will now spawn, your Shrapnel, 100 of them, at randomized between 0 & 15 degrees forward.
