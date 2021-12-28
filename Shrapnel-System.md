@@ -68,3 +68,16 @@ Reverse, fires this backwards, while Randomize randomizes all directions: Great 
 
 * Shrapnel, does not require the Energy Magazine type, it can do either, It is suggested to have your Shrapnel use Energy, regardless if your Main Ammo uses Physical Magazines, to ensure no odd behaviors.
 
+## Examples of Radial
+
+This is Radial=90 and Degrees=0, which produces a flat outward pattern perpendicular to the projectile trajectory.
+
+![](https://github.com/sstixrud/WeaponCore/blob/master/.github/radial90.jpg)
+
+
+This is Radial=45 and Degrees=10, which produces a hollow cone (45 deg) and a fragment cone 10 deg thick.
+
+![](https://github.com/sstixrud/WeaponCore/blob/master/.github/radial30.jpg)
+
+
+
