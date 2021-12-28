@@ -1,6 +1,6 @@
 # READ THIS BEFORE POSTING AN ISSUE
 
-### There is currently an issue with the way SE and Steam handle addons, which can cause all sorts of problems, see below:
+### There is currently an issue with the way SE and Steam handle mod downloads/updates, which can cause all sorts of problems; see below:
 
 ## What to do before posting an issue:
 
