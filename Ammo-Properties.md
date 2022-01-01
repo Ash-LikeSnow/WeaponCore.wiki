@@ -219,7 +219,7 @@ Damage reduced in this fashion, is dealt to the Shield as Energy Type Damage.
 
 These effects can apply damage to a range of blocks based upon custom settings.  They can be thought of as blast, explosive, splash, etc.  Consult [Ammo - AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update) for specifics.
 
-There is an additional group of effects, collectively called EWAR, that can be utilized as well.  They go above and beyond basic damage, with unique alterations to block or grid behavior.  Full details can be found on the [Ammo - Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System) page.
+There is an additional group of effects, collectively called EWAR, that can be utilized as well.  **IF ANY EWAR SETTING IS USED, BASE OR AOE DAMAGE WILL NOT BE APPLIED!**  They go above and beyond basic damage, with unique alterations to block or grid behavior.  Full details can be found on the [Ammo - Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System) page.
 
 
 
