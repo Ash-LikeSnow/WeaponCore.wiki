@@ -1,5 +1,6 @@
 # **Electronic Warfare System**
-IF ANY EWAR SETTING IS USED, BASE OR AOE DAMAGE WILL NOT BE APPLIED!
+**IF ANY EWAR SETTING IS USED, BASE OR AOE DAMAGE WILL NOT BE APPLIED!**
+
 Electronic Warfare System, or EWAR, is a special series of AOE Effects, used by WeaponCore.
 
 Now, it is complicated, in application, and uses several different sections that mix together.
