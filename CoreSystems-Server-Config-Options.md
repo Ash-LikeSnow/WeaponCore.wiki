@@ -61,6 +61,8 @@ In addition to **MinHudFocusDistance** there is now an option for **MaxHudFocusD
 > Accepts decimal values >= 0
 * Health
 > Accepts decimal values >= 0
+* Mass
+> Accepts decimal values >= 0
 * MaxTrajectory
 > Accepts decimal values >= 0
 * DesiredSpeed
@@ -71,6 +73,8 @@ In addition to **MinHudFocusDistance** there is now an option for **MaxHudFocusD
 > Accepts decimal values >= 0
 * ShieldModifier
 > Accepts decimal values >= 0
+* ShieldBypass
+> Accepts decimal values from 0 to 1
 * DisableClientPredictedAmmo
 > Accepts true/false
 * FallOffDistance
