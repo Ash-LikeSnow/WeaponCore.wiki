@@ -37,6 +37,8 @@ Squeeze - does little damage to the impact point, but rapidly increases damage t
 
 Pooled - each hit decreases the pool by the damage done, enforcing an upper limit (similar to legacy radiant or explosive effects)
 
+Exponential - follows an inverse power IE second block from center gets 1/2, third gets 1/3, fourth gets 1/4, etc.
+
 ### Max Absorb: optional, defaults to 0 for no limit
 This has two behaviors:  For any falloff type except pooled, this is a cutoff that stops application of damage after it's reached.  IE, a max damage limit useful for large radius weapons.
 
