@@ -44,6 +44,8 @@ Multi-Turret Creation (Page in Progress)
 
 [Ammo - Guidance System (Homing, Mines, Self-Guided)](https://github.com/sstixrud/WeaponCore/wiki/Projectile-Guidance-Systems)
 
+[Ammo - Drone Config](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Drone-Config)
+
 Ammo Visual Effects (Page in Progress)
 
 ***
