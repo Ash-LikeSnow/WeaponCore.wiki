@@ -74,6 +74,8 @@ InvCurve: 0.39 * radius
 
 Squeeze: 0.22 * radius
 
+Exponential: 0.29 * radius
+
 Pooled: 1 (no radius multiplier to respect damage as the total pool)
 
 
