@@ -6,13 +6,24 @@ Guidance, has Several Modes, and is deeply connected to several different factor
 
 ***
 ```
- Guidance = None,   //  Options; Smart , None, TravelTo, DetectFixed, DetectSmart ,DetectTravelTo
-				//  Smart, enables Tracking Definition area settings, allowing tracking of target(s), becomes Valid for Anti-Smart Fields, and targeting parameters detecting "Smart" projectiles.
-				// None, disables Smart Definition Settings. Projectile, Beam, or similar, is considered "Dumb" by targeters.
-				// TravelTo , Enables Smart Definition Settings, locks onto last known Coordinate of given Target, adjusting to strike that position
-				// DetectFixed, is used by Mines, for their blast trigger.
-				//  DetectSmart, is smart-tracking enabled once the Mine is triggered.
-				// DetectTravelTo, is used by Mines, to travel to detected coordinates, once the mine is triggered.
+Trajectory = new TrajectoryDef
+            {
+                Guidance = Smart, // None, Remote, TravelTo, Smart, DetectTravelTo, DetectSmart, DetectFixed
+//////////////////////////////////////////////////////////
+                Smarts = new SmartsDef
+                {
+                    Inaccuracy = 0f, // 0 is perfect, hit accuracy will be a random num of meters between 0 and this value.
+                    Aggressiveness = .5f, // controls how responsive tracking is.
+                    MaxLateralThrust = 0.25, // controls how sharp the trajectile may turn
+                    TrackingDelay = 5, // Measured in Shape diameter units traveled.
+                    MaxChaseTime = 0, // Measured in game ticks (6 = 100ms, 60 = 1 seconds, etc..).
+                    OverideTarget = true, // when set to true ammo picks its own target, does not use hardpoint's.
+                    MaxTargets = 0, // Number of targets allowed before ending, 0 = unlimited
+                    NoTargetExpire = false, // Expire without ever having a target at TargetLossTime
+                    Roam = false, // Roam current area after target loss
+                    KeepAliveAfterTargetLoss = false, // Whether to stop early death of projectile on target loss
+                    OffsetRatio = 0.3f, // The ratio to offset the random direction (0 to 1) 
+                    OffsetTime = 120, // how often to offset degree, measured in game ticks (6 = 100ms, 60 = 1 seconds, etc..)
 ```
 ***
 
