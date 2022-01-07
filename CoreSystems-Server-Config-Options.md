@@ -59,6 +59,8 @@ In addition to **MinHudFocusDistance** there is now an option for **MaxHudFocusD
 > Accepts decimal values >= 0
 * DetonationRadius
 > Accepts decimal values >= 0
+* HealthHitModifier
+> Accepts decimal values > 0
 * Health
 > Accepts decimal values >= 0
 * Mass
