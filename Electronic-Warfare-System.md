@@ -19,12 +19,6 @@ The types, are
 * PullField
 * PushField
 
-The AOE Section, also Accepts 
-* Explosion
-* Radiant
-
-As Options, when used in this section, these two, will trigger their damage in radius along the projectile's entire path - which has considerable use.
-
 DOT, is a direct damage type, and does not pierce shields naturally, DOT is Damage-Over-Time.
 
 
@@ -37,8 +31,6 @@ EMP & DOT EWAR Field Effects, require the target Shields to be offline, to begin
 All Other EWAR Effects, ignore shielding, and begin affecting the target grid through shields.
 
 An Exception, is EWAR Beams, which bypass shields regardless of type.
-
-Explosions & Radiant, of course, are not EWAR Types.
 
 ***
 
