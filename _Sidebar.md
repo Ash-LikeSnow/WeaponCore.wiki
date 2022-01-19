@@ -1,7 +1,7 @@
 **WeaponCore Quick Links**
 ***
 
-*[Git Version of CoreSystems & CoreParts FAQ](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
+* [Git Version of CoreSystems & CoreParts FAQ](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
 
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
 
