@@ -41,6 +41,8 @@ Multi-Turret Creation (Page in Progress)
 
 [Ammo - Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System)
 
+[Ammo - Pattern](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Pattern)
+
 [Ammo - Damage Modifiers](https://github.com/sstixrud/WeaponCore/wiki/Damage-Modifiers)
 
 [Ammo - Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System)
