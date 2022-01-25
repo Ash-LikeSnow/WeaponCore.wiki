@@ -34,4 +34,4 @@ In order to help address you issue I need to be able to replicate the issue myse
 
 Be sure to include a zip of all logs in WC storage folder, it can be found at:
 
-`C:\Users\UserName\AppData\Roaming\SpaceEngineers\Storage\1918681825.sbm_WeaponCore`
+`C:\Users\UserName\AppData\Roaming\SpaceEngineers\Storage\1918681825.sbm_CoreSystems`
