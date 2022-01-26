@@ -1,4 +1,4 @@
-The Shrapnel System, is an Ammo CS line set, that allows you to spawn another "Projectile", on the death of your current Projectile.
+The Fragment System, is an Ammo CS line set, that allows you to spawn another "Projectile", on the death of your current Projectile.
 
 The System does not care, what kind of projectile, you spawn, it can be Beams, Missiles, bullets, EWAR, whatever you please, as long as you properly, identify it.
 
@@ -23,7 +23,8 @@ The System does not care, what kind of projectile, you spawn, it can be Beams, M
                     Proximity = 0, // Starting distance from target bounding sphere to start spawning fragments, 0 disables this feature.  No spawning outside this distance
                     ParentDies = true, // Parent dies once after it spawns its last child.
                     PointAtTarget = true, // Start fragment direction pointing at Target
-                    PointType = Predict, // Point accuracy, Direct, Lead (always fire), Predict (only fire if it can hit)
+                    PointType = Predict, // Point accuracy, Direct (straight forward), Lead (always fire), Predict (only fire if it can hit)
+                    DirectAimCone = 0f, //Aim cone used for Direct fire, in degrees
                     GroupSize = 0, // Number of spawns in each group
                     GroupDelay = 0, // Delay between each group.
                 },
