@@ -140,7 +140,7 @@ A Projectile of 100 Damage, if used for this example will do;
 
 ## Shields
 
-Shields take damage in 2 types (Energy & Kinetic), this is paired to the Shield Modulation capabilities, Shields modulated reduce & increase damage from your Projectile, based on your Damage Type (Bypass deals Energy Damage, when it splits damage).
+Shields take damage in 2 types (Energy & Kinetic), this is paired to the Shield Modulation capabilities, Shields modulated reduce & increase damage from your Projectile, based on your Damage Type (Bypass deals Energy Damage to the shield, when it splits damage, the remaining damage is dealt to the grid using your BaseDamage's type).
 
 Shield Modifiers are for their specific projectile, and will not be inherited by spawned Shrapnel.
 
