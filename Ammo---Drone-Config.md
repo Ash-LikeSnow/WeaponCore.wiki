@@ -11,7 +11,17 @@ If PointAtTarget=false (this applies to the fragment, not the drone itself) and 
 ### Drone "Consumables"
 The MaxLifeTime in Trajectory determines the overall lifespan for drones.  MaxSpawns in TimedSpawns determines how many shots the drone will fire.
 
+### Obstacle Avoidance
+If CheckFutureIntersection = true in Smarts, the drone will look for obstacles in its path and try to avoid them.  The MaxSpeed is utilized to set this distance.
+
 ### Terminal Behavior
 If EndOfLife or ByBlockHit area effects are set to true (IE, the drone has a warhead on board), the drone will try to crash into the target just before its max life runs out or after it reaches MaxSpawns.
 
 If those area effects are disabled (IE, the drone doesn't have a warhead on board) then the drone will attempt to return to its parent ship just before its max life runs out, if they don't have a target, or after it reaches MaxSpawns.
+
+### Conceptual usage examples
+* A drone with a warhead (EndOfLife.Enabled=true) could be armed with two (MaxSpawns=2) missiles that fire forward (PointAtTarget=false) at the target (PointType=lead) and use their own tracking to home in.  After firing those two missiles, the drone would "kamikaze" into the target to deliver the warhead.
+
+* A drone without a warhead (EndOfLife.Enabled=false) could have a laser 'turret' onboard with no ammo limit (MaxSpawns=0) that fires at the target (PointAtTarget=true and PointType=predict or lead) as the drone orbits.  Once the drone runs low on fuel, accounting for the flight time home, (MaxLifeTime) it heads home and docks.
+
+* A drone without a warhead (EndOfLife.Enabled=false) could have a forward facing cannon (PointAtTarget=true and PointType=direct) with 50 rounds on board (MaxSpawns=50) that fires at the target as it dives in from orbiting, once the target is aligned within 5 degrees (DirectAimCone=5).  Once the drone runs low on ammo or fuel, accounting for the flight time home, (MaxLifeTime) it heads home and docks.
