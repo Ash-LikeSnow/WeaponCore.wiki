@@ -1,5 +1,12 @@
 # **Projectile Guidance Systems**
 
+**Change Notes**
+* OverideTarget = true:  Nothing will change, projectile will stick pick its own target.
+
+* OverideTarget = false and LockOnFocus = false:  The projectile will inherit the grid focus (HUD selected) target. If no target is focused, the projectile will dumbfire.
+
+* OverideTarget = false and LockOnFocus = true:  The projectile will inherit the locked on target, but ONLY if it is within the AimingTolerance cone of the weapon (i.e. if AimingTolerance = 90 the projectile will only lock on if the target is in the hemisphere in front of the launcher).  Otherwise the projectile will dumbfire. Can set AimingTolerance = 180 for full coverage.
+
 
 Guidance, has Several Modes, and is deeply connected to several different factors, to operate.
 
