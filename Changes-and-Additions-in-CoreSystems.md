@@ -8,7 +8,7 @@
 
 * Patterns can now be applied to the weapon, fragment, never, or both.  Minor bug fixed in the first run of pattern starting with the second item in the list.  Full details [here](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Pattern)
 
-* Override button added to in-game control panel, this is intended for debugging to allow a modder to force a tracking weapon to fire without a valid target.
+* Override button added to in-game control panel, this is intended for debugging/static testing to force a tracking weapon to dumbfire without a valid target.
 
 * Sound fixes/tweaks for patterns and fragments.
 
