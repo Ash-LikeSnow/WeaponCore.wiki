@@ -13,7 +13,7 @@
 
 * DPS display added to in-game control panel for weapons
 
-* Weapons without a target, or that need lockon, will display their status on the right hand HUD.
+* Weapons without a target, or that need lockon, will display their status on the right hand HUD.  Players can disable this via a new button in the weapon terminal.
 
 ## 18 December 2021
 New AOE system launched, see details [here](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
