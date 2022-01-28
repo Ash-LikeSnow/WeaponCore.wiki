@@ -1,4 +1,49 @@
-# Work in Progress
+## As of 27 January 2022
+* Drone Advanced guidance initial development launched, see [Drone Guidance](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Drone-Config) page for specifics.
+
+* New options for fragments, including advanced offsets (X,Y,Z), inherited velocity, and timed spawns, see [fragment page.](https://github.com/sstixrud/WeaponCore/wiki/Fragment-System)  Recursive/self-spawning fragments are now possible.  Please utilize a max life and max children to prevent and infinite runaway of fragment spawning.
+
+* Patterns can now be applied to the weapon, fragment, never, or both.  Minor bug fixed in the first run of pattern starting with the second item in the list.  Full details [here](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Pattern)
+
+* Override button added to in-game control panel, this is intended for debugging to allow a modder to force a tracking weapon to fire without a valid target.
+
+* Sound fixes/tweaks for patterns and fragments.
+
+* WC updates will be on an approx 2 week cycle for Steam live/stable version.  Latest working version can be found on Git, details [here](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ) on how to utilize it for development.
+
+## 18 December 2021
+New AOE system launched, see details [here](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
+
+Legacy/older configurations will still be supported, and will inherit the following properties:
+* Depth = 1m
+* Falloff Radiant, Detonation, or Explosive will be Exponential
+
+## 17 December 2021
+We've fixed a bug with smart projectiles which meant they were always picking their own target instead of inheriting the weapon's target, even if OverideTarget in the SmartsDef was set to false.
+
+The following settings will have some changes in behaviour for fixed smart launchers:
+* OverideTarget = true:
+Nothing will change, projectile will stick pick its own target.
+* OverideTarget = false and LockOnFocus = false:
+The projectile will inherit the grid focus (HUD selected) target. If no target is focused, the projectile will dumbfire.
+* OverideTarget = false and LockOnFocus = true:
+The projectile will inherit the locked on target, but ONLY if it is within the AimingTolerance cone of the weapon (i.e. if AimingTolerance = 90 the projectile will only lock on if the target is in the hemisphere in front of the launcher).  Otherwise the projectile will dumbfire. Can set AimingTolerance = 180 for full coverage.
+
+* For turrets firing smarts with OverideTarget = false, the projectiles will only track the target the turret is tracking.
+* Addendum: Turrets should now keep tracking even if Click to Fire is on. 
+## 11 December 2021
+We've rewritten the aiming code a little, which should improve aiming for many weapons.
+
+However if you currently use Offset (in HardwareDef) on a turret, you may want to check the aiming by enabling Debug in the config, as the aim position is now calculated off the elevation subpart instead of the azimuth.
+
+## 29 November 2021
+Added additional LOS checks:
+
+* Added LOS checks to turret barrels that extend outside of their bounding box and into other blocks.
+
+* Prevented weapons from firing without line of sight.
+
+## 30 October 2021 WeaponCore -> CoreSystems or "WC 2.0"
 
 ### [Spreadsheet listing all changes from WeaponThread to CoreParts](https://docs.google.com/spreadsheets/d/1GQf2qdEADOsqj3NkYY6lh9mcG6UutOR89yTZ8mJbiCc/edit#gid=0)
 
