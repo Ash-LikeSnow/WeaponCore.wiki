@@ -11,6 +11,10 @@
 
 * WC updates will be on an approx 2 week cycle for Steam live/stable version.  Latest working version can be found on Git, details [here](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ) on how to utilize it for development.
 
+* DPS display added to in-game control panel for weapons
+
+* Weapons without a target, or that need lockon, will display their status on the right hand HUD.
+
 ## 18 December 2021
 New AOE system launched, see details [here](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
 
