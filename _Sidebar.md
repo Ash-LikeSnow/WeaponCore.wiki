@@ -39,7 +39,7 @@ Multi-Turret Creation (Page in Progress)
 
 [Ammo - AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
 
-[Ammo - Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Shrapnel-System)
+[Ammo - Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Fragment-System)
 
 [Ammo - Pattern](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Pattern)
 
