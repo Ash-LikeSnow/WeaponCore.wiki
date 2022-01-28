@@ -9,7 +9,7 @@ Drones will fly toward your selected target and orbit while shooting fragments (
 If PointAtTarget=false (this applies to the fragment, not the drone itself) and PointType=direct, the drone will dive in to attack instead of orbiting while shooting.  This is equitable to the drone having a fixed weapon.  After strafing the drone will return to orbit, until it "reloads" based upon Interval or GroupSize & GroupDelay.  Aiming tolerance is set, in degrees, with DirectAimCone. 
 
 ### Drone "Consumables"
-The MaxLifeTime in Trajectory determines the overall lifespan for drones.  MaxSpawns in TimedSpawns determines how many shots the drone will fire.
+The MaxLifeTime in Trajectory determines the overall lifespan for drones.  MaxTrajectory will also limit the lifetime travel of a drone, so ensure it's high enough for your drone to return to base.  MaxSpawns in TimedSpawns determines how many shots the drone will fire.
 
 ### Obstacle Avoidance
 If CheckFutureIntersection = true in Smarts, the drone will look for obstacles in its path and try to avoid them.  The MaxSpeed is utilized to set this distance.
