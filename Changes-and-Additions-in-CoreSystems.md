@@ -1,4 +1,7 @@
-## As of 27 January 2022
+## 28 January 2022
+* Weapons without a target, or that need lockon, will display their status on the right hand HUD.  Players can disable this via a new button in the weapon terminal.
+
+## 27 January 2022
 * Drone Advanced guidance initial development launched, see [Drone Guidance](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Drone-Config) page for specifics.
 
 * New options for fragments, including advanced offsets (X,Y,Z), inherited velocity, and timed spawns, see [fragment page.](https://github.com/sstixrud/WeaponCore/wiki/Fragment-System)  Recursive/self-spawning fragments are now possible.  Please utilize a max life and max children to prevent and infinite runaway of fragment spawning.
@@ -12,8 +15,6 @@
 * WC updates will be on an approx 2 week cycle for Steam live/stable version.  Latest working version can be found on Git, details [here](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ) on how to utilize it for development.
 
 * DPS display added to in-game control panel for weapons
-
-* Weapons without a target, or that need lockon, will display their status on the right hand HUD.  Players can disable this via a new button in the weapon terminal.
 
 ## 18 December 2021
 New AOE system launched, see details [here](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
