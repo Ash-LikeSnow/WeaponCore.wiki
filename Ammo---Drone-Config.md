@@ -3,7 +3,7 @@
 
 ## Behavior
 ### Flight
-Drones will fly toward your selected target and orbit while shooting fragments (if enabled).  The orbit distance is defined by Proximity in TimedSpawns.  Fragment patterns are supported for drones.
+Drones will fly toward your selected target and orbit while shooting fragments (if enabled).  The orbit distance, added to a bounding sphere around the target, is defined by Proximity in TimedSpawns.  Fragment patterns are supported for drones.
 
 ### Strafing Attacks
 If PointAtTarget=false (this applies to the fragment, not the drone itself) and PointType=direct, the drone will dive in to attack instead of orbiting while shooting.  This is equitable to the drone having a fixed weapon.  After strafing the drone will return to orbit, until it "reloads" based upon Interval or GroupSize & GroupDelay.   
