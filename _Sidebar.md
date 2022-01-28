@@ -1,11 +1,8 @@
 **WeaponCore Quick Links**
 ***
-
-* [Git Version of CoreSystems & CoreParts FAQ](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
+* **[Changes and Additions in CoreSystems](https://github.com/sstixrud/WeaponCore/wiki/Changes-and-Additions-in-CoreSystems)**
 
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
-
-* [Changes and Additions in CoreSystems](https://github.com/sstixrud/WeaponCore/wiki/Changes-and-Additions-in-CoreSystems)
 
 * [CoreSystems Server Config Overhaul](https://github.com/sstixrud/WeaponCore/wiki/CoreSystems-Server-Config-Options)
 
@@ -14,6 +11,8 @@
 * [Issue Posting Guidelines](https://github.com/sstixrud/WeaponCore/wiki/Issue-Posting-Guidelines)
 
 * [Chat Commands](https://github.com/sstixrud/WeaponCore/wiki/WeaponCore-Chat-Commands)
+
+* [Git Version of CoreSystems & CoreParts FAQ](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
 
 ***
 
