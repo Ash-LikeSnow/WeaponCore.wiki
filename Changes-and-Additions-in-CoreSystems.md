@@ -1,9 +1,12 @@
+## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
+
 ## 2 February 2022
 * Weapon grouping/sequencing fire modes to replace Shoot Once and Click to Fire.  MP sync of projectiles.
 * Advanced Offsets for child fragments (spawned via TimedSpawns) bugfixes; they're now relative to the projectiles orientation.
+* Smart ammunition can now impact/damage the parent grid after the tracking delay and if line of sight to the target grid does not pass through the parent grids bounding box.  Note that weapons on small subgrids can impact the parent under certain circumstances.
 
 ## 28 January 2022
-* Weapons without a target, or that need lockon, will display their status on the right hand HUD.  Players can disable this via a new button in the weapon terminal.
+* Weapons without a target, or that need lockon, will display their status on the right hand HUD.  Players can disable this status message via a new button in the weapon terminal.
 
 ## 27 January 2022
 * Drone Advanced guidance initial development launched, see [Drone Guidance](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Drone-Config) page for specifics.
