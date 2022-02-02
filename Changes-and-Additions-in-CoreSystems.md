@@ -1,3 +1,7 @@
+## 2 February 2022
+* Weapon grouping/sequencing fire modes to replace Shoot Once and Click to Fire.  MP sync of projectiles.
+* Advanced Offsets for child fragments (spawned via TimedSpawns) bugfixes; they're now relative to the projectiles orientation.
+
 ## 28 January 2022
 * Weapons without a target, or that need lockon, will display their status on the right hand HUD.  Players can disable this via a new button in the weapon terminal.
 
