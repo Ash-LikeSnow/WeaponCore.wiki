@@ -1,5 +1,10 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 8 February 2022 ##
+* Custom Turret Controller WIP for Vanilla Weapon Replacer
+* Drone targeting reworked to support future assignment to point in space or friendly
+* Burst/Sequencing & associated net code improvements
+
 ## 2 February 2022
 * Weapon grouping/sequencing fire modes to replace Shoot Once and Click to Fire.  MP sync of projectiles.
 * Advanced Offsets for child fragments (spawned via TimedSpawns) bugfixes; they're now relative to the projectiles orientation.
