@@ -12,8 +12,6 @@
 
 * [Issue Posting Guidelines](https://github.com/sstixrud/WeaponCore/wiki/Issue-Posting-Guidelines)
 
-* [Chat Commands](https://github.com/sstixrud/WeaponCore/wiki/WeaponCore-Chat-Commands)
-
 * [Git Version of CoreSystems & CoreParts FAQ](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
 
 ***
