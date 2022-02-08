@@ -10,13 +10,8 @@
 
 Used to Customize the HUD (Heads-Up-Display) Position
 
+To move the hud type "/wc changehud" in chat, then use action key (numpad 0 by default) plus arrow keys to move. To resize use action key & numpad+/-
 
-```
-by default action key is numpad0, numlock has to be enabled.  To move the hud you must /wc changehud, then use action key plus arrow keys, to resize its action key + numpad+/-
-/wc setdefaults
-to restore everything to defaults
-if keys are not working on your keyboard u can /wc remap them
-```
-
+/wc setdefaults to restore everything to defaults
 
 "Numpad ." , to effect WC Hud Info
