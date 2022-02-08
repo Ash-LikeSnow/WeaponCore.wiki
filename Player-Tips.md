@@ -1,9 +1,13 @@
 # **Burst/Sequencing**
-Shoot Once, Click To Fire and even Shoot On/off has been replaced with the ability to toggle between various shoot modes.  In addition these shoot modes will respect burst counts, shoot delays and weapons sequencing configurations.
+* Shoot Once, Click To Fire and even Shoot On/off has been replaced with the ability to toggle between various shoot modes.  In addition these shoot modes will respect burst counts, shoot delays and weapons sequencing configurations.
 
-Which mode you pick depends on how you want to interact with the weapon.  You will also note that the Shoot Once action is now renamed, and is used for Key presses, either for toggling or for shoot once functionality.
+* Which mode you pick depends on how you want to interact with the weapon.  You will also note that the Shoot Once action is now renamed, and is used for Key presses, either for toggling or for shoot once functionality.
 
-By default the new shoot mode functionality is disabled.. i.e. they will auto fire if they are a turret, or respect Manual/Target Painter control per normal.
+* By default the new shoot mode functionality is disabled.. i.e. they will auto fire if they are a turret, or respect Manual/Target Painter control per normal.
+
+* Sequencing of weapon groups is in development, stay tuned!
+
+_A major driver for this change was the unsynchronized client/server updates that SE utilizes.  It created conditions where a client believed it fired, but the server did not conduct a firing action.  This would result in incorrect damage being rendered, phantom projectiles, or other discrepancies between action and result for clients.  There is now a behind-the-scenes handshake between server and client to ensure that weapon fire is synchronized._
 
 # **Help! This weapon won't shoot!**
 Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo and power, and that you have selected a target via the scroll wheel or Alt+Left Click.  To FORCE FIRE a weapon, without a target, you can utilize 'override' in the control terminal.  This will break the behavior of smart, guided, or drone munitions.
