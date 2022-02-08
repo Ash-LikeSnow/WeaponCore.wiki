@@ -2,7 +2,7 @@
 ***
 * **[Changes and Additions in CoreSystems](https://github.com/sstixrud/WeaponCore/wiki/Changes-and-Additions-in-CoreSystems)**
 
-* **[Player Tips/FAQ](https://github.com/sstixrud/WeaponCore/wiki/Player-Tips/_edit)**
+* **[Player Tips/FAQ](https://github.com/sstixrud/WeaponCore/wiki/Player-Tips)**
 
 * [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
 
