@@ -1,5 +1,12 @@
 # **Burst/Sequencing**
-Please Dark, fill me in!
+Shoot Once, Click To Fire and even Shoot On/off has been replaced with the ability to toggle between various shoot modes.  In addition these shoot modes will respect burst counts, shoot delays and weapons sequencing configurations.
+
+Which mode you pick depends on how you want to interact with the weapon.  You will also note that the Shoot Once action is now renamed, and is used for Key presses, either for toggling or for shoot once functionality.
+
+By default the new shoot mode functionality is disabled.. i.e. they will auto fire if they are a turret, or respect Manual/Target Painter control per normal.
+
+# **Help! This weapon won't shoot!**
+Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo and power, and that you have selected a target via the scroll wheel or Alt+Left Click.  To FORCE FIRE a weapon, without a target, you can utilize 'override' in the control terminal.  This will break the behavior of smart, guided, or drone munitions.
 
 # **WeaponCore Chat Commands**
 
@@ -17,4 +24,5 @@ To move the top hud type "/wc changehud" in chat, then use action key (numpad 0 
 
 /wc setdefaults to restore everything to defaults
 
-"Numpad ." , to cycle WC Hud Info
+"Numpad ." is the default to cycle WC Hud Info
+"Numpad 0" is the default Action Key
