@@ -10,11 +10,11 @@
 _A major driver for this change was the unsynchronized client/server updates that SE utilizes.  It created conditions where a client believed it fired, but the server did not conduct a firing action.  This would result in incorrect damage being rendered, phantom projectiles, or other discrepancies between action and result for clients.  There is now a behind-the-scenes handshake between server and client to ensure that weapon fire is synchronized._
 
 # **Help! This weapon won't shoot or pick a target!**
-*Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo and power, and that you have selected a target via the scroll wheel or Alt+Left Click.  
+* Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo and power, and that you have selected a target via the scroll wheel or Alt+Left Click.  
 
-*To FORCE FIRE a weapon, without a target, you can utilize 'override' in the control terminal.  This will break the behavior of smart, guided, or drone munitions.  
+* To FORCE FIRE a weapon, without a target, you can utilize 'override' in the control terminal.  This will break the behavior of smart, guided, or drone munitions.  
 
-*Turret ranges _will never_ exceed sync distance.  If your 10km turret only picks a target at 5km, check your sync distance.
+* Turret ranges _will never_ exceed sync distance.  If your 10km turret only picks a target at 5km, check your sync distance.
 
 # **WeaponCore Chat Commands**
 
