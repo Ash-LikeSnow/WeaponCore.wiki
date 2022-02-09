@@ -16,6 +16,14 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * Turret ranges _will never_ exceed sync distance.  If your 10km turret only picks a target at 5km, check your sync distance.
 
+# **WeaponCore Lead Indicator**
+
+* Each weapon, or group of weapons, that you want a lead indicator for will need to be assigned to a "Target Lead Group" in the terminal control panel, at the very bottom of the options.  
+
+* Lead indicators will be displayed while in first person view in a cockpit or camera as a line extending from the target with a dot and number.  The dot is your lead aim point, and number matches the "Target Lead Group."  Lead indicators account for both your velocity as well as the motion of the target.
+
+* If you have multiple lead groups set, an average aim point will also appear.  Note that mixing/matching weapons with drastically different velocities will result in misses against small or fast moving targets.
+
 # **WeaponCore Chat Commands**
 
 * /wc rebind (action, mouse, keyboard, info)
