@@ -10,7 +10,9 @@
 _A major driver for this change was the unsynchronized client/server updates that SE utilizes.  It created conditions where a client believed it fired, but the server did not conduct a firing action.  This would result in incorrect damage being rendered, phantom projectiles, or other discrepancies between action and result for clients.  There is now a behind-the-scenes handshake between server and client to ensure that weapon fire is synchronized.  An example of sync issues can be found [here.](https://github.com/sstixrud/WeaponCore/wiki/A-Blurb-about-Sync)_
 
 # **Help! This weapon won't shoot automatically or pick a target!**
-* Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo and power, and that you have selected a target via the scroll wheel or Alt+Left Click.  
+* Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo, power, Line of Sight, and a valid target.
+
+* The onboard AI will only target enemies (or neutrals, if the weapon is set to Target Neutrals) that have power and present some sort of threat.  This would typically include weapons but a potential collision course will also mark a grid as an eligible target.  This can be overriden in the control panel or by selecting a target via the scroll wheel or Alt+Left Click.
 
 * To FORCE FIRE a weapon, without a target, you can utilize 'override' in the control terminal.  This will break the behavior of smart, guided, or drone munitions and is meant for static testing.  
 
