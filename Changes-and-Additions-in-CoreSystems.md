@@ -1,5 +1,10 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 20 February 2022 ##
+* CTC functionality improved
+* Drone bugfixes
+* Sequencing/Burst/etc improvements (mostly net-code & not front-end)
+
 ## 12 February 2022 ##
 * Just to reiterate, beams can now interact with voxels.  Any rumors of server crashes when firing lasers at voxels have been greatly exaggerated.
 * Custom Turret Controller functional
