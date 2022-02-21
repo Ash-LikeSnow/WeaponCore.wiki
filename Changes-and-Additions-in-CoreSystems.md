@@ -1,9 +1,12 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 20 February 2022 ##
-* CTC functionality improved
-* Drone bugfixes
-* Sequencing/Burst/etc improvements (mostly net-code & not front-end)
+* More functionality and cleanup around CTCs.
+* Better aiming in gravity, more stable aiming and control in general (still more improvements coming).
+* You can now fire weapons manually when you control the CTC from camera.
+* Weapons are automatically assigned to the CTC, no need to manually configure. Tools, cameras and lights will be supported in the future.
+* Range slider is finally working properly.
+* Each weapon will hold their fire based on their own ability to hit the target.
 
 ## 12 February 2022 ##
 * Just to reiterate, beams can now interact with voxels.  Any rumors of server crashes when firing lasers at voxels have been greatly exaggerated.
