@@ -1,7 +1,7 @@
 # **Shoot Mode, Burst, and Sequencing**
 * Shoot Once, Click To Fire and even Shoot On/off has been replaced with the ability to toggle between various shoot modes.  In addition these shoot modes will respect burst counts, shoot delays and weapons sequencing configurations.
 
-* There are three optional modes:  MouseControl (Click or hold mouse button to fire), KeyToggle (cycles fire on/off), or KeyFire (sends a fire command while pressed)
+* There are three optional modes:  MouseControl (Click or hold mouse button to fire), KeyToggle (cycles fire on/off), or KeyFire (sends a fire command when pressed)
 
 * By default the Shoot Mode will be AiShoot, and the weapons will automatically track and fire if they are a turret, or respect Manual/Target Painter control per normal.
 
