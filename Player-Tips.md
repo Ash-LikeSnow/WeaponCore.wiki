@@ -1,7 +1,7 @@
 # **Shoot Mode, Burst, and Sequencing**
 * Shoot Once, Click To Fire and even Shoot On/off has been replaced with the ability to toggle between various shoot modes.  In addition these shoot modes will respect burst counts, shoot delays and weapons sequencing configurations.
 
-* There are three optional modes:  MouseControl (Click or hold mouse button to fire), KeyToggle (cycles fire on/off), or KeyFire (sends a fire command when pressed)
+* There are three optional modes:  MouseControl (Click or hold mouse button to fire), KeyToggle (cycles fire on/off), or KeyFire (sends a fire command when added to the hotbar and pressed)
 
 * By default the Shoot Mode will be AiShoot, and the weapons will automatically track and fire if they are a turret, or respect Manual/Target Painter control per normal.
 
@@ -13,7 +13,7 @@ _A major driver for this change was the unsynchronized client/server updates tha
 * Note that with WC weapons, instead of adding them to the weapons/tools list you will want to put them in a group on your hotbar to toggle shoot mode, before controlling the turret.  That way you can turn click to shoot on or off same as you do normally
 
 # **Help! This weapon won't shoot automatically or pick a target!**
-* Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo, power, Line of Sight, and a valid target.
+* Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo, power, Line of Sight, and a valid target.  If a weapon requires lockon, the right hand HUD will state "Numpad 0" which is the default action key.  While locked, your upper HUD will flash the target name in green.
 
 * The onboard AI will only target enemies (or neutrals, if the weapon is set to Target Neutrals) that have power and present some sort of threat.  This would typically include weapons but a potential collision course will also mark a grid as an eligible target.  This can be overriden in the control panel or by selecting a target via the scroll wheel or Alt+Left Click.
 
@@ -48,6 +48,10 @@ To move the top hud type "/wc changehud" in chat, then use action key (numpad 0 
 "Numpad ." is the default to cycle WC Hud Info
 "Numpad 0" is the default Action Key
 
-# ** IMPORTANT NOTE **
+***
 
-With the recent Warfare2 update the vanilla damage system has changed and the new weapons were not doing damage. My Shields Mod has been evolving along side my other WeaponCore project for years now and the list of features I cannot adequately support is long. Along with the major balance problems shields have with vanilla I have decided only minimal vanilla combat support will remain going forward. I will leave enough support in to allow shields protect grids from outside weapon fire, however that is extend of the functionality I will be supporting when using the vanilla combat system.
+# Important Note About Shields and pure Vanilla Weapons
+
+> With the recent Warfare2 update the vanilla damage system has changed and the new weapons were not doing damage. My Shields Mod has been evolving along side my other WeaponCore project for years now and the list of features I cannot adequately support is long. Along with the major balance problems shields have with vanilla I have decided only minimal vanilla combat support will remain going forward. I will leave enough support in to allow shields protect grids from outside weapon fire, however that is extend of the functionality I will be supporting when using the vanilla combat system.
+
+To use the vanilla weapons ported to WeaponCore, a replacer is available: [Vanilla Weapon Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=1931509062)
