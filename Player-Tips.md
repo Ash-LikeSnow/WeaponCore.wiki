@@ -31,8 +31,6 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 # **WeaponCore Chat Commands**
 
-* /wc rebind (action, mouse, keyboard, info)
-
 * /wc remap (action, mouse, keyboard, info)
 
 * /wc changehud 
