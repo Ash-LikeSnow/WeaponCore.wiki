@@ -16,7 +16,7 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * The WC CTC will automatically detect mounted weapons.
 
-* Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles are not supported.
+* Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles are not supported.  Keen doesn't allow modification of the vanilla CTC, so a completely new one had to be made for WC.
 
 # **Help! This weapon won't shoot automatically or pick a target!**
 * Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo, power, Line of Sight, and a valid target.  If a weapon requires lockon, the right hand HUD will state "Numpad 0" which is the default action key.  While locked, your upper HUD will flash the target name in green.
