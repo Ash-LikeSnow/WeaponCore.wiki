@@ -5,12 +5,18 @@
 
 * By default the Shoot Mode will be AiShoot, and the weapons will automatically track and fire if they are a turret, or respect Manual/Target Painter control per normal.
 
-* Sequencing of weapon groups is in development, stay tuned!
+* Burst can set the number of shots per "fire" command, up to the magazine maximum.
+
+* Sequencing is set by placing a group of weapons in the same Group (in the terminal) and then setting each weapon to a desired spot in the sequence.  IE, a group of four weapons in Group ID 1 would cycle through based on their sequence number.  You can set weapons to the same sequence number for them to fire in pairs, or more!  Recommend experimenting in Creative mode.
 
 _A major driver for this change was the unsynchronized client/server updates that SE utilizes.  It created conditions where a client believed it fired, but the server did not conduct a firing action.  This would result in incorrect damage being rendered, phantom projectiles, or other discrepancies between action and result for clients.  There is now a behind-the-scenes handshake between server and client to ensure that weapon fire is synchronized.  An example of sync issues can be found [here.](https://github.com/sstixrud/WeaponCore/wiki/A-Blurb-about-Sync)_
 
 # **Custom turret controller**
-* Note that with WC weapons, instead of adding them to the weapons/tools list you will want to put them in a group on your hotbar to toggle shoot mode, before controlling the turret.  That way you can turn click to shoot on or off same as you do normally
+* Note that with WC weapons, instead of adding them to the weapons/tools list you will want to put them in a group on your hotbar to toggle shoot mode, before controlling the turret.  That way you can turn click to shoot on or off same as you do normally.
+
+* The WC CTC will automatically detect mounted weapons.
+
+* Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles are not supported.
 
 # **Help! This weapon won't shoot automatically or pick a target!**
 * Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo, power, Line of Sight, and a valid target.  If a weapon requires lockon, the right hand HUD will state "Numpad 0" which is the default action key.  While locked, your upper HUD will flash the target name in green.
@@ -51,6 +57,6 @@ To move the top hud type "/wc changehud" in chat, then use action key (numpad 0 
 
 # Important Note About Shields and pure Vanilla Weapons
 
-> With the recent Warfare2 update the vanilla damage system has changed and the new weapons were not doing damage. My Shields Mod has been evolving along side my other WeaponCore project for years now and the list of features I cannot adequately support is long. Along with the major balance problems shields have with vanilla I have decided only minimal vanilla combat support will remain going forward. I will leave enough support in to allow shields protect grids from outside weapon fire, however that is extend of the functionality I will be supporting when using the vanilla combat system.
+> With the recent Warfare2 update the vanilla damage system has changed and the new weapons were not doing damage. My Shields Mod has been evolving along side my other WeaponCore project for years now and the list of features I cannot adequately support is long. Along with the major balance problems shields have with vanilla I have decided only minimal vanilla combat support will remain going forward. I will leave enough support in to allow shields protect grids from outside weapon fire, however that is extend of the functionality I will be supporting when using the vanilla combat system. --DarkStar
 
-To use the vanilla weapons ported to WeaponCore, a replacer is available: [Vanilla Weapon Replacer](https://steamcommunity.com/sharedfiles/filedetails/?id=1931509062)
+WeaponCore now replaces vanilla weapons by default.  Different "Vanilla Replacer" packs can be found on the workshop to suit your playstyle.
