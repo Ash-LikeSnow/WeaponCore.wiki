@@ -12,11 +12,12 @@
 _A major driver for this change was the unsynchronized client/server updates that SE utilizes.  It created conditions where a client believed it fired, but the server did not conduct a firing action.  This would result in incorrect damage being rendered, phantom projectiles, or other discrepancies between action and result for clients.  There is now a behind-the-scenes handshake between server and client to ensure that weapon fire is synchronized.  An example of sync issues can be found [here.](https://github.com/sstixrud/WeaponCore/wiki/A-Blurb-about-Sync)_
 
 # **Custom turret controller**
+
+* Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles are not supported.  Keen doesn't allow modification of the vanilla CTC, so a completely new one had to be made for WC.  Similarly, you will not see the "Setup Actions" button anymore.
+
 * Note that with WC weapons, instead of adding them to the weapons/tools list you will want to put them in a group on your hotbar to toggle shoot mode, before controlling the turret.  That way you can turn click to shoot on or off same as you do normally.
 
 * The WC CTC will automatically detect mounted weapons.
-
-* Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles are not supported.  Keen doesn't allow modification of the vanilla CTC, so a completely new one had to be made for WC.
 
 # **Help! This weapon won't shoot automatically or pick a target!**
 * Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo, power, Line of Sight, and a valid target.  If a weapon requires lockon, the right hand HUD will state "Numpad 0" which is the default action key.  While locked, your upper HUD will flash the target name in green.
