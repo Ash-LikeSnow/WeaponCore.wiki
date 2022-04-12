@@ -38,7 +38,7 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 # **WeaponCore Chat Commands**
 
-* /wc remap (action, mouse, keyboard, info)
+* /wc remap (action, mouse, keyboard, info, prev, next)
 
 * /wc changehud 
 
@@ -55,6 +55,8 @@ To move the top hud type "/wc changehud" in chat, then use action key (numpad 0 
 "Numpad ." is the default to cycle WC Hud Info
 
 "Numpad 0" is the default Action Key
+
+"Page Up" and "Page Down" are the default keys for next/previous target.
 
 ***
 
