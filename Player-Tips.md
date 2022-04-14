@@ -65,3 +65,15 @@ To move the top hud type "/wc changehud" in chat, then use action key (numpad 0 
 > With the recent Warfare2 update the vanilla damage system has changed and the new weapons were not doing damage. My Shields Mod has been evolving along side my other WeaponCore project for years now and the list of features I cannot adequately support is long. Along with the major balance problems shields have with vanilla I have decided only minimal vanilla combat support will remain going forward. I will leave enough support in to allow shields protect grids from outside weapon fire, however that is extend of the functionality I will be supporting when using the vanilla combat system. --DarkStar
 
 WeaponCore now replaces vanilla weapons by default.  Different "Vanilla Replacer" packs can be found on the workshop to suit your playstyle.
+
+# Additional Background on the Custom Turret Controller
+
+> Alright so let's cover what & WHY the CTC truly is.  2 parts- 
+A: Give fixed weapons limited AI capability, capped at 800m by Keen.
+B: Give console players a consolation prize for missing out on all the fun of PBs
+
+>Now looking at the WC scene, fixed weapons are typically better versions of turreted ones, for balance purposes.  Most literally use the same ammo, since WC turrets can have a defined range different than the projectile range.  PBs work perfectly for making manually controlled turrets.  The big problem comes from folks who don't understand the Keen-imposed limits on the CTC, that demand AI control of player-made turrets from WC.  CTC modification is not exposed by Keen, so a new CTC, from scratch, had to be written.
+
+>Now we have easily broken balance (AI ranges out to max projectile range, since fixed weapons don't inherently have an AI range), a pain in the ass block that dips in/out of Keen logic land (working with rotors/hinges), and constant requests for vanilla CTC features/use cases that are superseded by existing mods or scripts. 
+
+>Bottom line- use the right tool for the job. --BDCarrillo
