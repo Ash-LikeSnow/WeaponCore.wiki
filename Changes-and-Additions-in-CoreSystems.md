@@ -1,5 +1,13 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 15 April 2022 ##
+* Max charge rate added to weapon terminal
+* PageUp/PageDown now cycle targets, and can be rebound if desired
+* Fixes for drones being spawned as shrapnel, and smoothed maneuvering for drones.
+
+## 25 February 2022 ##
+* WC lockon mechanic (default numpad 0 and blinky green HUD) removed completely.  This will eliminate issues with NPCs and reduce player confusion.
+
 ## 20 February 2022 ##
 * More functionality and cleanup around CTCs.
 * Better aiming in gravity, more stable aiming and control in general (still more improvements coming).
