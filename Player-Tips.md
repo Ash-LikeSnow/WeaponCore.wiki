@@ -62,7 +62,7 @@ To move the top hud type "/wc changehud" in chat, then use action key (numpad 0 
 
 ***
 
-# Important Note About Shields and pure Vanilla Weapons
+# Important Note About Shields and pure vanilla (not WC or WC replacer) Weapons
 
 > With the recent Warfare2 update the vanilla damage system has changed and the new weapons were not doing damage. My Shields Mod has been evolving along side my other WeaponCore project for years now and the list of features I cannot adequately support is long. Along with the major balance problems shields have with vanilla I have decided only minimal vanilla combat support will remain going forward. I will leave enough support in to allow shields protect grids from outside weapon fire, however that is extend of the functionality I will be supporting when using the vanilla combat system. --DarkStar
 
