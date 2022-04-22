@@ -19,6 +19,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * The WC CTC will automatically detect mounted weapons.
 
+* The AI range will equal the longest projectile range of the mounted weapon(s).
+
 # **Help! This weapon won't shoot automatically or pick a target!**
 * Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo, power, Line of Sight, and a valid target.  If a weapon requires lockon, the right hand HUD will state "Numpad 0" which is the default action key.  While locked, your upper HUD will flash the target name in green.
 
