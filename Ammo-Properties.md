@@ -15,6 +15,9 @@ private AmmoDef ExampleAmmoClassID => new AmmoDef // Ammo Class ID
             Mass = 220f, // in kilograms
             Health = 2, // 0 = disabled, otherwise how much damage it can take from other trajectiles before dying.
             BackKickForce = 60f,
+            DecayPerShot = 0f, // Damage to the firing weapon itself. 
+			       //float.MaxValue will drop the weapon to the first build state and destroy all components used for construction
+			       //If greater than cube integrity it will remove the cube upon firing, without causing deformation (makes it look like the whole "block" flew away)
             HardPointUsable = true, // set to false if this is a shrapnel ammoType and you don't want the turret to be able to select it directly.
 ```
 
