@@ -1,6 +1,8 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+
 ## 6 May 2022 ##
+* WaterModAPI updated to v18 from v15.  For unk reasons v15 was not registering with the Water Mod itself on servers.
 * DecayPerShot options added, float.MaxValue to drop block to first build state (keeps a weapon mount/pylon), or >cube integrity to kill the launcher (whole block "flies" away)
 * Ammo and Weapon config data is written to log folder for data mining/debugging, with headers as CSV.  See Ammostats.log and Wepstats.log
 * Damage done by each grid is now stored live and written out to Griddmgstats.log when the grid is closed.
