@@ -28,3 +28,34 @@ If those area effects are disabled (IE, the drone doesn't have a warhead on boar
 * A drone without a warhead (EndOfLife.Enabled=false) could have a laser 'turret' onboard with no ammo limit (MaxSpawns=0) that fires at the target (PointAtTarget=true and PointType=predict or lead) as the drone orbits.  Once the drone runs low on fuel, accounting for the flight time home, (MaxLifeTime) it heads home and docks.
 
 * A drone without a warhead (EndOfLife.Enabled=false) could have a forward facing cannon (PointAtTarget=true and PointType=direct) with 50 rounds on board (MaxSpawns=50) that strafes the target as it dives in from orbiting, once the target is aligned within 5 degrees (DirectAimCone=5).  Once the drone runs low on ammo or fuel, accounting for the flight time home, (MaxLifeTime) it heads home and docks.
+
+## Debug Display Options
+
+* In the weapons config, set Debug=true
+
+* Drones will have a line drawn between them and their current target, color coded as follows:
+
+Transit: Blue (headed towards a target, not orbiting)
+
+Approach: Cyan (approaching orbit from Transit, ensure a smooth transition)
+
+Kamikaze: White (final dive at a target)
+
+Return: Yellow (on final approach to the "mothership")
+
+Dock: Purple (last bit of docking manuever)
+
+Strafe: Pink (diving in to shoot at target)
+
+Escape: Red (dodging obstacle)
+
+Orbit: Green (cruising on orbit)
+
+
+* Drones will have a 10m sphere drawn around them showing their current mission:
+
+Attack: Red 
+
+Defend: Blue (heading home or to a friendly to defend)
+
+ReturnToBase: Green (heading home to dock)
