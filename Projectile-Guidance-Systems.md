@@ -153,8 +153,6 @@ MaxTargets, is found in the Smarts Area
 
 Projectile Acceleration is important, to Tracking Projectiles; It is used, to adjust the projectiles' path.
 
-MaxLateralThrust is a % of the Accel value, it only accepts up to 0.5 , or 50%, above this value, it glitches.
-
 In the current example, at 0.5f, the Projectile can turn or adjust, at 50m\s speeds.
 
 This is affected, by Aggressiveness, which controls response-time, as that controls when Adjustments are made.
