@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
-
+## 11 May 2022 ##
+* Indirect fire with Smarts=none weapons that are affected by gravity has been completely reworked and is now very accurate.
+* Indirect fire from a turret no longer requires line of sight, but may still hit intervening terrain.
+* In AreaOfDamage, Depth will accept a 0 or -1 to be disabled.
+* Corrected damage reporting from dumb projectiles to weapon for after-action logs.
 
 ## 6 May 2022 ##
 * WaterModAPI updated to v18 from v15.  For unk reasons v15 was not registering with the Water Mod itself on servers.
