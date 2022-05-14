@@ -1,9 +1,11 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 ## 11 May 2022 ##
+* Water splashes added for all projectiles using WaterModAPI methods and water surface location.  Splashes and bubbles are based on tracer size or AOE radius.
 * Indirect fire with Smarts=none weapons that are affected by gravity has been completely reworked and is now very accurate.
+* Indirect fire will default to the lower arc (assuming there are two possible arcs to the target) unless the weapon cannot depress to the lower one.
 * Indirect fire from a turret no longer requires line of sight, but may still hit intervening terrain.
 * In AreaOfDamage, Depth will accept a 0 or -1 to be disabled.
-* Corrected damage reporting from dumb projectiles to weapon for after-action logs.
+* Corrected damage reporting from  projectiles to weapon for after-action logs.
 
 ## 6 May 2022 ##
 * WaterModAPI updated to v18 from v15.  For unk reasons v15 was not registering with the Water Mod itself on servers.
