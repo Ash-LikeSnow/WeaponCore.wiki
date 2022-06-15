@@ -1,4 +1,9 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
+## 14 Jun 2022 ##
+* Weapon damage reporting will now show how a count of each weapon in the world
+* Grid damage reporting now shows the owner of the grid
+* Log entry for weapons that feel gravity, but lack advanced aiming (reminder for modders)
+
 ## 11 May 2022 ##
 * Water splashes added for all projectiles using WaterModAPI methods and water surface location.  Splashes and bubbles are based on tracer size or AOE radius.
 * Indirect fire with Smarts=none weapons that are affected by gravity has been completely reworked and is now very accurate.
