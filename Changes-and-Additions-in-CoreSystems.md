@@ -2,7 +2,10 @@
 ## 14 Jun 2022 ##
 * Weapon damage reporting will now show how a count of each weapon in the world
 * Grid damage reporting now shows the owner of the grid
-* Log entry for weapons that feel gravity, but lack advanced aiming (reminder for modders)
+* Log entry for weapons that feel gravity, but lack advanced aiming (reminder for modders) showing dropoff at max range and 1g
+* Repel PMW criteria changed to: Has any one of a control block, remote, cockpit, warhead, or thruster
+* Repel "switch to incoming" range upped to 1km
+* Incoming threat display refresh rate increased (200 ticks->30)
 
 ## 11 May 2022 ##
 * Water splashes added for all projectiles using WaterModAPI methods and water surface location.  Splashes and bubbles are based on tracer size or AOE radius.
