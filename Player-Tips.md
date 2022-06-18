@@ -40,9 +40,12 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * Each weapon, or group of weapons, that you want a lead indicator for will need to be assigned to a "Target Lead Group" in the terminal control panel, at the very bottom of the options.  
 
-* Lead indicators will be displayed while in first person view in a cockpit or camera as a line extending from the target with a dot and number.  The dot is your lead aim point, and number matches the "Target Lead Group."  Lead indicators account for both your velocity as well as the motion of the target.
+* Lead indicators will be displayed while in first person view in a cockpit or camera as a line extending from the target with a number (the target lead group you assigned).  Lead indicators account for both your velocity as well as the motion of the target.
 
-* If you have multiple lead groups set, an average aim point will also appear.  Note that mixing/matching weapons with drastically different velocities will result in misses against small or fast moving targets.
+* If you have multiple lead groups set, an average aim point circle will also appear.  Note that mixing/matching weapons with drastically different velocities will result in misses against small or fast moving targets.
+
+* In the pic below, gatling guns are group 2, and missiles are group 1.  The average circle is also visible on the line
+![](https://github.com/sstixrud/WeaponCore/blob/master/.github/lead_indicators.png)
 
 # **WeaponCore Chat Commands**
 
