@@ -1,4 +1,12 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
+## 29 Jun 2022 ##
+* MaxActiveProjectiles functional (only meant for Drones)
+* MaxReloads > 0 are enforced between sessions/saves with a persistent block history
+* MaxReloads increments by 1 for weapons that start with ammo but haven't reloaded to account for creative mode "free loads"
+* AOE fixed for blocks larger than 1x1x1 that aren't the point of impact
+* Warheads, programmable blocks, and remote controls added to checks for suspected incoming grid drones/PMWs (Incoming Threat popup)
+* Grid size switches added to weapons (terminal and hotbar)
+
 ## 14 Jun 2022 ##
 * Weapon damage reporting will now show how a count of each weapon in the world
 * Grid damage reporting now shows the owner of the grid
