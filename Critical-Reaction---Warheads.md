@@ -9,7 +9,7 @@ Critical reactions are a way to setup a projectile that spawns when a weapon is 
             Shape.Diameter = 30, // match the EOL radius
             EndOfLife.ArmOnlyOnHit = false,
             Beams.Enable = true,
-            Trajectory.MaxLifeTime = 0,
+            Trajectory.MaxLifeTime = 1,
             Trajectory.DesiredSpeed = 0,
 ```
 * In the weapon config, enable Critical Reaction and set the ammo type
