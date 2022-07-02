@@ -6,6 +6,7 @@
 * AOE fixed for blocks larger than 1x1x1 that aren't the point of impact
 * Warheads, programmable blocks, and remote controls added to checks for suspected incoming grid drones/PMWs (Incoming Threat popup)
 * Grid size switches added to weapons (terminal and hotbar)
+* Critical Reactions/warheads revised.  No longer detonate on grid splits, and are impact sensitive.  Setup details: [here](https://github.com/sstixrud/WeaponCore/wiki/Critical-Reaction---Warheads)
 
 ## 14 Jun 2022 ##
 * Weapon damage reporting will now show how a count of each weapon in the world
