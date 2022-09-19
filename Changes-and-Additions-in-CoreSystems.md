@@ -1,4 +1,7 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
+## 19 Sep 2022 ##
+* Wiki permissions test
+
 ## 2 Jul 2022 ##
 * Selection/passing of projectiles for PD was reworked.  All smart projectiles were previously (erroneously) passed.
 
