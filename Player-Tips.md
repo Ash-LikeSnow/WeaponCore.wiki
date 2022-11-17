@@ -12,7 +12,7 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 # **Custom turret controller**
 
-* Keen doesn't allow modification of the vanilla CTC (no ModAPI methods), so a completely new one had to be made for WC.  Similarly, you will not see the "Setup Actions" button anymore.  Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles are not supported.  
+* Keen doesn't allow modification of the vanilla CTC (no ModAPI methods), so a completely new one had to be made for WC.  Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles are not supported.  
 
 * The WC CTC will automatically detect mounted weapons.  Note that with WC weapons, instead of adding them to the weapons/tools list you will want to put them in a group on your hotbar to toggle manual shoot modes, before controlling the turret.  That way you can turn click to shoot on or off same as you do normally.
 
