@@ -83,6 +83,10 @@ In addition to **MinHudFocusDistance** there is now an option for **MaxHudFocusD
 > Accepts decimal values >= 0
 * FallOffMinMultipler
 > Accepts decimal values > 0
+* ByBlockHitMaxAbsorb
+> Accepts decimal values > 0
+* EndOfLifeMaxAbsorb
+> Accepts decimal values > 0
 ### Set these to true for Energy Damage, or false for Kinetic Damage:
 * EnergyBaseDamage
 > Accepts true/false
