@@ -52,7 +52,7 @@ Multi-Turret Creation (Page in Progress)
 
 [Ammo - Drone Config](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Drone-Config)
 
-Ammo Visual Effects (Page in Progress)
+[Ammo - Audio Visual](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Audio-Visual)
 
 ***
 
