@@ -14,8 +14,6 @@
 
 * [Git Version of CoreSystems & CoreParts FAQ](https://github.com/sstixrud/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
 
-* [Critical Reactions/Warheads](https://github.com/sstixrud/WeaponCore/wiki/Critical-Reaction---Warheads)
-
 ***
 
 **Weapon Configuration**
@@ -29,6 +27,9 @@ Weapon Properties (Page in Progress)
 Multi-Turret Creation (Page in Progress)
 
 [Weapon - Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting:-Turret-AI)
+
+[Weapon - Critical Reactions/Warheads](https://github.com/sstixrud/WeaponCore/wiki/Critical-Reaction---Warheads)
+
 
 ***
 
