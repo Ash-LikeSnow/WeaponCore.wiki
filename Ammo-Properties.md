@@ -181,6 +181,6 @@ Visit the [Ammo - Guidance System (Homing, Mines, Self-Guided)](https://github.c
 These are Randomizers, with min & max value ranges, that adjust these values, per projectile fired.
 
 ***
-## **AmmoGraphics, Tracer, Audio Sections **
+## **AmmoGraphics, Tracer, Audio Sections**
 
 These are the audio and visual components of your ammo, and include hit effects.  Consult [Ammo - Audio Visual](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Audio-Visual) for specifics.
