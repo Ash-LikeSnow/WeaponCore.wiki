@@ -1,6 +1,16 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
-## 19 Sep 2022 ##
-* Wiki permissions test
+## 1 Dec 2022  _Hold onto your butts..._
+* Synchronization added (meant for long-life missiles, drones, or things that may retarget after launch)
+* Drone MP mission reassignment fixed
+* Highly customizable Approaches for Smarts added
+* New Smarts proportional-navigation algo and steering options (farewell U-turns!)
+* HandWeapons functional (again) with access to HUD targeting
+* NpcSafe flag in ammo (for handweapons)
+* Advanced mode toggle to hide terminal options
+* Deformation options added to ammo
+* Decal options added for ammo hits
+* Billboard optimizations
+
 
 ## 2 Jul 2022 ##
 * Selection/passing of projectiles for PD was reworked.  All smart projectiles were previously (erroneously) passed.
