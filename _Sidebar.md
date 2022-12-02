@@ -28,6 +28,8 @@ Multi-Turret Creation (Page in Progress)
 
 [Weapon - Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting:-Turret-AI)
 
+[Weapon - Communications](https://github.com/sstixrud/WeaponCore/wiki/Weapon---Communications)
+
 [Weapon - Critical Reactions/Warheads](https://github.com/sstixrud/WeaponCore/wiki/Critical-Reaction---Warheads)
 
 
