@@ -41,13 +41,14 @@ Multi-Turret Creation (Page in Progress)
 
 [Ammo - General Properties](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Properties)
 
-[Ammo - AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
 
 [Ammo - Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Fragment-System)
 
 [Ammo - Pattern](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Pattern)
 
 [Ammo - Damage Modifiers](https://github.com/sstixrud/WeaponCore/wiki/Damage-Modifiers)
+
+[Ammo - AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
 
 [Ammo - Electronic Warfare System (EWAR)](https://github.com/sstixrud/WeaponCore/wiki/Electronic-Warfare-System)
 
