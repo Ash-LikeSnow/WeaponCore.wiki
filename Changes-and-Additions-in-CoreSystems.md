@@ -10,7 +10,7 @@
 * Deformation options added to ammo
 * Decal options added for ammo hits
 * Billboard optimizations
-
+* Target acquisition Master/Slave/Scanner concepts
 
 ## 2 Jul 2022 ##
 * Selection/passing of projectiles for PD was reworked.  All smart projectiles were previously (erroneously) passed.
