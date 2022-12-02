@@ -16,7 +16,7 @@
 
 ***
 
-* Create fresh world, adding only the Vanilla Replacement Weapon mod (No Other Mods!)
+* Create fresh world, adding only WeaponCore
 
 * Paste in two grids, make sure they are in range of each other and of enemy factions.
 
