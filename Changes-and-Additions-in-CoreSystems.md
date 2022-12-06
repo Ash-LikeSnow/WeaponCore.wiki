@@ -1,4 +1,10 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
+## 6 Dec 2022
+* Corrected drone nav to utilize a simple lateral acceleration model (like before) and fixed CheckFutureInteresections bug
+* MP WaterAPI & planet checking updated, client-side AV will now match server and respect water surface
+* Indirect fire bug fixed, where a target had LOS but no valid arc solution, resulting in a very short range shot
+
+
 ## 1 Dec 2022  _Hold onto your butts..._
 * Synchronization added (meant for long-life missiles, drones, or things that may retarget after launch)
 * Drone MP mission reassignment fixed
