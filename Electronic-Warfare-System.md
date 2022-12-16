@@ -69,7 +69,7 @@ Ewar = new EwarDef
 
 ### Specialized
 * Dot - raw damage over time
-* AntiSmart - scrambles target list of projectiles using Smart guidance
+* AntiSmart - projectiles using Smart guidance will target the projectile that's using EMP
 * JumpNull - stop any active jumps or shutdown jumpdrives
 
 ### Physics Effects (Uses Force = new PushPullDef values)
