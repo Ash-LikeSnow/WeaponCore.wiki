@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 ## 15 Dec 2022
 * MP desync conquered
+* Number of raycasts for LOS checks to random blocks limited
 
 ## 6 Dec 2022
 * Corrected drone nav to utilize a simple lateral acceleration model (like before) and fixed CheckFutureInteresections bug
