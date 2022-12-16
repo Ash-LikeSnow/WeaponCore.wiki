@@ -1,4 +1,7 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
+## 15 Dec 2022
+* MP desync conquered
+
 ## 6 Dec 2022
 * Corrected drone nav to utilize a simple lateral acceleration model (like before) and fixed CheckFutureInteresections bug
 * MP WaterAPI & planet checking updated, client-side AV will now match server and respect water surface
@@ -17,6 +20,7 @@
 * Decal options added for ammo hits
 * Billboard optimizations
 * Target acquisition Master/Slave/Scanner concepts
+* Particle world/local matrix fix, see Ammo - AV
 
 ## 2 Jul 2022 ##
 * Selection/passing of projectiles for PD was reworked.  All smart projectiles were previously (erroneously) passed.
