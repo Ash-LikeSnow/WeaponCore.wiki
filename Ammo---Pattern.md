@@ -1,5 +1,3 @@
-## Variable Descriptions
-
 ### **Patterns**
 - This is an array where you list each AmmoRound you want in the pattern
 - You can have as many as you want:
