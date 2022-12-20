@@ -1,49 +1,45 @@
-# CoreSystems Server Config Overhaul
-
-### The layout of *CoreSystemsServer.cfg* has changed somewhat and new options have been added.
-In addition to **MinHudFocusDistance** there is now an option for **MaxHudFocusDistance**. This sets the maximum range at which players can HUD select an enemy grid, and defaults to 10km:
-`<MaxHudFocusDistance>10000</MaxHudFocusDistance>`
-
-### You can now directly modify certain weapon and ammo values in your server config.
+# Any errors will cause your config file to be overwritten by a blank one.  This is an indicator that you need to resolve formatting issues.
 
 ## Example server modifiers section:
 ```xml
+<?xml version="1.0" encoding="utf-16"?>
+<ServerSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>6</Version>
+  <Debug>-1</Debug>
+  <AdvancedOptimizations>true</AdvancedOptimizations>
+  <DirectDamageModifer>1</DirectDamageModifer>
+  <AreaDamageModifer>1</AreaDamageModifer>
+  <ShieldDamageModifer>1</ShieldDamageModifer>
+  <BaseOptimizations>true</BaseOptimizations>
+  <ServerSleepSupport>false</ServerSleepSupport>
+  <DisableAi>false</DisableAi>
+  <DisableLeads>false</DisableLeads>
+  <MinHudFocusDistance>0</MinHudFocusDistance>
+  <MaxHudFocusDistance>10000</MaxHudFocusDistance>
+  <BlockModifers />
+  <ShipSizes />
   <ServerModifiers>
     <Ammos>
       <AmmoMod>
-        <AmmoName>AmmoRound1</AmmoName>
+        <AmmoName>25mm NATO</AmmoName>
         <Variable>BaseDamage</Variable>
-        <Value>1</Value>
-      </AmmoMod>
-      <AmmoMod>
-        <AmmoName>AmmoRound1</AmmoName>
-        <Variable>EnergyAreaEffectDamage</Variable>
-        <Value>false</Value>
-      </AmmoMod>
-      <AmmoMod>
-        <AmmoName>AmmoRound2</AmmoName>
-        <Variable>DesiredSpeed</Variable>
-        <Value>750</Value>
+        <Value>10</Value>
       </AmmoMod>
     </Ammos>
     <Weapons>
       <WeaponMod>
-        <PartName>WeaponSubtypeId1</PartName>
+        <PartName>LargeGatlingTurret</PartName>
         <Variable>MaxTargetDistance</Variable>
         <Value>1500</Value>
       </WeaponMod>
-      <WeaponMod>
-        <PartName>weaponSubtypeId2</PartName>
-        <Variable>DeviateShotAngle</Variable>
-        <Value>0.25</Value>
-      </WeaponMod>
-      <WeaponMod>
-        <PartName>weaponSubtypeId2</PartName>
-        <Variable>AimingTolerance</Variable>
-        <Value>0.1</Value>
-      </WeaponMod>
     </Weapons>
   </ServerModifiers>
+
+  <DisableTargetCycle>false</DisableTargetCycle>
+  <DisableHudTargetInfo>false</DisableHudTargetInfo>
+  <DisableHudReload>false</DisableHudReload>
+</ServerSettings>
+
 ```
 ### You can find the config file in *YourWorldSave/Storage/1918681825.sbm_CoreSystems*
 ### Note that *AmmoName* takes the --AmmoRound-- field from the AmmoDef rather than the name of the AmmoDef.
