@@ -1,7 +1,5 @@
 # Damage Scales
 
-This page will cover all of the damage scales.
-
 ## Modifier Values Cheat Sheet
 
 Note that modifiers are CUMULATIVE as they stack!
