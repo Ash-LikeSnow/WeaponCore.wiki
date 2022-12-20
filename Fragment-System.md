@@ -2,7 +2,7 @@
 
 * Every fragment must be on your weapons ammo list, and should be "HardpointUsable=false"
 
-* Keep in mind your Ammo's Performance cost, when Spawned in Bulk; 100 10-meter bullets is a candle, to the Bonfire of 100 Homing 20km-ranged missiles.
+* Keep in mind your ammos performance cost when spawned in bulk; 100 10-meter bullets is a candle, to the Bonfire of 100 Homing 20km-ranged missiles.  Ideally you should utilize beams that last 1 tick to mimic shrapnel from a shell.
 
 * Fragments are a full ammo projectile that can do anything a normally spawned ammo can do.  This includes additional shrapnel, which must still be on the original weapons ammo list -- Do not make an Infinity Loop, you will crash yourself.
 
