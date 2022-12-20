@@ -46,7 +46,7 @@ Multi-Turret Creation (Page in Progress)
 
 [Ammo - Pattern](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Pattern)
 
-[Ammo - Damage Modifiers](https://github.com/sstixrud/WeaponCore/wiki/Damage-Modifiers)
+[Ammo - Damage Modifiers](https://github.com/sstixrud/WeaponCore/wiki/Ammo-DamageScales)
 
 [Ammo - AOE Properties](https://github.com/sstixrud/WeaponCore/wiki/AOE-Update)
 
