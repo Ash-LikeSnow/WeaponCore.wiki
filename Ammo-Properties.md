@@ -1,56 +1,14 @@
-**Ammo Properties**
+## AmmoMagazine
+- **You do not need to make a Magazine named "Energy", there is an "Energy" AmmoMagazine entry in WeaponCore itself. Do not override it.**
 
-***
 
-## **Base Config Section**
+## Health
+- Health is the projectile's HP pool when facing Anti-Missile Weapons, and has no relation outside of EWAR & AMS.  Values for AMS & HP are in 1-3 Ranges for most projectiles.
+- Projectiles with Health are valid targets for AMS weapons.  Projectiles with a Health of 0 are NOT targetable or interceptable by AntiSmart EWAR.
 
-```
-private AmmoDef ExampleAmmoClassID => new AmmoDef // Ammo Class ID
-        {
-            AmmoMagazine = "Energy", // SubtypeId of physical ammo magazine. Use "Energy" for weapons without physical ammo.
-            AmmoRound = "Ammo 1", // Name of ammo in terminal, should be different for each ammo type used by the same weapon. Is used by Shrapnel.
-            HybridRound = false, // Use both a physical ammo magazine and energy per shot.
-            EnergyCost = 0.1f, // Scaler for energy per shot (EnergyCost * BaseDamage * (RateOfFire / 3600) * BarrelsPerShot * TrajectilesPerBarrel). Uses EffectStrength instead of BaseDamage if EWAR.
-            BaseDamage = 111f, // Direct damage; one steel plate is worth 100.
-            Mass = 0f, // In kilograms; how much force the impact will apply to the target.
-            Health = 0, // How much damage the projectile can take from other projectiles (base of 1 per hit) before dying; 0 disables this and makes the projectile untargetable.
-            BackKickForce = 0f, // Recoil. This is applied to the Parent Grid.
-            DecayPerShot = 0f, // Damage to the firing weapon itself. 
-			       //float.MaxValue will drop the weapon to the first build state and destroy all components used for construction
-			       //If greater than cube integrity it will remove the cube upon firing, without causing deformation (makes it look like the whole "block" flew away)
-            HardPointUsable = true, // Whether this is a primary ammo type fired directly by the turret. Set to false if this is a shrapnel ammoType and you don't want the turret to be able to select it directly.
-            EnergyMagazineSize = 1, // For energy weapons, how many shots to fire before reloading.
-            IgnoreWater = false, // Whether the projectile should be able to penetrate water when using WaterMod.
-            IgnoreVoxels = false, // Whether the projectile should be able to penetrate voxels.
-            Synchronize = false, // Be careful, do not use on high fire rate weapons.  Only works on drones and Smart projectiles.  Will only work on chained/staged fragments with a frag count of 1, will no longer sync once frag chain > 1.
-            HeatModifier = -1f, // Allows this ammo to modify the amount of heat the weapon produces per shot.
-            NpcSafe = false, // This is you tell npc modders that your ammo was designed with them in mind, if they tell you otherwise set this to false.
-```
-
-The Basic Header, for an Ammo
-
-` AmmoMagazine = "MagazineID",// Energy, for Energy-Based weapons`
-This is your AmmoMagazine SBC SubtypeID, allowing it to consume ammo mags. To make a weapon an energy weapon (pure energy, no magazine consumption), set this ID to "Energy".
-
-**You do not need to make a Magazine named "Energy", there is an "Energy" AmmoMagazine entry in WeaponCore itself. Do not override it.**
-
-`AmmoRound = "AmmoName",`
-
-This is the unique identifier for each ammo type, and is displayed in the terminal as the name of the ammo. Use this to specify ammos in Shrapnel and Pattern defs, and for server config ammo modifiers.
-
-`HybridRound = false, //AmmoMagazine based weapon with energy cost`
-
-This Line enables, or disables, the Energy Cost, when an Non-"Energy" Magazine ID is given.
-
-`  BaseDamage = 5000f,`
-
-This is your basic damage pool, from which the HP of the block that is hit is deducted.  Once depleted, the projectile is considered at end of life.  This value is identical to the Keen GridDamage value, where each steel plate in a block is worth 100.
-
-`   Health = 2, // 0 = disabled, otherwise how much damage it can take from other trajectiles before dying.`
-
-Health is the projectile's HP pool when facing Anti-Missile Weapons, and has no relation outside of EWAR & AMS.  Values for AMS & HP are in 1-3 Ranges for most projectiles.
-
-Projectiles with Health are valid targets for AMS weapons.  Projectiles with a Health of 0 are NOT targetable or interceptable.
+## Mass/Recoil Physics 
+- Mass is kilograms, and is multiplied by velocity upon impact.
+- BackKickForce is in newtons, and is applied to the firing grid.
 
 ```
 Mass = 220f, // in kilograms
