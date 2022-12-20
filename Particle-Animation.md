@@ -1,1 +1,0 @@
-This is undocumented. I encourage you to join the [WeaponCore Discord](https://discord.gg/qyEtQwPC5K) and ask around for help.
