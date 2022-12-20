@@ -7,96 +7,18 @@ Note that modifiers are multiplicative as they stack!
 - 2 = 200% of available damage
 - You can have any float you want, 0.01f to 10000 and higher if you desire
 
-***
-
-
-## Initial Settings
-
-```cs
-            DamageScales = new DamageScaleDef
-            {
-                MaxIntegrity = 0f, 
-                DamageVoxels = true, 
-                SelfDamage = false, 
-
-                Characters = -1f,
-```
 
 ### MaxIntegrity
-- This refers to the hit block's total HP value, when above 0, this setting is active. When Active, any block with Total HP higher than this, is Immune to this projectile's damage.
+- Any block with an integrity higher than this amount will be immune to damage.  If you want to cap damage done to blocks, consider utilizing MaxAbsorb in AOE damage types.
 
-### DamageVoxels
-- Refers to the Projectile's ability to remove voxels inside any Explosion radius if Present, or within the Projectile's Shape.
+### FallOff
+- Distance is measured as origin of the projectile to the current position.  After the projectile has travelled your set distance, falloff will start to apply.  MinMultiplier is a 0-1f field, -1 to disable, and sets how low the damage can drop.  Falloff is proportional to max trajectory, starting after Distance, and stops once MinMultiplier is reached.  
+- 0 is a valid distance entry!
 
-### SelfDamage
-- Refers to the ability to hit your own grid & turret.
-
-### Characters 
-- It is a multiplier, so a value of 0.1 results in dealing only 10% of your BaseDamage when hitting Characters.
-
-***
-
-## Falloff
-
-```cs
-                FallOff = new FallOffDef
-                {
-                    Distance = 5000, // Distance at which max damage begins falling off.
-                    MinMultipler = 0.45f, // value from 0.0f to 1f where 0.1f would be a min damage of 10% of max damage.
-                },
-```
-
-### Distance 
-- Refers to the Range from the Origin (Turret, Weapon, Projectile), that causes Damage Fall-Off To start.  0 is a valid entry, and will scale damage over the max trajectory, subject to the multiplier below.
-### MinMultiplier
-- Refers to the scaling down of Damage at the max effect. This is in %, a value of 0.1, will cause damage to reduce down to 10% at the furthest distance past "Distance" Value.  Range is from 0 to 1.  Anything less than 0 will disable falloff.
-
-
-***
-
-## Grids
-
-```cs
-                Grids = new GridSizeDef
-                {
-                    Large = -1f,
-                    Small = -1f,
-                },
-```
-This modifies Damage dealt to Grids.
-
-It is a multiplier, so a value of 0.1 results in dealing only 10% of your BaseDamage when hitting Grids.
-
-A value of 2, will result in 200% (Double Damage), if hitting Grids.
-
-Large-Grid & Small-Grid, respond to their respective grid-sizes, and are independent of each other.
-
-
-***
-
-## Armor
-
-```cs
-                Armor = new ArmorDef
-                {
-                    Armor = -1f,
-                    Light = -1f,
-                    Heavy = -1f,
-                    NonArmor = -1f,
-                },
-```
-
-### Armor
-- A global modifier for any type of armor
-
-### Light
-- A modifier for light armor
-
-### Heavy
-- A modifier for heavy armor
-
-### NonArmor
-- Anything that isn't armor, batteries, LCD's, anything.
+### Block type modifiers
+- Armor: will apply to both Light and Heavy armor modifiers.
+- Light Armor/Heavy Armor: will apply to their respective types
+- NonArmor: Anything that isn't armor, such as batteries, LCD's, etc.  Fatblocks, in general.
 
 ***
 
@@ -152,9 +74,6 @@ This is a setting for enthusiasts, who want to tweak specific damage to specific
 
 ### SubTypeId
 - The SubTypeId of the block you want to have a specific damage modifier
-
-### Modifier 
-- See [cheatsheet](https://github.com/sstixrud/WeaponCore/wiki/Ammo-DamageScales#modifier-values-cheat-sheet)
 
 ### IgnoreAllOthers
 - Any block that does not match the custom blocks defined, will be ignored (passed through) by ammo
