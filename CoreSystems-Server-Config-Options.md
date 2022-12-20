@@ -34,7 +34,6 @@
       </WeaponMod>
     </Weapons>
   </ServerModifiers>
-
   <DisableTargetCycle>false</DisableTargetCycle>
   <DisableHudTargetInfo>false</DisableHudTargetInfo>
   <DisableHudReload>false</DisableHudReload>
