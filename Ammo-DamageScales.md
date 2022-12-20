@@ -53,9 +53,9 @@ Note that modifiers are CUMULATIVE as they stack!
 ```
 
 ### Distance 
-- Refers to the Range from the Origin (Turret, Weapon, Projectile), that causes Damage Fall-Off To start.
-### MinMultipler
-- Refers to the scaling down of Damage at the max effect. This is in %, a value of 0.1, will cause damage to reduce down to 10% at the furthest distance past "Distance" Value.
+- Refers to the Range from the Origin (Turret, Weapon, Projectile), that causes Damage Fall-Off To start.  0 is a valid entry, and will scale damage over the max trajectory, subject to the multiplier below.
+### MinMultiplier
+- Refers to the scaling down of Damage at the max effect. This is in %, a value of 0.1, will cause damage to reduce down to 10% at the furthest distance past "Distance" Value.  Range is from 0 to 1.  Anything less than 0 will disable falloff.
 
 
 ***
