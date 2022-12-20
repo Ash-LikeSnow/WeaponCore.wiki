@@ -14,6 +14,7 @@
 ### FallOff
 - Distance is measured as origin of the projectile to the current position.  After the projectile has travelled your set distance, falloff will start to apply.  MinMultiplier is a 0-1f field, -1 to disable, and sets how low the damage can drop.  Falloff is proportional to max trajectory, starting after Distance, and stops once MinMultiplier is reached.  
 - 0 is a valid distance entry!
+- For example:  Weapon does 100 damage. MaxTrajectory is 1000. FallOff Distance is 500, MinMultiplier is 0.50.  At 500m, the weapon would do 100 damage, and at 1000m it would do 50 damage.  Between 500m and 1000m it would proportionally drop from 100 to 50 damage. 
 
 ### Block type modifiers
 - Armor: will apply to both Light and Heavy armor modifiers.
