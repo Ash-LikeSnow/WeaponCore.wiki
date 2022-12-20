@@ -1,8 +1,8 @@
 # Welcome to the WeaponCore Modder Wiki!
-This Wiki, contains additional Information, intended to be paired (for best results, Optional), with the Tutorial Files available on the WeaponCore Discord; Pages are constantly being updated, expanded, and added, as the Systems are changed, refined, and expanded.
 
 WeaponCore 2.X, or CoreSystems, comprises the APIs and code base, whereas CoreParts contains the weapon, armor, or system modder-level "blueprint" for creation.  Take a look at [CoreParts](https://github.com/sstixrud/CoreParts) for the proper structure and sample files. 
 
+The Weapon and Ammo entries in this Wiki are meant to supplement the comments found in the CoreParts sample files.  Only nuances, exceptions, or clarifications will be noted in the Wiki.
 
 ```
 Mod Folder
