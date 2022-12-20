@@ -14,6 +14,10 @@ A brief tutorial world that shows the various shoot and control modes in action 
 
 _A major driver for this change was the unsynchronized client/server updates that SE utilizes.  It created conditions where a client believed it fired, but the server did not conduct a firing action.  This would result in incorrect damage being rendered, phantom projectiles, or other discrepancies between action and result for clients.  There is now a behind-the-scenes handshake between server and client to ensure that weapon fire is synchronized.  An example of sync issues can be found [here.](https://github.com/sstixrud/WeaponCore/wiki/A-Blurb-about-Sync)_
 
+# **Decoys**
+
+* Unlike vanilla SE, decoys are not magic bullet attractors.  They mimic blocks based on the selected subsystem, and have an equal chance of being targeted.  For example, if you have four thrusters and one decoy set as a thruster, there's a 20% chance any of those 5 blocks would be targeted by an opponent whose weapons are set to target Thrust subsystems.
+
 # **Custom turret controller**
 
 * Keen doesn't allow modification of the vanilla CTC (no ModAPI methods), so a completely new one had to be made for WC.  Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles are not supported.  
