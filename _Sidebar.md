@@ -16,9 +16,7 @@
 
 ***
 
-**Weapon Configuration**
-
-***
+## Weapon Configuration
 
 [Weapon - Cubeblock Set-up](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Block-Types-(Sorters,-Gatling,-MissileTurret,-Interior,-RocketLauncher))
 
@@ -35,9 +33,7 @@ Multi-Turret Creation (Page in Progress)
 
 ***
 
-**Ammo Configuration**
-
-***
+## Ammo Configuration
 
 [Ammo - General Properties](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Properties)
 
@@ -63,20 +59,12 @@ Multi-Turret Creation (Page in Progress)
 
 ***
 
-**Additional System Details**
-
-***
-
-
+## Additional System Details
 
 Armor System (Page in Progress)
 
 ***
 
-**Animation System**
-
-***
+## Animation System
 
 [Animation Basics](https://github.com/sstixrud/WeaponCore/wiki/Animation-Basics)
-
-
