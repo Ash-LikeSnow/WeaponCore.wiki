@@ -1,22 +1,3 @@
-## Snippet
-
-
-```cs
-            Pattern = new PatternDef
-            {
-                Patterns = new[] { // If enabled, set of multiple ammos to fire in order instead of the main ammo.
-                    "",
-                },
-                Mode = Fragment, // Select when to activate this pattern, options: Never, Weapon, Fragment, Both 
-                TriggerChance = 1f, // This is %
-                Random = false, // This randomizes the number spawned at once, NOT the list order.
-                RandomMin = 1, 
-                RandomMax = 1,
-                SkipParent = false, // Skip the Ammo itself, in the list
-                PatternSteps = 1, // Number of Ammos activated per round, will progress in order and loop. Ignored if Random = true.
-            },
-```
-
 ## Variable Descriptions
 
 ### **Patterns**
@@ -32,18 +13,14 @@ Patterns = new[] {
 ```
 
 ### **Mode**
-- Enables the pattern for the weapon, fragments, both, or none
+- Enables the pattern for the weapon, fragments, both, or none.  Mode=Weapon would be useful for weapons that should shoot a sequence of ammo, such as solid, solid, tracer, solid.  Mode=Fragments can be utilized to add some RNG for different fragment types, or cycle left/right "guns" for a drone.
 
 ### **TriggerChance**
 - The chance that the pattern will play. [0 to 1, and any floating point number in-between]
 - If the pattern isn't triggered, the parent ammo will fire or the fragment ammo listed in fragment will spawn
 
 ### **Random**
-- On each fire, pick a random number of ammos spawned at once
-
-### **RandomMin** and **RandomMax**
-- (With random on) This is the RANGE of ammos that is available to the random ammo picker.
-
+- On each fire, pick a random number of ammos spawned at once.  This is quantity of spawns at once, not a randomized order.  The upper and lower limits are set by RandomMin and RandomMax
 
 ### **SkipParent**
 - Does not apply to mode=fragment
