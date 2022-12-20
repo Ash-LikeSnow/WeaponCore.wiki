@@ -1,3 +1,7 @@
+# **Tutorial World**
+A brief tutorial world that shows the various shoot and control modes in action can be found here:
+[https://steamcommunity.com/sharedfiles/filedetails/?id=2904121849](https://steamcommunity.com/sharedfiles/filedetails/?id=2904121849)
+
 # **Shoot Mode, Sequencing, and Burst**
 
 * There are three manual firing modes:  MouseControl (Click or hold mouse button to fire), KeyToggle (cycles fire on/off), or KeyFire (sends a fire command when added to the hotbar and pressed)
