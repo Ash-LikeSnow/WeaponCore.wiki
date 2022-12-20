@@ -1,4 +1,4 @@
-Note that modifiers are multiplicative as they stack!
+###Note that modifiers used in DamageScales are multiplicative and stack!
 
 - -1  = disabled
 - 0 = no damage
