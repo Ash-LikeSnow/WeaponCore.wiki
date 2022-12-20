@@ -1,8 +1,4 @@
-# Damage Scales
-
-## Modifier Values Cheat Sheet
-
-Note that modifiers are CUMULATIVE as they stack!
+Note that modifiers are multiplicative as they stack!
 
 - -1  = disabled
 - 0 = no damage
