@@ -22,7 +22,7 @@ Weapon Properties (Page in Progress)
 
 Multi-Turret Creation (Page in Progress)
 
-[Weapon - Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting:-Turret-AI)
+[Weapon - Targeting AI](https://github.com/sstixrud/WeaponCore/wiki/Weapon-Targeting-and-Hardpoint)
 
 [Weapon - Communications](https://github.com/sstixrud/WeaponCore/wiki/Weapon---Communications)
 
