@@ -1,4 +1,4 @@
-###Note that modifiers used in DamageScales are multiplicative and stack!
+### Note that modifiers used in DamageScales are multiplicative and stack!
 
 - -1  = disabled
 - 0 = no damage
@@ -20,3 +20,6 @@
 - Armor: will apply to both Light and Heavy armor modifiers.
 - Light Armor/Heavy Armor: will apply to their respective types
 - NonArmor: Anything that isn't armor, such as batteries, LCD's, etc.  Fatblocks, in general.
+
+### Stacking example
+- A SG Light Armor block can have FallOff, GridSize, Armor, and LightArmor multipliers applied to it
