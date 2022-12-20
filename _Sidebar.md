@@ -4,8 +4,6 @@
 
 * **[Player Tips/FAQ](https://github.com/sstixrud/WeaponCore/wiki/Player-Tips)**
 
-* [Home Page](https://github.com/sstixrud/WeaponCore/wiki)
-
 * [CoreSystems Server Config Overhaul](https://github.com/sstixrud/WeaponCore/wiki/CoreSystems-Server-Config-Options)
 
 * [Before you post an issue](https://github.com/sstixrud/WeaponCore/wiki/Before-you-post-an-issue)
