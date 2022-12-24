@@ -1,11 +1,13 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## 20 Dec 2022
+## 24 Dec 2022
 * MP desync conquered
 * Number of raycasts for LOS checks to random blocks limited
 * Voxels now block grid (HUD) and weapon targeting
 * Fixed smart launchers can intercept other projectiles
-* TimedSpawn fragments can attack other nearby projectiles
+* TimedSpawn fragments can attack other nearby projectiles (hot drone on drone action)
+* Approaches now have a rudimentary planar orbit, more suited for planetary engagements
+* Obstacle avoidance option added to Smarts, as well as a field to specify obstacle distance checks
 
 ## 6 Dec 2022
 * Corrected drone nav to utilize a simple lateral acceleration model (like before) and fixed CheckFutureInteresections bug
