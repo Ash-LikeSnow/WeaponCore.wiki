@@ -84,18 +84,36 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 # Important Note About Shields and pure vanilla (not WC or WC replacer) Weapons
 
-> With the recent Warfare2 update the vanilla damage system has changed and the new weapons were not doing damage. My Shields Mod has been evolving along side my other WeaponCore project for years now and the list of features I cannot adequately support is long. Along with the major balance problems shields have with vanilla I have decided only minimal vanilla combat support will remain going forward. I will leave enough support in to allow shields protect grids from outside weapon fire, however that is extend of the functionality I will be supporting when using the vanilla combat system. --DarkStar
+>With the recent Warfare2 update the vanilla damage system has changed and the new weapons were not doing damage. My Shields Mod has been evolving along side my other WeaponCore project for years now and the list of features I cannot adequately support is long. Along with the major balance problems shields have with vanilla I have decided only minimal vanilla combat support will remain going forward. I will leave enough support in to allow shields protect grids from outside weapon fire, however that is extend of the functionality I will be supporting when using the vanilla combat system. --DarkStar 
 
 WeaponCore now replaces vanilla weapons by default.  Different "Vanilla Replacer" packs can be found on the workshop to suit your playstyle.
 
+# December 2022 Addendum on non-WC Weapons
+>To be clear, WeaponCore disabling/removing non-WC weapon blocks is because:
+>
+>The WC team and other mod authors receive a constant stream of "bug reports" and general questions/confused users as a result of inherent incompatibilities between WeaponCore and non-WC mods based on SE/Keen Vanilla weapons. This change will do two things, it will inform users about the incompatibility and it will prevent obscure issues that have plagued users who use incompatible mods.
+>
+>I do have a "vanilla weapon whitelist" for known compatible mods. An example of such a mod is the Beam Drill mod by Gwin.
+>
+>The following is just a sample of the kinds of issues that arise due to this issue:
+>
+>1) Vanilla based turrets cannot find targets to track due to WC taking over all target tracking on a grid.
+>2) Programmable block scripts which depend on vanilla controls/actions break.
+>3) The way damage is handled is radically different between WC and non-WC weapons. This results in weird damage behavior that cannot be resolved, as well as breaks shield support and various other corner cases.
+>4) Non-WC weapons cannot show their status on the WC status huds, they also don't show up in the threat assessment that wc does (i.e. it does not know a grid is hostile).
+>5) The terminal UI is very different between vanilla and WC, this leads to user confusion and bug reports when something doesn't work the same.
+>6) When WC and non-WC is active on the same grid this leads to performance issues.
+>7) Other mods like MES that is aware of WC can get confused when both WC and non-WC exist on grids. 
+
+
 # Additional Background on the Custom Turret Controller
 
-> Alright so let's cover what & WHY the CTC truly is.  2 parts- 
+>Alright so let's cover what & WHY the CTC truly is.  2 parts- 
 A: Give fixed weapons limited AI capability, capped at 800m by Keen.
 B: Give console players a consolation prize for missing out on all the fun of PBs
-
+>
 >Now looking at the WC scene, fixed weapons are typically better versions of turreted ones, for balance purposes.  Most literally use the same ammo, since WC turrets can have a defined range different than the projectile range.  PBs work perfectly for making manually controlled turrets.  The big problem comes from folks who don't understand the Keen-imposed limits on the CTC, that demand AI control of player-made turrets from WC.  CTC modification is not exposed by Keen, so a new CTC, from scratch, had to be written.
-
+>
 >Now we have easily broken balance (AI ranges out to max projectile range, since fixed weapons don't inherently have an AI range), a pain in the ass block that dips in/out of Keen logic land (working with rotors/hinges), and constant requests for vanilla CTC features/use cases that are superseded by existing mods or scripts. 
-
+>
 >Bottom line- use the right tool for the job. --BDCarrillo
