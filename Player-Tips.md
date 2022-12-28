@@ -91,19 +91,18 @@ WeaponCore now replaces vanilla weapons by default.  Different "Vanilla Replacer
 # December 2022 Addendum on non-WC Weapons
 >To be clear, WeaponCore disabling/removing non-WC weapon blocks is because:
 >
->The WC team and other mod authors receive a constant stream of "bug reports" and general questions/confused users as a result of inherent incompatibilities between WeaponCore and non-WC mods based on SE/Keen Vanilla weapons. This change will do two things, it will inform users about the incompatibility and it will prevent obscure issues that have plagued users who use incompatible mods.
->
->I do have a "vanilla weapon whitelist" for known compatible mods. An example of such a mod is the Beam Drill mod by Gwin.
+>The WC team and other mods receive a constant stream of "bug reports" and confused users due to inherent incompatibilities between WeaponCore and mods based on Vanilla weapons.  There is a "vanilla whitelist" for known compatible mods, e.g:  Beam Drill mod by Gwin.
 >
 >The following is just a sample of the kinds of issues that arise due to this issue:
->
->1) Vanilla based turrets cannot find targets to track due to WC taking over all target tracking on a grid.
->2) Programmable block scripts which depend on vanilla controls/actions break.
->3) The way damage is handled is radically different between WC and non-WC weapons. This results in weird damage behavior that cannot be resolved, as well as breaks shield support and various other corner cases.
->4) Non-WC weapons cannot show their status on the WC status huds, they also don't show up in the threat assessment that wc does (i.e. it does not know a grid is hostile).
->5) The terminal UI is very different between vanilla and WC, this leads to user confusion and bug reports when something doesn't work the same.
->6) When WC and non-WC is active on the same grid this leads to performance issues.
->7) Supported mods (e.g. MES) cannot operate properly with WC + non-WC weapons are on a gird.
+>1) Vanilla turrets cannot find targets to track due to WC taking over all target tracking on a grid.
+>2) Vanilla fixed weapons breaking Custom Control Block.
+>3) Vanilla and WC not able to shoot down each others projectiles.
+>4) Programmable block scripts which depend on vanilla controls/actions break.
+>5) Damage is incompatible breaking WC functionality. Including shield support.
+>6) Vanilla is invisible to WC, no HUD status, grids not seen as threats, etc...
+>7) Block UI is very different, this leads to user confusion and bug reports.
+>8) When WC and non-WC is active on the same grid this leads to performance issues.
+>9) Supported mods (e.g. MES) cannot operate properly if both WC + non-WC exist on a gird.
 
 # Additional Background on the Custom Turret Controller
 
