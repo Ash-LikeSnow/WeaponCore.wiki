@@ -111,5 +111,7 @@
 > Accepts decimal values >= 0
 * HeatPerShot
 > Accepts integer values >= 0
+* BackKickForce
+> Accepts integer values >= 0
 > 
 ### More options, including heat and placement limitations, will be added later.
