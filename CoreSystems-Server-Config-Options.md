@@ -82,6 +82,8 @@
 > Accepts decimal values > 0
 * EndOfLifeMaxAbsorb
 > Accepts decimal values > 0
+* BackKickForce
+> Accepts integer values >= 0
 ### Set these to true for Energy Damage, or false for Kinetic Damage:
 * EnergyBaseDamage
 > Accepts true/false
@@ -110,8 +112,6 @@
 * HeatSinkRate
 > Accepts decimal values >= 0
 * HeatPerShot
-> Accepts integer values >= 0
-* BackKickForce
 > Accepts integer values >= 0
 > 
 ### More options, including heat and placement limitations, will be added later.
