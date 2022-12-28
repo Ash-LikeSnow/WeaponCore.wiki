@@ -103,8 +103,7 @@ WeaponCore now replaces vanilla weapons by default.  Different "Vanilla Replacer
 >4) Non-WC weapons cannot show their status on the WC status huds, they also don't show up in the threat assessment that wc does (i.e. it does not know a grid is hostile).
 >5) The terminal UI is very different between vanilla and WC, this leads to user confusion and bug reports when something doesn't work the same.
 >6) When WC and non-WC is active on the same grid this leads to performance issues.
->7) Other mods like MES that is aware of WC can get confused when both WC and non-WC exist on grids. 
-
+>7) Supported mods (e.g. MES) cannot operate properly with WC + non-WC weapons are on a gird.
 
 # Additional Background on the Custom Turret Controller
 
