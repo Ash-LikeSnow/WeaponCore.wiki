@@ -1,7 +1,7 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 29 Dec 2022
-* MaxTrackingTime (ticks) on weapons (fixed or turrets) will allow you cycle the block targets for multiple shots from the same weapon, like missile salvos.
+* MaxTrackingTime (ticks) on weapons (fixed or turrets) will allow you cycle the block targets.  Good for multiple shots from the same weapon, like missile salvos, but overkill for rapid fire/short range weapons
 * Fixed smarts that lose their target and exceed MaxTargets heading off toward 0,0,0
 
 
