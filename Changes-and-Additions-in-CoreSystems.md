@@ -3,6 +3,8 @@
 ## 29 Dec 2022
 * MaxTrackingTime (ticks) on weapons (fixed or turrets) will allow you cycle the block targets.  Good for multiple shots from the same weapon, like missile salvos, but overkill for rapid fire/short range weapons
 * Fixed smarts that lose their target and exceed MaxTargets heading off toward 0,0,0
+* ArmedWhenHit variable added for ammo, which will arm (allow AOE:EoL or Fragments) when the ammo is struck by another projectile
+* Fragments on projectile death now possible when using the TimedSpawns system
 
 
 ## 24 Dec 2022
