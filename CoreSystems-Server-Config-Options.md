@@ -37,6 +37,8 @@
   <DisableTargetCycle>false</DisableTargetCycle>
   <DisableHudTargetInfo>false</DisableHudTargetInfo>
   <DisableHudReload>false</DisableHudReload>
+  <AdvancedProjectileSync>true</AdvancedProjectileSync>
+  <UnsupportedMode>false</UnsupportedMode> 
 </ServerSettings>
 
 ```
