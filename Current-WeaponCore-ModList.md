@@ -1,3 +1,23 @@
+Aryx Weapon Enterprises [WeaponCore]
+![](https://steamuserimages-a.akamaihd.net/ugc/1840284834992970420/A101FB77C1CC01B2599C6A9EE1B4DA1E7A9A1D56/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2530716039
+
+MADAR
+![](https://steamuserimages-a.akamaihd.net/ugc/1936013571939720281/BB06D4CC42A40DEBE0AB0768E25A997A3DED1EFF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+[https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564](https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564&searchtext=weaponcore)
+
+WC Handweapons
+![](https://steamuserimages-a.akamaihd.net/ugc/1911242992201179721/EF23011A634122C252AFF7F5AFF7A5B369D3FFBE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+[https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004](https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004&searchtext=weaponcore)
+
+✺ SWSE-Armor
+![](https://steamuserimages-a.akamaihd.net/ugc/1854928960353016922/0821E72A2282FAD24C0521D86E0055E337AD658D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2794987624
+
+Stealth Drive (Cloaking)
+![](https://steamuserimages-a.akamaihd.net/ugc/1948387441154525722/0D513D4427B5F2C88CC056B88868A47729F48129/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2805859069
+
 Star Citizen Weapons (WeaponCore)
 ![](https://steamuserimages-a.akamaihd.net/ugc/1984428656363675164/C14DBDC393BD1FF4ECEDF285523B4B157E404336/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687](https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687&searchtext=weaponcore)
@@ -6,10 +26,6 @@ Q-Tech Mod Pack Reinforcement
 ![](https://steamuserimages-a.akamaihd.net/ugc/1967539065018152092/585966C77D2889975698C409B6F0EBFEB8E5130E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2891841604](https://steamcommunity.com/sharedfiles/filedetails/?id=2891841604&searchtext=weaponcore)
 
-MADAR
-![](https://steamuserimages-a.akamaihd.net/ugc/1936013571939720281/BB06D4CC42A40DEBE0AB0768E25A997A3DED1EFF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-[https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564](https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564&searchtext=weaponcore)
-
 Vanilla Reinforcement
 ![](https://steamuserimages-a.akamaihd.net/ugc/5112180131518923089/3F06F72346D817A6ED7B0AAFFD610CE209A0BE4F/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2887576913](https://steamcommunity.com/sharedfiles/filedetails/?id=2887576913&searchtext=weaponcore)
@@ -17,10 +33,6 @@ Vanilla Reinforcement
 Type 42 Heavy Anti-Equipment Magnetic Railgun-WeaponCore
 ![](https://steamuserimages-a.akamaihd.net/ugc/1910117092278860527/684D9B906879192CC8BB4376CCA38CC191419EF6/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2886763223&searchtext=weaponcore
-
-WC Handweapons
-![](https://steamuserimages-a.akamaihd.net/ugc/1911242992201179721/EF23011A634122C252AFF7F5AFF7A5B369D3FFBE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-[https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004](https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004&searchtext=weaponcore)
 
 Consty Aircraft Pack - Ordnance (Weaponcore)
 ![](https://steamuserimages-a.akamaihd.net/ugc/1887597998609022333/F6D3812A484DAADC080BE1C3E62FB7C57216DEC1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
@@ -62,6 +74,10 @@ M1-ThunderBolt-GatlingGun
 ![](https://steamuserimages-a.akamaihd.net/ugc/1832416274227638819/72DB24E32C1D2D467B1F0EF825D6E93BA8E5D07E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2819905028
 
+NorthWind Weapons
+![](https://steamuserimages-a.akamaihd.net/ugc/771743639362486862/3A59BA768D1ADFE7DBD81E0E90E1B733B6B8502C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2016817336
+
 Archer Missile Launch Bay
 ![](https://steamuserimages-a.akamaihd.net/ugc/1807644878441983284/79284FEE60199D41A612DAFF3CB29AAA313BAD23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2812591313
@@ -74,18 +90,9 @@ Consolidation Armament
 ![](https://steamuserimages-a.akamaihd.net/ugc/5087410333528105349/F37BC06593E400AE21C0F1503DA8577BB4B39DEC/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2809355711
 
-Stealth Drive (Cloaking)
-![](https://steamuserimages-a.akamaihd.net/ugc/1948387441154525722/0D513D4427B5F2C88CC056B88868A47729F48129/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2805859069
-Info: doesnt direclty need weaponcore but it only works properly i conjunction with weaponcore weapons and i think it would be very interesting for some people.
-
 The Iron Maiden
 ![](https://steamuserimages-a.akamaihd.net/ugc/1808768709296364314/563EA59E524D3F381E807ED4E6407D9639167C76/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2803055422
-
-✺ SWSE-Armor
-![](https://steamuserimages-a.akamaihd.net/ugc/1854928960353016922/0821E72A2282FAD24C0521D86E0055E337AD658D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2794987624
 
 Nyan Cat Launcher
 ![](https://steamuserimages-a.akamaihd.net/ugc/1849298342496254742/4A45F513E0D52070167BA73ED673C04B0CE4AA01/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
@@ -155,10 +162,6 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2561249458
 ![](https://steamuserimages-a.akamaihd.net/ugc/1832416274227641048/B3CD57EC8B1188DAFACDC9F5D295CA4D70CDE3A1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2559293991
 
-Aryx Weapon Enterprises [WeaponCore]
-![](https://steamuserimages-a.akamaihd.net/ugc/1840284834992970420/A101FB77C1CC01B2599C6A9EE1B4DA1E7A9A1D56/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2530716039
-
 Tiny Turret WeaponCore
 ![](https://steamuserimages-a.akamaihd.net/ugc/2018206644028214593/D7719ABC41154AA4819F04C5A86841410AF555A8/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2503771050
@@ -203,10 +206,6 @@ BattleTech WC Pack
 ![](https://steamuserimages-a.akamaihd.net/ugc/1699528882253369512/5A7EAFA40FDB7F219897ED7D3B8D6727A69D54D4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2203190156
 
-Assault Weapons Pack (August 18 Update)
-![](https://steamuserimages-a.akamaihd.net/ugc/1699533183298380476/55326970940F336EF0164EAFC4649131C6E2ED42/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2111400196
-
 [Mexpex] MWI - Weapon Collection 2 [WeaponCore]
 ![](https://steamuserimages-a.akamaihd.net/ugc/1022824477682571991/8BBCEB0126974870BB0171BCF954557D931F72AA/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2082309225
@@ -234,10 +233,6 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2030507296
 MA WeaponCore Weapons
 ![](https://steamuserimages-a.akamaihd.net/ugc/790884657194756366/60CE5CE08D5B8B12475D9E01C1C9D4CE14F7E370/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2023664724
-
-NorthWind Weapons
-![](https://steamuserimages-a.akamaihd.net/ugc/771743639362486862/3A59BA768D1ADFE7DBD81E0E90E1B733B6B8502C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2016817336
 
 WeaponCore - Replace Vanilla Weapons
 ![](https://steamuserimages-a.akamaihd.net/ugc/1848167284725450676/C7EDC18214CE597F06750C6C6D4CDD2BA544BE6A/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
