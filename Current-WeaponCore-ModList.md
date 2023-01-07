@@ -1,5 +1,5 @@
 Star Citizen Weapons (WeaponCore)
-https://steamuserimages-a.akamaihd.net/ugc/1984428656363675164/C14DBDC393BD1FF4ECEDF285523B4B157E404336/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1984428656363675164/C14DBDC393BD1FF4ECEDF285523B4B157E404336/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687](https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687&searchtext=weaponcore)
 
 Q-Tech Mod Pack Reinforcement
