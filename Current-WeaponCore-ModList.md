@@ -29,9 +29,8 @@ Vanilla Reinforcement -- https://steamcommunity.com/sharedfiles/filedetails/?id=
 Type 42 Heavy Anti-Equipment Magnetic Railgun -- https://steamcommunity.com/sharedfiles/filedetails/?id=2886763223
 ![](https://steamuserimages-a.akamaihd.net/ugc/1910117092278860527/684D9B906879192CC8BB4376CCA38CC191419EF6/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-Consty Aircraft Pack - Ordnance (Weaponcore)
+Consty Aircraft Pack  Ordnance -- https://steamcommunity.com/sharedfiles/filedetails/?id=2881339118
 ![](https://steamuserimages-a.akamaihd.net/ugc/1887597998609022333/F6D3812A484DAADC080BE1C3E62FB7C57216DEC1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-[https://steamcommunity.com/sharedfiles/filedetails/?id=2881339118](https://steamcommunity.com/sharedfiles/filedetails/?id=2881339118&searchtext=weaponcore)
 
 Lt_Alex_StarGate -- https://steamcommunity.com/sharedfiles/filedetails/?id=2880558283
 ![](https://steamuserimages-a.akamaihd.net/ugc/1881968873080735470/9284F46D13E95466038ED4876E26062A38C3E308/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
@@ -55,7 +54,6 @@ Fletcher Armaments -- https://steamcommunity.com/sharedfiles/filedetails/?id=284
 [Mexpex] MWI - Weapon Collection 3 -- https://steamcommunity.com/sharedfiles/filedetails/?id=2836691062
 ![](https://steamuserimages-a.akamaihd.net/ugc/1886462619223845014/A8166374D1FC7EF902BEB5D35DA6CDF039097C2E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-
 Star Blazers Yamato Weapons -- https://steamcommunity.com/sharedfiles/filedetails/?id=2824728487
 ![](https://steamuserimages-a.akamaihd.net/ugc/1849305712980627460/F03C86E7AF38780621EA018B2356A1574279ECC4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
@@ -64,7 +62,6 @@ M1-ThunderBolt-GatlingGun -- https://steamcommunity.com/sharedfiles/filedetails/
 
 NorthWind Weapons -- https://steamcommunity.com/sharedfiles/filedetails/?id=2016817336
 ![](https://steamuserimages-a.akamaihd.net/ugc/771743639362486862/3A59BA768D1ADFE7DBD81E0E90E1B733B6B8502C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-
 
 Archer Missile Launch Bay -- https://steamcommunity.com/sharedfiles/filedetails/?id=2812591313
 ![](https://steamuserimages-a.akamaihd.net/ugc/1807644878441983284/79284FEE60199D41A612DAFF3CB29AAA313BAD23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
