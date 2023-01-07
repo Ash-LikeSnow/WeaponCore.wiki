@@ -5,13 +5,12 @@ Aryx Weapon Enterprises -- https://steamcommunity.com/sharedfiles/filedetails/?i
 MADAR -- https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564
 ![](https://steamuserimages-a.akamaihd.net/ugc/1936013571939720281/BB06D4CC42A40DEBE0AB0768E25A997A3DED1EFF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-WC Handweapons
+WC Handweapons -- https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004
 ![](https://steamuserimages-a.akamaihd.net/ugc/1911242992201179721/EF23011A634122C252AFF7F5AFF7A5B369D3FFBE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-[https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004](https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004&searchtext=weaponcore)
 
-SWSE-Armor
+SWSE-Armor -- https://steamcommunity.com/sharedfiles/filedetails/?id=2794987624
 ![](https://steamuserimages-a.akamaihd.net/ugc/1854928960353016922/0821E72A2282FAD24C0521D86E0055E337AD658D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2794987624
+
 
 Stealth Drive (Cloaking)
 ![](https://steamuserimages-a.akamaihd.net/ugc/1948387441154525722/0D513D4427B5F2C88CC056B88868A47729F48129/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
