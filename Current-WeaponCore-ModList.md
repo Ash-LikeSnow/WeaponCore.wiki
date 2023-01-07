@@ -257,3 +257,23 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=1824060550
 MCRN RailGun VX-12 Foehammer
 ![](https://steamuserimages-a.akamaihd.net/ugc/772863038430782901/986CC8C616F7C3BDC345317C3A51235CFA4E4EE3/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=1824058403
+
+NorthWind Performance Edition.
+![](https://steamuserimages-a.akamaihd.net/ugc/1752434415323300242/3A59BA768D1ADFE7DBD81E0E90E1B733B6B8502C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2404994027
+
+TDM3's Laser Weaponry
+![](https://steamuserimages-a.akamaihd.net/ugc/1849302701518328014/11D2C93D28CA755062AD17F342224B3725B89737/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2781956968
+
+IMPAKT - Missile Systems
+![](https://steamuserimages-a.akamaihd.net/ugc/1825669424546773908/1527985C6F449313B636049ED98BE5257BE6C277/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2860576438
+
+Laser weaponry (Weapon Core)
+![](https://steamuserimages-a.akamaihd.net/ugc/2003568586227649417/684D2A397061E983BE7BFB6B9F9B93869D5C8B43/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2895379455
+
+SOBST Warfare Systems - WC
+![](https://steamuserimages-a.akamaihd.net/ugc/1755861898564688319/7C8B10948AD727F4B2C6FEB3D348FBE9F32E8A1C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+https://steamcommunity.com/sharedfiles/filedetails/?id=2854025571
