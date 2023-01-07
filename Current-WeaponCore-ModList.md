@@ -1,6 +1,6 @@
-Aryx Weapon Enterprises [WeaponCore]
+Aryx Weapon Enterprises [WeaponCore] -- https://steamcommunity.com/sharedfiles/filedetails/?id=2530716039
 ![](https://steamuserimages-a.akamaihd.net/ugc/1840284834992970420/A101FB77C1CC01B2599C6A9EE1B4DA1E7A9A1D56/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2530716039
+
 
 MADAR
 ![](https://steamuserimages-a.akamaihd.net/ugc/1936013571939720281/BB06D4CC42A40DEBE0AB0768E25A997A3DED1EFF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
