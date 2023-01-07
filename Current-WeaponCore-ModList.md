@@ -1,7 +1,6 @@
 Aryx Weapon Enterprises -- https://steamcommunity.com/sharedfiles/filedetails/?id=2530716039
 ![](https://steamuserimages-a.akamaihd.net/ugc/1840284834992970420/A101FB77C1CC01B2599C6A9EE1B4DA1E7A9A1D56/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-
 MADAR -- https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564
 ![](https://steamuserimages-a.akamaihd.net/ugc/1936013571939720281/BB06D4CC42A40DEBE0AB0768E25A997A3DED1EFF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
@@ -41,9 +40,8 @@ Guided Missiles & Rocket Pods -- https://steamcommunity.com/sharedfiles/filedeta
 VXM-08 Multi Launch Missile System -- https://steamcommunity.com/sharedfiles/filedetails/?id=2858287091
 ![](https://steamuserimages-a.akamaihd.net/ugc/1825668308029443720/DFC2253C325414D4D16CD6F92796994A0DC694CF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-XMA-41 Guardian PDS
+XMA-41 Guardian PDS -- https://steamcommunity.com/sharedfiles/filedetails/?id=2858282587
 ![](https://steamuserimages-a.akamaihd.net/ugc/1825668308029413634/3805F6848CE461FCDD1CF353FC4B610E242BB084/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2858282587
 
 Naval LB-X Series -- https://steamcommunity.com/sharedfiles/filedetails/?id=2852362966
 ![](https://steamuserimages-a.akamaihd.net/ugc/1754735193905692785/B7CF8994466FBB7434CEFD4D6AF60D293478D527/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
