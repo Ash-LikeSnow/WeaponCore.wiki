@@ -156,7 +156,7 @@ Halo UNSC Ship Weapons -- https://steamcommunity.com/sharedfiles/filedetails/?id
 Retractable Plasma Accelerator Cannon -- https://steamcommunity.com/sharedfiles/filedetails/?id=2255171772
 ![](https://steamuserimages-a.akamaihd.net/ugc/1651091521009745285/A934F48251DDBAF69DFF61D0BC6F7318FAC6C1C0/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-The Obelisk -- [Weapon Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2216423274)
+The Obelisk -- https://steamcommunity.com/sharedfiles/filedetails/?id=2216423274
 ![](https://steamuserimages-a.akamaihd.net/ugc/1591414857334780327/1DDC30191973723B9222EE1345C38DDBFF82B889/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 BattleTech Pack -- https://steamcommunity.com/sharedfiles/filedetails/?id=2203190156
@@ -199,17 +199,14 @@ Stargate Atlantis Lantean Drone Platform -- https://steamcommunity.com/sharedfil
 Octo Beam Lasers -- https://steamcommunity.com/sharedfiles/filedetails/?id=1824060550
 ![](https://steamuserimages-a.akamaihd.net/ugc/775112107293057781/22912AA3A235A9009000C10C939DB5C09B7D1875/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-MCRN RailGun VX-12 Foehammer
+MCRN RailGun VX-12 Foehammer -- https://steamcommunity.com/sharedfiles/filedetails/?id=1824058403
 ![](https://steamuserimages-a.akamaihd.net/ugc/772863038430782901/986CC8C616F7C3BDC345317C3A51235CFA4E4EE3/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=1824058403
 
 NorthWind Performance Edition -- https://steamcommunity.com/sharedfiles/filedetails/?id=2404994027
 ![](https://steamuserimages-a.akamaihd.net/ugc/1752434415323300242/3A59BA768D1ADFE7DBD81E0E90E1B733B6B8502C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-
 TDM3's Laser Weaponry -- https://steamcommunity.com/sharedfiles/filedetails/?id=2781956968
 ![](https://steamuserimages-a.akamaihd.net/ugc/1849302701518328014/11D2C93D28CA755062AD17F342224B3725B89737/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-
 
 IMPAKT - Missile Systems -- https://steamcommunity.com/sharedfiles/filedetails/?id=2860576438
 ![](https://steamuserimages-a.akamaihd.net/ugc/1825669424546773908/1527985C6F449313B636049ED98BE5257BE6C277/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
