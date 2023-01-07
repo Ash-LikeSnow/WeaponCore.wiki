@@ -11,30 +11,23 @@ WC Handweapons -- https://steamcommunity.com/sharedfiles/filedetails/?id=2882369
 SWSE-Armor -- https://steamcommunity.com/sharedfiles/filedetails/?id=2794987624
 ![](https://steamuserimages-a.akamaihd.net/ugc/1854928960353016922/0821E72A2282FAD24C0521D86E0055E337AD658D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
-
-Stealth Drive (Cloaking)
+Stealth Drive (Cloaking) -- https://steamcommunity.com/sharedfiles/filedetails/?id=2805859069
 ![](https://steamuserimages-a.akamaihd.net/ugc/1948387441154525722/0D513D4427B5F2C88CC056B88868A47729F48129/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2805859069
 
-Directed Energy Weapons
+Directed Energy Weapons -- https://steamcommunity.com/sharedfiles/filedetails/?id=2560691092
 ![](https://steamuserimages-a.akamaihd.net/ugc/1689398238802413369/BD1518D048E95622188F0055DFB8E58109A8C09E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2560691092
 
-Star Citizen Weapons (WeaponCore)
+Star Citizen Weapons -- https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687
 ![](https://steamuserimages-a.akamaihd.net/ugc/1984428656363675164/C14DBDC393BD1FF4ECEDF285523B4B157E404336/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-[https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687](https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687&searchtext=weaponcore)
 
-Q-Tech Mod Pack Reinforcement
+Q-Tech Mod Pack Reinforcement -- https://steamcommunity.com/sharedfiles/filedetails/?id=2891841604
 ![](https://steamuserimages-a.akamaihd.net/ugc/1967539065018152092/585966C77D2889975698C409B6F0EBFEB8E5130E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-[https://steamcommunity.com/sharedfiles/filedetails/?id=2891841604](https://steamcommunity.com/sharedfiles/filedetails/?id=2891841604&searchtext=weaponcore)
 
-Vanilla Reinforcement
+Vanilla Reinforcement -- https://steamcommunity.com/sharedfiles/filedetails/?id=2887576913
 ![](https://steamuserimages-a.akamaihd.net/ugc/5112180131518923089/3F06F72346D817A6ED7B0AAFFD610CE209A0BE4F/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-[https://steamcommunity.com/sharedfiles/filedetails/?id=2887576913](https://steamcommunity.com/sharedfiles/filedetails/?id=2887576913&searchtext=weaponcore)
 
-Type 42 Heavy Anti-Equipment Magnetic Railgun-WeaponCore
-![](https://steamuserimages-a.akamaihd.net/ugc/1910117092278860527/684D9B906879192CC8BB4376CCA38CC191419EF6/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
-https://steamcommunity.com/sharedfiles/filedetails/?id=2886763223&searchtext=weaponcore
+Type 42 Heavy Anti-Equipment Magnetic Railgun -- https://steamcommunity.com/sharedfiles/filedetails/?id=2886763223
+![](https://steamuserimages-a.akamaihd.net/ugc/1910117092278860527/684D9B906879192CC8BB4376CCA38CC191419EF6/?
 
 Consty Aircraft Pack - Ordnance (Weaponcore)
 ![](https://steamuserimages-a.akamaihd.net/ugc/1887597998609022333/F6D3812A484DAADC080BE1C3E62FB7C57216DEC1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
