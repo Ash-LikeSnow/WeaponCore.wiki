@@ -27,7 +27,7 @@ Vanilla Reinforcement -- https://steamcommunity.com/sharedfiles/filedetails/?id=
 ![](https://steamuserimages-a.akamaihd.net/ugc/5112180131518923089/3F06F72346D817A6ED7B0AAFFD610CE209A0BE4F/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 Type 42 Heavy Anti-Equipment Magnetic Railgun -- https://steamcommunity.com/sharedfiles/filedetails/?id=2886763223
-![](https://steamuserimages-a.akamaihd.net/ugc/1910117092278860527/684D9B906879192CC8BB4376CCA38CC191419EF6/?
+![](https://steamuserimages-a.akamaihd.net/ugc/1910117092278860527/684D9B906879192CC8BB4376CCA38CC191419EF6/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 Consty Aircraft Pack - Ordnance (Weaponcore)
 ![](https://steamuserimages-a.akamaihd.net/ugc/1887597998609022333/F6D3812A484DAADC080BE1C3E62FB7C57216DEC1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
