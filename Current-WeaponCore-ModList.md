@@ -2,7 +2,7 @@ Aryx Weapon Enterprises [WeaponCore] -- https://steamcommunity.com/sharedfiles/f
 ![](https://steamuserimages-a.akamaihd.net/ugc/1840284834992970420/A101FB77C1CC01B2599C6A9EE1B4DA1E7A9A1D56/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 
-MADAR -- https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564](https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564
+MADAR -- https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564]
 ![](https://steamuserimages-a.akamaihd.net/ugc/1936013571939720281/BB06D4CC42A40DEBE0AB0768E25A997A3DED1EFF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 
 WC Handweapons
