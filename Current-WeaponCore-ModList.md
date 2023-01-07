@@ -3,152 +3,144 @@ Star Citizen Weapons (WeaponCore)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687](https://steamcommunity.com/sharedfiles/filedetails/?id=2893994687&searchtext=weaponcore)
 
 Q-Tech Mod Pack Reinforcement
-https://steamuserimages-a.akamaihd.net/ugc/1967539065018152092/585966C77D2889975698C409B6F0EBFEB8E5130E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1967539065018152092/585966C77D2889975698C409B6F0EBFEB8E5130E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2891841604](https://steamcommunity.com/sharedfiles/filedetails/?id=2891841604&searchtext=weaponcore)
 
 MADAR
-https://steamuserimages-a.akamaihd.net/ugc/1936013571939720281/BB06D4CC42A40DEBE0AB0768E25A997A3DED1EFF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1936013571939720281/BB06D4CC42A40DEBE0AB0768E25A997A3DED1EFF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564](https://steamcommunity.com/sharedfiles/filedetails/?id=2890361564&searchtext=weaponcore)
 
 Vanilla Reinforcement
-https://steamuserimages-a.akamaihd.net/ugc/5112180131518923089/3F06F72346D817A6ED7B0AAFFD610CE209A0BE4F/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/5112180131518923089/3F06F72346D817A6ED7B0AAFFD610CE209A0BE4F/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2887576913](https://steamcommunity.com/sharedfiles/filedetails/?id=2887576913&searchtext=weaponcore)
 
 Type 42 Heavy Anti-Equipment Magnetic Railgun-WeaponCore
-https://steamuserimages-a.akamaihd.net/ugc/1910117092278860527/684D9B906879192CC8BB4376CCA38CC191419EF6/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1910117092278860527/684D9B906879192CC8BB4376CCA38CC191419EF6/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2886763223&searchtext=weaponcore
 
 WC Handweapons
-https://steamuserimages-a.akamaihd.net/ugc/1911242992201179721/EF23011A634122C252AFF7F5AFF7A5B369D3FFBE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1911242992201179721/EF23011A634122C252AFF7F5AFF7A5B369D3FFBE/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004](https://steamcommunity.com/sharedfiles/filedetails/?id=2882369004&searchtext=weaponcore)
 
 Consty Aircraft Pack - Ordnance (Weaponcore)
-https://steamuserimages-a.akamaihd.net/ugc/1887597998609022333/F6D3812A484DAADC080BE1C3E62FB7C57216DEC1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1887597998609022333/F6D3812A484DAADC080BE1C3E62FB7C57216DEC1/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2881339118](https://steamcommunity.com/sharedfiles/filedetails/?id=2881339118&searchtext=weaponcore)
 
-
-
 Lt_Alex_StarGate
-https://steamuserimages-a.akamaihd.net/ugc/1881968873080735470/9284F46D13E95466038ED4876E26062A38C3E308/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1881968873080735470/9284F46D13E95466038ED4876E26062A38C3E308/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2880558283
 
 Guided Missiles & Rocket Pods - WeaponCore
-https://steamuserimages-a.akamaihd.net/ugc/1800900261257286800/396A4811C7B6A2836A060F97D3A0BF7E3F61A92C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1800900261257286800/396A4811C7B6A2836A060F97D3A0BF7E3F61A92C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2866060924
 
 VXM-08 Multi Launch Missile System
-https://steamuserimages-a.akamaihd.net/ugc/1825668308029443720/DFC2253C325414D4D16CD6F92796994A0DC694CF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1825668308029443720/DFC2253C325414D4D16CD6F92796994A0DC694CF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2858287091
 
 XMA-41 Guardian PDS
-https://steamuserimages-a.akamaihd.net/ugc/1825668308029413634/3805F6848CE461FCDD1CF353FC4B610E242BB084/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1825668308029413634/3805F6848CE461FCDD1CF353FC4B610E242BB084/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2858282587
 
 Naval LB-X Series
-https://steamuserimages-a.akamaihd.net/ugc/1754735193905692785/B7CF8994466FBB7434CEFD4D6AF60D293478D527/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1754735193905692785/B7CF8994466FBB7434CEFD4D6AF60D293478D527/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2852362966
 
 Fletcher Armaments [Weaponcore Edition]
-https://steamuserimages-a.akamaihd.net/ugc/1871835125754078287/CF5FCCB16D9E59A9D6B9374D2D6E5BAD3E90E412/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1871835125754078287/CF5FCCB16D9E59A9D6B9374D2D6E5BAD3E90E412/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2844434226
 
 [Mexpex] MWI - Weapon Collection 3 [WeaponCore]
-https://steamuserimages-a.akamaihd.net/ugc/1886462619223845014/A8166374D1FC7EF902BEB5D35DA6CDF039097C2E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1886462619223845014/A8166374D1FC7EF902BEB5D35DA6CDF039097C2E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2836691062
 
-
-
 Star Blazers Yamato Weapons(Weaponcore)
-https://steamuserimages-a.akamaihd.net/ugc/1849305712980627460/F03C86E7AF38780621EA018B2356A1574279ECC4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1849305712980627460/F03C86E7AF38780621EA018B2356A1574279ECC4/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2824728487
 
 M1-ThunderBolt-GatlingGun
-https://steamuserimages-a.akamaihd.net/ugc/1832416274227638819/72DB24E32C1D2D467B1F0EF825D6E93BA8E5D07E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1832416274227638819/72DB24E32C1D2D467B1F0EF825D6E93BA8E5D07E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2819905028
 
 Archer Missile Launch Bay
-https://steamuserimages-a.akamaihd.net/ugc/1807644878441983284/79284FEE60199D41A612DAFF3CB29AAA313BAD23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1807644878441983284/79284FEE60199D41A612DAFF3CB29AAA313BAD23/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2812591313
 
 Warfare II DLC Additions - WC Edition
-https://steamuserimages-a.akamaihd.net/ugc/1820029575041339672/A7EB46067FAA98625F591F38EE0DF5CE968599CB/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1820029575041339672/A7EB46067FAA98625F591F38EE0DF5CE968599CB/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2811647602
 
 Consolidation Armament
-https://steamuserimages-a.akamaihd.net/ugc/5087410333528105349/F37BC06593E400AE21C0F1503DA8577BB4B39DEC/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/5087410333528105349/F37BC06593E400AE21C0F1503DA8577BB4B39DEC/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2809355711
 
 Stealth Drive (Cloaking)
-https://steamuserimages-a.akamaihd.net/ugc/1948387441154525722/0D513D4427B5F2C88CC056B88868A47729F48129/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1948387441154525722/0D513D4427B5F2C88CC056B88868A47729F48129/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2805859069
 Info: doesnt direclty need weaponcore but it only works properly i conjunction with weaponcore weapons and i think it would be very interesting for some people.
 
 The Iron Maiden
-https://steamuserimages-a.akamaihd.net/ugc/1808768709296364314/563EA59E524D3F381E807ED4E6407D9639167C76/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1808768709296364314/563EA59E524D3F381E807ED4E6407D9639167C76/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2803055422
 
 ✺ SWSE-Armor
-https://steamuserimages-a.akamaihd.net/ugc/1854928960353016922/0821E72A2282FAD24C0521D86E0055E337AD658D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1854928960353016922/0821E72A2282FAD24C0521D86E0055E337AD658D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2794987624
 
 Nyan Cat Launcher
-https://steamuserimages-a.akamaihd.net/ugc/1849298342496254742/4A45F513E0D52070167BA73ED673C04B0CE4AA01/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1849298342496254742/4A45F513E0D52070167BA73ED673C04B0CE4AA01/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2788295876
 
 (FIXED) L.Y.N.X Industries - Weaponry [WeaponCore]
-https://steamuserimages-a.akamaihd.net/ugc/1821149971194116418/7D1B2B91859CF360134531AC0160FE248F5ED262/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1821149971194116418/7D1B2B91859CF360134531AC0160FE248F5ED262/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2778598102
 
 Deconstructible Energy
-https://steamuserimages-a.akamaihd.net/ugc/1822273968082347020/6B2933855C2BDCC4695A59FB8CB093364FCC1D27/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1822273968082347020/6B2933855C2BDCC4695A59FB8CB093364FCC1D27/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2772312759
 
 WCVanilla Smallgrid Replacer
-https://steamuserimages-a.akamaihd.net/ugc/1850420953053488163/B6F1A806E93CD0BCF5CB3BDDBCAC169DC827F078/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1850420953053488163/B6F1A806E93CD0BCF5CB3BDDBCAC169DC827F078/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2763961303
 
 WCVanilla Replacer NW Edition
-https://steamuserimages-a.akamaihd.net/ugc/1859427396410759798/5554D106E899916C17ED1879581E28FB71C93E76/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1859427396410759798/5554D106E899916C17ED1879581E28FB71C93E76/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2760750653
 
 ✺ SWSE-Rebirth - Star Wars Space Engineers
-https://steamuserimages-a.akamaihd.net/ugc/5107676531875823223/494424E1752472E1D67EAC81EA84B8E15632EB32/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/5107676531875823223/494424E1752472E1D67EAC81EA84B8E15632EB32/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2748287803
 
-
-
 Star Wars Separatist ( CIS ) Munificent Frigate Mod (WeaponCore)
-https://steamuserimages-a.akamaihd.net/ugc/1809885360408601003/DECDA1D608DBC85B7E07E3A537C8EE49465AA224/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1809885360408601003/DECDA1D608DBC85B7E07E3A537C8EE49465AA224/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2729564212
 
 M42 TankGun (SG)
-https://steamuserimages-a.akamaihd.net/ugc/1818890631576614162/C816A8C106703596826B9C333D7FFC003DC6D272/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1818890631576614162/C816A8C106703596826B9C333D7FFC003DC6D272/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2702581758
 
 SG Vulcan SAMS
-https://steamuserimages-a.akamaihd.net/ugc/1818889380993683667/380E1D39757A706431CB5B5B15DFA473FB71D5F2/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1818889380993683667/380E1D39757A706431CB5B5B15DFA473FB71D5F2/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2684202222
 
 Specialized Armor Strengths - Starcore
-https://steamuserimages-a.akamaihd.net/ugc/1866175910570804128/F7C149449AFB19365D4A18055CD46E9387A5410C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1866175910570804128/F7C149449AFB19365D4A18055CD46E9387A5410C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2675604415
 
 Vulcan AutoCannons
-https://steamuserimages-a.akamaihd.net/ugc/1818888007418091053/B0E88B638F401888EBCDBBE61295B0B2F596C965/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1818888007418091053/B0E88B638F401888EBCDBBE61295B0B2F596C965/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2670144014
 
 WCVanilla Replacement - Industrial Overhaul - Lock & Load
-https://steamuserimages-a.akamaihd.net/ugc/1805375509378058530/152708D6F6A4ADFF86F0C2C16FF2E0E5B0B9412D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1805375509378058530/152708D6F6A4ADFF86F0C2C16FF2E0E5B0B9412D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2655062502
 
 WeaponCore Star Wars Turbolasers (No Armco Required)
-https://steamuserimages-a.akamaihd.net/ugc/1833521781937073929/23D00E7CEAB9E2414DD84E3D277AA567136719FF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1833521781937073929/23D00E7CEAB9E2414DD84E3D277AA567136719FF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2640796881
 
-
-
 Star Trek Mod Pack
-https://steamuserimages-a.akamaihd.net/ugc/1903360323160231206/6AF86272D9BA9298A711D95D377D732EE125760D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false
+![](https://steamuserimages-a.akamaihd.net/ugc/1903360323160231206/6AF86272D9BA9298A711D95D377D732EE125760D/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
 https://steamcommunity.com/sharedfiles/filedetails/?id=2634862322
 
 TIO Industries Weapon Pack
