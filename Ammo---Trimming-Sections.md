@@ -7,8 +7,9 @@ private AmmoDef Example_Ammo => new AmmoDef
     NoGridOrArmorScaling = true, 
     Trajectory = new TrajectoryDef
     {
-        DesiredSpeed = 300,
-        MaxLifeTime = 120,
+        MaxLifeTime = 3600,
+	MaxTrajectory = 300,
+	DesiredSpeed = 300,
     },
 };
 ```
@@ -22,8 +23,9 @@ private AmmoDef Example_Ammo => new AmmoDef
     BaseDamage = 100,
     Trajectory = new TrajectoryDef
     {
-        DesiredSpeed = 300,
-        MaxLifeTime = 120,
+        MaxLifeTime = 3600,
+	MaxTrajectory = 300,
+	DesiredSpeed = 300,
     },
     DamageScales = new DamageScaleDef
     {
