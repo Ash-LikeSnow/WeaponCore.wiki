@@ -1,20 +1,6 @@
 # Sections:
 
-**You can delete sections that will not be needed/used.  The only special consideration is DamageScales.  If you don't need it, set NoGridOrArmorScaling = true and then delete away.  For example, this is the smallest possible ammo definition that will still fire and do damage:**
-
-```
-private AmmoDef Sample_Ammo => new AmmoDef
-{
-	AmmoMagazine = "Energy",
-	BaseDamage = 12345,
-	NoGridOrArmorScaling = true, 
-	Trajectory = new TrajectoryDef
-	{
-		DesiredSpeed = 123,
-		MaxLifeTime = 456,
-	},
-};
-```
+**You can delete sections that will not be needed/used.  The only special consideration is DamageScales.  If you don't need it, set NoGridOrArmorScaling = true and then delete away.  [Examples can be found here.](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Trimming-Sections)**
 
 ***
 
