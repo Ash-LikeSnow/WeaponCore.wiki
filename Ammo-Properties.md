@@ -1,3 +1,23 @@
+# Sections:
+
+**You can delete sections that will not be needed/used.  The only special consideration is DamageScales.  If you don't need it, set NoGridOrArmorScaling = true and then delete away.  For example, this is the smallest possible ammo definition that will still fire and do damage:**
+
+```
+private AmmoDef Sample_Ammo => new AmmoDef
+{
+	AmmoMagazine = "Energy",
+	BaseDamage = 12345,
+	NoGridOrArmorScaling = true, 
+	Trajectory = new TrajectoryDef
+	{
+		DesiredSpeed = 123,
+		MaxTrajectory = 456f,
+	},
+};
+```
+
+***
+
 ## AmmoMagazine
 - **You do not need to make a Magazine named "Energy", there is an "Energy" AmmoMagazine entry in WeaponCore itself. Do not override it.**
 
