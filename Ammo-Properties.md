@@ -11,7 +11,7 @@ private AmmoDef Sample_Ammo => new AmmoDef
 	Trajectory = new TrajectoryDef
 	{
 		DesiredSpeed = 123,
-		MaxTrajectory = 456,
+		MaxLifeTime = 456,
 	},
 };
 ```
