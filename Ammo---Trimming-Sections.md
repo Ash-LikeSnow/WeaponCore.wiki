@@ -1,3 +1,6 @@
+**You can delete sections that will not be needed/used.  The only special consideration is DamageScales.  If you don't need it, set NoGridOrArmorScaling = true and then delete away.**  
+
+
 ## Invisible frag, bare minimum:
 ```
 private AmmoDef Example_Ammo => new AmmoDef
