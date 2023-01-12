@@ -69,8 +69,8 @@ private AmmoDef Example_Ammo => new AmmoDef
 			Tracer = new TracerBaseDef
 			{
 				Enable = true,
-				Length = 10f, //
-				Width = 0.1f, //
+				Length = 10f,
+				Width = 0.1f,
 				Color = Color(red: 5, green: 2, blue: 1f, alpha: 1),
 				Textures = new[] {
 					"ProjectileTrailLine",
