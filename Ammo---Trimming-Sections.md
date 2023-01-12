@@ -2,7 +2,7 @@
 
 
 ## Invisible frag, bare minimum:
-```
+```CS
 private AmmoDef Example_Ammo => new AmmoDef
 {
     AmmoMagazine = "Energy",
@@ -19,7 +19,7 @@ private AmmoDef Example_Ammo => new AmmoDef
 
 
 ## Invisible frag with grid/armor modifiers:
-```
+```CS
 private AmmoDef Example_Ammo => new AmmoDef
 {
     AmmoMagazine = "Energy",
@@ -49,7 +49,7 @@ private AmmoDef Example_Ammo => new AmmoDef
 ```
 
 ## Minimum for a tracer:
-```
+```CS
 private AmmoDef Example_Ammo => new AmmoDef
 {
     AmmoMagazine = "Energy",
