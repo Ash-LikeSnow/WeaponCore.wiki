@@ -1,6 +1,6 @@
 # **Electronic Warfare System**
 **IF ANY EWAR SETTING IS USED, BASE OR AOE DAMAGE WILL NOT BE APPLIED!**
-```
+```CS
 Ewar = new EwarDef
             {
                 Enable = false, // Enables EWAR effects AND DISABLES BASE DAMAGE AND AOE DAMAGE!!
