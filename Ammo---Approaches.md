@@ -1,14 +1,19 @@
 ## /wc debug in chat to enable debug drawing and some textual feedback  
 
 -GreenYellow orb: HeightStart
+
 -LightSkyBlue orb: HeightEnd
+
 -Red orb: TargetPosition (including offsets)
+
 -LightSkyBlue orb: Destination
 
 -Green line: connects Heightend and Destination
 
 
-DarkStars ramblings on Approaches:
+
+
+### DarkStars ramblings on Approaches:
 
 source = fromWhere, destination = toWhere, Up = throughWhere 😛
 
