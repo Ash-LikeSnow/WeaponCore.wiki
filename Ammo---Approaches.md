@@ -4,7 +4,7 @@
 
 -LightSkyBlue orb: HeightEnd
 
--Red orb: TargetPosition (including offsets)
+-Red orb: TargetPosition (for navigation, not shooting)
 
 -LightSkyBlue orb: Destination
 
