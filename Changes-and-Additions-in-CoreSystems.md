@@ -6,6 +6,14 @@
 * MaxObjectsHit fixed for AOE (first block no longer counts as 1 entity, then stops the rest of the damage)
 * AOE ArmOnlyOnHit now includes water and voxel impact as a "hit"
 * Zero Effort Miss nav routine added as optional, compared to the default of Proportional Nav
+* Toggling the target type (grid/char/small/large) off in weapon terminal stops engaging the active target.
+* Reworked MaxReloads, also now refunds in creative mode on world start.
+* Min/max target size is now respected for projectiles and reacquires.
+* Ewar/Antismart/rework fixes (Pre 2.0 get ripped, according to push notes)
+* Added faction tracer/trail/segment colors
+* MinTurnSpeed added to smarts (to prevent sharp low speed turns)
+* FragOnEnd can now work with timedSpawns=true
+* Non-tracking weapons can use maxtracking time
 
 ## 29 Dec 2022
 * MaxTrackingTime (ticks) on weapons (fixed or turrets) will allow you cycle the block targets.  Good for multiple shots from the same weapon, like missile salvos, but overkill for rapid fire/short range weapons
