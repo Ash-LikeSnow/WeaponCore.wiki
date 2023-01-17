@@ -1,11 +1,17 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 17 Jan 2023
+* Bug in DroneAdvanced orbiting a point in space and not updating for moving grids fixed
+* Approaches reworked, see comments in latest CoreParts
+* MaxObjectsHit fixed for AOE (first block no longer counts as 1 entity, then stops the rest of the damage)
+* AOE ArmOnlyOnHit now includes water and voxel impact as a "hit"
+* Zero Effort Miss nav routine added as optional, compared to the default of Proportional Nav
+
 ## 29 Dec 2022
 * MaxTrackingTime (ticks) on weapons (fixed or turrets) will allow you cycle the block targets.  Good for multiple shots from the same weapon, like missile salvos, but overkill for rapid fire/short range weapons
 * Fixed smarts that lose their target and exceed MaxTargets heading off toward 0,0,0
 * ArmedWhenHit variable added for ammo, which will arm (allow AOE:EoL or Fragments) when the ammo is struck by another projectile
 * Fragments on projectile death now possible when using the TimedSpawns system
-
 
 ## 24 Dec 2022
 * MP desync conquered
@@ -20,7 +26,6 @@
 * Corrected drone nav to utilize a simple lateral acceleration model (like before) and fixed CheckFutureInteresections bug
 * MP WaterAPI & planet checking updated, client-side AV will now match server and respect water surface
 * Indirect fire bug fixed, where a target had LOS but no valid arc solution, resulting in a very short range shot
-
 
 ## 1 Dec 2022  _Hold onto your butts..._
 * Synchronization added (meant for long-life missiles, drones, or things that may retarget after launch)
