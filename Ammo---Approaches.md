@@ -1,16 +1,22 @@
 ## /wc debug in chat to enable debug drawing and some textual feedback  
 
--GreenYellow orb: HeightStart
+-Green line: source to final heading.
 
--LightSkyBlue orb: HeightEnd
+-Black line: ElevationOffset to to FinalHeading.
 
--Red orb: TargetPosition (for navigation, not shooting)
+-Red line: destination to FinalHeading.
 
--LightSkyBlue orb: Destination
+-Yellow line: destination to heightOffset
 
--Green line: connects Heightend and Destination
+-GiantBlack orb: When Destination and FinalHeading are the same
 
+-GiantPurple orb: When Source and FinalHeading are the same
 
+-LightSkyBlue orb: Source
+
+-Green orb: Destination
+
+-Red orb: FinalHeading
 
 ### The Concept Behind Approaches
 What are approaches? How do they interact with other config variables?  What problems do they solve? 
