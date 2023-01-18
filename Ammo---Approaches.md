@@ -1,12 +1,12 @@
 ## /wc debug in chat to enable debug drawing and some textual feedback  
 
--Green line: source to final heading.
+-Green line: Source to FinalHeading.
 
 -Black line: ElevationOffset to to FinalHeading.
 
--Red line: destination to FinalHeading.
+-Red line: Destination to FinalHeading.
 
--Yellow line: destination to heightOffset
+-Yellow line: Destination to heightOffset
 
 -GiantBlack orb: When Destination and FinalHeading are the same
 
