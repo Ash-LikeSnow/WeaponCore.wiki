@@ -18,6 +18,8 @@
 
 -Red orb: FinalHeading
 
+-TinyYellow orb: Actual target
+
 ### The Concept Behind Approaches
 What are approaches? How do they interact with other config variables?  What problems do they solve? 
  
