@@ -1,20 +1,20 @@
 ## /wc debug in chat to enable debug drawing and some textual feedback  
 
--Green line: Source to FinalHeading.
+-Green line: PositionB to FinalHeading.
 
 -Black line: ElevationOffset to to FinalHeading.
 
--Red line: Destination to FinalHeading.
+-Red line: PositionC to FinalHeading.
 
--Yellow line: Destination to heightOffset
+-Yellow line: TrajectoryPosition to heightOffset
 
--GiantBlack orb: When Destination and FinalHeading are the same
+-GiantBlack orb: When PositionC and FinalHeading are the same
 
--GiantPurple orb: When Source and FinalHeading are the same
+-GiantPurple orb: When PositionB and FinalHeading are the same
 
--LightSkyBlue orb: Source
+-LightSkyBlue orb: PositionB
 
--Green orb: Destination
+-Green orb: PositionC
 
 -Red orb: FinalHeading
 
