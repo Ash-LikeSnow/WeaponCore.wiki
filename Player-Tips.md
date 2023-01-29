@@ -78,7 +78,20 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * To move the top hud type "/wc changehud" in chat, then use action key (numpad 0 by default) plus arrow keys to move. To resize use action key & numpad+/-
 
+# **Subsystem Categories**
+* Jumping: Jump Drives
 
+* Offense: Turrets, fixed weapons, or warheads
+
+* Power: Any power producer (SE also calls storage, like a battery, a power producer)
+
+* Production: Production blocks (assembler, refinery, H2O2 Gen, survival kit, etc) and upgrade modules
+
+* Steering: Gyros and cockpits that you can control a ship from (this would exclude generic seats)
+
+* Thrust:  Thrusters, obviously.  Weapon-based thrusters like afterburners will not be included in this category
+
+* Utility: Upgrade modules, Antennas (radio or laser), Remote Controls, Ship Tools, Medical Rooms, or Cameras.
 
 ***
 
