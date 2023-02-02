@@ -1,3 +1,5 @@
+## Approaches in Detail, courtesy of Qarannia
+
 ### Approaches = new []{},
 
 This is the definition for all your approaches. You will only have one of these in an ammo definition. If your ammo does not use approaches then you can safely delete this wrapper and everything inside it.
