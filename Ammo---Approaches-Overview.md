@@ -1,4 +1,6 @@
-## /wc debug in chat to enable debug drawing and some textual feedback  
+## Debug Information
+
+Type "/wc debug" in chat to enable debug drawing and some textual feedback  
 
 -Green line: PositionB to FinalHeading.
 
@@ -20,7 +22,7 @@
 
 -TinyYellow orb: Actual target
 
-### The Concept Behind Approaches
+## The Concept Behind Approaches
 What are approaches? How do they interact with other config variables?  What problems do they solve? 
  
 At the most basic level an "approach" is a collection of variables that allow you, the mod author, to tell the projectile how to "approach"
