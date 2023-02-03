@@ -98,9 +98,9 @@ The options for start and end are as follows:
 
 * _**DistanceToTarget**_: This is a >= condition, which means it will trigger when the projectile is greater than or equal to the specified distance from the physical target.
 
-* _**DistanceFromEndTrajectory**_: NEEDS EXPLANATION
+* _**DistanceFromEndTrajectory**_: This is a <= condition, measured from the current position of the projectile to the current position of the original target entity
 
-* _**DistanceToEndTrajectory**_: NEEDS EXPLANATION
+* _**DistanceToEndTrajectory**_: This is a >= condition, measured from the current position of the projectile to the current position of the original target entity
 
 * _**Lifetime**_: This is a >= condition, which means it will trigger when the projectile has been alive for a total time greater than or equal to the number specified (this is in game ticks, not seconds). MaxLifeTime specified in Trajectory is used for this option.
 
