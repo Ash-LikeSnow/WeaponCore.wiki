@@ -3,19 +3,17 @@
 
 ## Types
 
-
-
-### Block Shutdown
-* EnergySink - targets batteries and reactors
-* Emp - targets any block capable of being powered
-* Offense - target weapons
-* Nav - targets gyros
-* Anchor - targets thrusters
+### Block Shutdown (These categories are the same as subsystem targeting)
+* Emp - any block capable of being powered
+* EnergySink - Power: Any power producer (SE also calls storage, like a battery, a power producer)
+* Offense - Offense: Turrets, fixed weapons, or warheads
+* Nav - Steering: Gyros and cockpits that you can control a ship from (this would exclude generic seats)
+* Anchor - Thrust: Thrusters, obviously. Weapon-based thrusters like afterburners will not be included in this category
+* JumpNull - Jumping: Jump Drives
 
 ### Specialized
-* Dot - raw damage over time
-* AntiSmart - projectiles using Smart guidance will target the projectile that's using EMP
-* JumpNull - stop any active jumps or shutdown jumpdrives
+* Dot - Damage over time
+* AntiSmart - attracts Smart projectiles, like a decoy
 
 ### Physics Effects (Uses Force = new PushPullDef values)
 * Tractor - pins target in place by applying forces
@@ -38,36 +36,19 @@ An Exception, is EWAR Beams, which bypass shields regardless of type.
 
 ***
 
-## EWAR Resistance Value
+## EWAR Resistance / Stacking / Depletable
 
-Every Functional Block has an EWAR Resistance value, that is generated from the Block's real HP.
+Every functional block has an EWAR resistance based on the blocks integrity.  EWAR strength will deduct from that resistance (with damage modifiers applied).  Only when the resistance reaches zero will the EWAR effect (except DOT, it applies regardless of block integrity) be applied.
 
-This Resistance, is a fake HP, that is 'damaged' by most EWAR Fields, and until depleted, prevents those Fields from creating their Debuffs on themselves.
+The EWAR effect (except DOT) will be applied for the specified duration.  You can control if the block can be hit multiple times with MaxStacks, and if the Duration of the EWAR effect should be cumulative (StackDuration = true)
 
-Strength Values, are the direct numbers, that deplete this resistance per successful pulse (Pulse Chance can allow misses)
-
-As Resistance is generated from Block HP, this will be variable between Blocks, and will be in the hundreds.
-
-* Damage , for reference; 100 HP per Steel Plate, a Light Armor block is 25 steel Plates, for 2.5k HP, 100 Damage is required to destroy 1 Steel Plate.
-* Damage is Per pulse Trigger, when used for DOT, a quick pulse, at 100 damage is 100(x)PulseRate, check your Math to ensure you don't over-do it.
+If Depletable=true then the projectile's Health value determines how many times the effect can be applied.  This does combine with MaxStacks, so if Depletable=true, Health=10, and MaxStacks=2 you could in theory apply an EWAR effect (including DOT) twice to 5 blocks.
 
 ***
 
-## EWAR Duration \ Debuff Timers
+## Anti Smart
 
-When an EWAR has depleted Resistance on a Block, this section (EWARFields), comes into play, it controls how long after the last incoming source of EWAR, that the effect lingers, hence "Debuff".
-
-
-*                     Duration = 0, // Duration in Ticks (60 per Second) , per Stack of Debuff.
-*                     StackDuration = false, // if each Pulse, stacks their Debuff, combining duration.
-*                     Depletable = false, // If Stacks deplete
-*                     MaxStacks = 0, // Max Number of Stacking Effects
-*                     TriggerRange = 0f, // Trigger Range of AOE Pulse
-
-If the duration Stacks, each Source (Of the same type, not same weapon), will combine their respectful durations together , which if Depletable is false, will combine their effects as well; If you slam them for 3 stacks, it will do 3x the effects for 3x the duration.
-
-Max Stacks, controls how many of these Debuffs can merge, or exist on the target; If they don't stack duration, and they do Deplete, this will cause a stack of debuffs, that weakens over time.
-
-In the inverse case, it will be growing Debuff, that grows in strength, and will remain at that strength until the full combined duration ends.
-
-**If you have StackDuration set to True, ensure to account for your Max Stack value.**
+-Minimum of 1 health, 0 will not work
+-EWAR radius is what captures the attention of missiles (not projectile size)
+-pulsing can be used as a rand % chance of capturing the attention of a missile
+-1 flare (at 1 health) will net 1 missile (missile must heave health/be targetable)
