@@ -1,7 +1,10 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## 6 Mar 2023
+## 8 Mar 2023
 * Bug with CTC (and maybe subgrid mounted turrets) parent velocity not updating fixed.  This would only occur if the parent grid didn't have a weapon directly on it.
+* CTC subsystem targeting functional
+* CTC projectile targeting functional
+* EWAR Depletable bugfix, see EWAR page for details
 * Additional damage from deformation (applied by Keen) fixed
 * Range slider in terminal now shows the minimum based upon the hardpoint, preventing users from setting min range lower than AI minimum without realizing it.
 * New option for Minimum Rate of Fire (if the slider/UI control is enabled).  Can be used to prevent cheesing heat mechanics
