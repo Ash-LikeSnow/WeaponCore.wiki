@@ -13,3 +13,6 @@
 
 ## TravelTo
 - This mode sends the projectile toward the given target lead point when fired.  It is not updated mid-flight.  Think of this as a time-fused flak.
+
+## DeaccelRate
+- Only works for mines and EWAR projectiles.  Any value >0 will cause the projectile to slow based upon acceleration (must be >0 to work) to stop at max trajectory.
