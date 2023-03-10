@@ -4,7 +4,7 @@
 * Bug with CTC (and maybe subgrid mounted turrets) parent velocity not updating fixed.  This would only occur if the parent grid didn't have a weapon directly on it.
 * CTC subsystem targeting functional
 * CTC projectile targeting functional
-* EWAR Depletable bugfix, see EWAR page for details
+* EWAR bugfixes, fields show now persist up to max life time
 * Additional damage from deformation (applied by Keen) fixed
 * Range slider in terminal now shows the minimum based upon the hardpoint, preventing users from setting min range lower than AI minimum without realizing it.
 * New option for Minimum Rate of Fire (if the slider/UI control is enabled).  Can be used to prevent cheesing heat mechanics
