@@ -42,7 +42,7 @@ Every functional block has an EWAR resistance based on the blocks integrity.  EW
 
 The EWAR effect (except DOT) will be applied for the specified duration.  You can control if the block can be hit multiple times with MaxStacks, and if the Duration of the EWAR effect should be cumulative (StackDuration = true)
 
-If Depletable=true then the projectile's Health value determines how many times the effect can be applied.  This does combine with MaxStacks, so if Depletable=true, Health=10, and MaxStacks=2 you could in theory apply an EWAR effect (including DOT) twice to 5 blocks.
+~~If Depletable=true then the projectile's Health value determines how many times the effect can be applied.  This does combine with MaxStacks, so if Depletable=true, Health=10, and MaxStacks=2 you could in theory apply an EWAR effect (including DOT) twice to 5 blocks.~~ who knows on this one ¯\_(ツ)_/¯ 
 
 ***
 
