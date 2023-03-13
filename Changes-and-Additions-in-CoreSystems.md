@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 8 Mar 2023
+* Bug with accelerating non-smarts not changing pointing vector from gravity fixed
 * Bug with CTC (and maybe subgrid mounted turrets) parent velocity not updating fixed.  This would only occur if the parent grid didn't have a weapon directly on it.
 * CTC subsystem targeting functional
 * CTC projectile targeting functional
