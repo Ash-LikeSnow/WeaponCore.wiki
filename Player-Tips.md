@@ -68,6 +68,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * /wc stickypainter to preserve your painted target even if LOS is lost
 
+* "Del" cycles the top hud between compact or full information
+
 * "Numpad ." is the default to cycle WC Hud Info
 
 * "Numpad 0" is the default Action Key
