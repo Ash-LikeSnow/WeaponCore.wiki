@@ -81,6 +81,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 * To move the top hud type "/wc changehud" in chat, then use action key (numpad 0 by default) plus arrow keys to move. To resize use action key & numpad+/-
 
 # **Subsystem Categories**
+Make sure you have selected a category AND turn "Target Subsystems" on
+
 * Jumping: Jump Drives
 
 * Offense: Turrets, fixed weapons, or warheads
