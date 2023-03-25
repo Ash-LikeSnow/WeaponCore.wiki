@@ -42,7 +42,8 @@
 </ServerSettings>
 
 ```
-### You can find the config file at *YourWorldSave/Storage/1918681825.sbm_CoreSystems/CoreSystemsServer.cfg*
+### You can find the config file at:
+ *Users\username\AppData\Roaming\SpaceEngineers\Saves\SteamID\YourWorldSave\Storage\1918681825.sbm_CoreSystems\CoreSystemsServer.cfg*
 ### Note that *AmmoName* takes the --AmmoRound-- field from the AmmoDef rather than the name of the AmmoDef.
 ### Currently available modifiers are listed below:
 ## Ammo Modifiers
