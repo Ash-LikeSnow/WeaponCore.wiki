@@ -89,13 +89,13 @@ Make sure you have selected a category AND turn "Target Subsystems" on
 
 * Power: Any power producer (SE also calls storage, like a battery, a power producer)
 
-* Production: Production blocks (assembler, refinery, H2O2 Gen, survival kit, etc) and upgrade modules
+* Production: Production blocks (assembler, refinery, H2O2 Gen, survival kit, etc) and vanilla upgrade modules
 
 * Steering: Gyros and cockpits that you can control a ship from (this would exclude generic seats)
 
 * Thrust:  Thrusters, obviously.  Weapon-based thrusters like afterburners will not be included in this category
 
-* Utility: Upgrade modules, Antennas (radio or laser), Remote Controls, Ship Tools, Medical Rooms, or Cameras.
+* Utility: Custom upgrade modules, Antennas (radio or laser), Remote Controls, Ship Tools, Medical Rooms, or Cameras.
 
 ***
 
