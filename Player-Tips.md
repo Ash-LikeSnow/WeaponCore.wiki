@@ -97,6 +97,8 @@ Make sure you have selected a category AND turn "Target Subsystems" on
 
 * Utility: Custom upgrade modules, Antennas (radio or laser), Remote Controls, Ship Tools, Medical Rooms, or Cameras.
 
+**If you have a target selected with your HUD, your weapons will target subsystems if they are working or not.**  Deselect the target if you want your weapons to only target subsystem blocks that are working.
+
 ***
 
 # Important Note About Shields and pure vanilla (not WC or WC replacer) Weapons
