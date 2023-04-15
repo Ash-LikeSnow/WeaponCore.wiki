@@ -6,7 +6,7 @@
 
 ## AmmoMagazine
 - **You do not need to make a Magazine named "Energy", there is an "Energy" AmmoMagazine entry in WeaponCore itself. Do not override it.**
-
+**NOTE THAT YOUR VANILLA WEAPON SBC SHOULD POINT TO ENERGY FOR THE MAGAZINE, OR IT WILL EAT AT LEAST ONE MAGAZINE OF YOUR AMMO**
 
 ## Health
 - Health is the projectile's HP pool when facing point-defense weapons or AntiSmart EWAR.  Projectiles with a Health of 0 are NOT targetable or interceptable by AntiSmart EWAR.
