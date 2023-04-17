@@ -8,7 +8,7 @@ A brief tutorial world that shows the various shoot and control modes in action 
 
 * By default the Shoot Mode will be AiShoot, and the weapons will automatically track and fire if they are a turret, or respect Manual/Target Painter control per normal.
 
-* Sequencing is set by placing a group of weapons in the same Group (in the terminal) and then setting each weapon to a desired spot in the sequence.  IE, a group of four weapons in Group ID 1 would cycle through based on their sequence number.  You can set weapons to the same sequence number for them to fire in pairs, or more!  Recommend experimenting in Creative mode.
+* Sequencing is set by placing a group of weapons in the same Group (in the terminal) and then setting each weapon to a desired spot in the sequence.  IE, a group of four weapons in Group ID 1 would cycle through based on their sequence number.  Recommend experimenting in Creative mode.
 
 * Burst can set the number of shots per "fire" command, up to the magazine maximum.
 
