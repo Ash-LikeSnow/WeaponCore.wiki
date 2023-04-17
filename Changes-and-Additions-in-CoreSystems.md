@@ -1,6 +1,6 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-##16 Apr 2023
+## 16 Apr 2023
 * Bug with cycling weapons on/off to skip charging fixed
 * CTC Sun Tracking control - must have a camera, like vanilla, and turns off WC control
 * Block restriction area detection improved, you can no longer place a block inside another restriction zone that is larger
