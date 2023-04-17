@@ -1,4 +1,4 @@
-# These features are currently only available on the WIP branch of WeaponCore.  [https://steamcommunity.com/sharedfiles/filedetails/?id=2189703321](https://steamcommunity.com/sharedfiles/filedetails/?id=2189703321)
+## These features are currently only available on the WIP branch of WeaponCore for testing purposes.  [https://steamcommunity.com/sharedfiles/filedetails/?id=2189703321](https://steamcommunity.com/sharedfiles/filedetails/?id=2189703321)
 
 ### Offense Block
 - Keen targeting system is intact and utilized for the block, but lacks the ability to discern all WC weapons as actual weapons.  Selecting weapons as the Threatening Subsystem criteria may not be ideal.
