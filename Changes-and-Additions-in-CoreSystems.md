@@ -2,10 +2,13 @@
 
 ## 16 Apr 2023
 * Bug with cycling weapons on/off to skip charging fixed
-* CTC Sun Tracking control - must have a camera, like vanilla, and turns off WC control
 * Block restriction area detection improved, you can no longer place a block inside another restriction zone that is larger
 * New mod-level API call for incoming projectile positions
-* AI Offensive Combat block can fire fixed weapons, including smart launchers.  All targeting/block options are purely vanilla
+* Searchlights now have turret-like functionality and can illuminate hostiles (2500m acquisition range, 800m max distance on the light)
+* Automaton Update: CTC Sun Tracking control - must have a camera, like vanilla, and turns off WC control
+* Automaton Update: AI Offensive Combat block can fire fixed weapons, including smart launchers.  All targeting/block options are purely vanilla
+* For more details on Automaton integration: [Automaton-Update-Key-Notes](https://github.com/sstixrud/WeaponCore/wiki/Automaton-Update-Key-Notes)
+
 
 ## 8 Mar 2023
 * Bug with accelerating non-smarts not changing pointing vector from gravity fixed
