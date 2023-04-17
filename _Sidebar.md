@@ -4,6 +4,8 @@
 
 * **[Player Tips/FAQ](https://github.com/sstixrud/WeaponCore/wiki/Player-Tips)**
 
+* **[Automaton Update Key Notes](https://github.com/sstixrud/WeaponCore/wiki/Automaton-Update-Key-Notes)**
+
 * [CoreSystems Server Config Overhaul](https://github.com/sstixrud/WeaponCore/wiki/CoreSystems-Server-Config-Options)
 
 * [Before you post an issue](https://github.com/sstixrud/WeaponCore/wiki/Before-you-post-an-issue)
