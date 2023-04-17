@@ -1,10 +1,17 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+##16 Apr 2023
+* Bug with cycling weapons on/off to skip charging fixed
+* CTC Sun Tracking control - must have a camera, like vanilla, and turns off WC control
+* Block restriction area detection improved, you can no longer place a block inside another restriction zone that is larger
+* New mod-level API call for incoming projectile positions
+* AI Offensive Combat block can fire fixed weapons, including smart launchers.  All targeting/block options are purely vanilla
+
 ## 8 Mar 2023
 * Bug with accelerating non-smarts not changing pointing vector from gravity fixed
 * Bug with CTC (and maybe subgrid mounted turrets) parent velocity not updating fixed.  This would only occur if the parent grid didn't have a weapon directly on it.
-* CTC subsystem targeting functional
-* CTC projectile targeting functional
+* CTC subsystem targeting functional (based on mounted weapon config)
+* CTC projectile targeting functional (based on mounted weapon config)
 * EWAR bugfixes, fields show now persist up to max life time
 * Additional damage from deformation (applied by Keen) fixed
 * Range slider in terminal now shows the minimum based upon the hardpoint, preventing users from setting min range lower than AI minimum without realizing it.
