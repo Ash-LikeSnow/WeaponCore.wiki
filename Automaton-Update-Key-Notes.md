@@ -1,5 +1,3 @@
-## These features are currently only available on the WIP branch of WeaponCore for testing purposes.  [https://steamcommunity.com/sharedfiles/filedetails/?id=2189703321](https://steamcommunity.com/sharedfiles/filedetails/?id=2189703321)
-
 ### Offensive Combat Block
 - **Weapons do not need to be selected in the weapon list of the block**
 - The Keen targeting system is intact and utilized for the block, but lacks the ability to discern all WC weapons as actual weapons.  Selecting weapons as the Threatening Subsystem criteria may not be ideal.
@@ -23,3 +21,6 @@
 ### CTC Sun Tracking
 - Requires a camera to be selected in the CTC to establish an aim direction (this is vanilla behavior)
 - Once a camera is selected, an option to aim at the sun will appear.  If selected, WC turret aiming logic will cease to run and the vanilla sun tracking behavior will be in control.
+
+### Searchlights
+- Searchlights now have turret-type targeting controls to illuminate hostile characters/grids/projectiles.  Max detection range is 2500m, light beam max range is 800m.
