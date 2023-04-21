@@ -1,7 +1,7 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 20 Apr 2023
-* Bug with menu scrolling fixed
+* Bug with detailed info panel scrolling fixed
 * Bug with approaches in the presence of TravelTo ammunition fixed
 * Bug with cycling weapons on/off to skip charging fixed
 * Block restriction area detection improved, you can no longer place a block inside another restriction zone that is larger
