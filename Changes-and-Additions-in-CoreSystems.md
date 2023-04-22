@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 20 Apr 2023
+* Bug with non-smart projectiles that phase through own grid fixed 
 * Bug with detailed info panel scrolling fixed
 * Bug with approaches in the presence of TravelTo ammunition fixed
 * Bug with cycling weapons on/off to skip charging fixed
