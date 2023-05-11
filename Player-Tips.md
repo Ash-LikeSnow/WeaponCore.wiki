@@ -2,6 +2,14 @@
 A brief tutorial world that shows the various shoot and control modes in action can be found here:
 [https://steamcommunity.com/sharedfiles/filedetails/?id=2904121849](https://steamcommunity.com/sharedfiles/filedetails/?id=2904121849)
 
+# **Targeting Basics**
+
+* Each grid maintains an internal "database" of possible targets, and turrets select from that list based on their range.  The grid-level "database" range is equal to the longest range weapon on the grid.
+
+* Some specialty blocks act as a "radar" to extend this range.  They are basically weapons that do not shoot, and WILL NOT alter the targeting/firing range of the other turrets on your grid.
+
+* Targets in range can be cycled with the scroll wheel, page up, or page down.  You can also pan around while holding ALT to right click on a target.
+
 # **Shoot Mode, Sequencing, and Burst**
 
 * There are three manual firing modes:  MouseControl (Click or hold mouse button to fire), KeyToggle (cycles fire on/off), or KeyFire (sends a fire command when added to the hotbar and pressed)
