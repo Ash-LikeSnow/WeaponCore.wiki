@@ -9,6 +9,7 @@
 
 
 ### Defensive Combat Block
+- These have limited utility, as their selected target is not passed to WC weapons
 - Flee trigger "When Target Locked" is non-functional, as WC does not "lock" in a manner that's visible to Keen logic
 - Range extension for vanilla turrets has no effect on WC turrets, which can always leverage their full range
 - Keen targeting system is intact and utilized for the block, but lacks the ability to discern all WC weapons as actual weapons.  Selecting weapons as the Threatening Subsystem may not be ideal.
