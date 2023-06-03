@@ -1,4 +1,13 @@
-## These changes are implemented on the Git version of CoreSystems, and will typically be included in the next scheduled Steam update.
+## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
+
+## 3 June 2023
+* Bug with drastic orientation changes on accelerating non-smarts in grav fixed
+* Model orientation of non-smart projectiles in grav fixed
+* Bug with Approach Orbits producing erratic paths at certain world orientations fixed
+* Approach Orbit radius is now much more precise
+* Added SG Searchlight
+* Fixed custom home positions on block placement for sorter based weapons
+
 
 ## 20 Apr 2023
 * Bug with persistent physics shape from using DecayPerShot > integrity fixed
