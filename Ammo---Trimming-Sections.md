@@ -1,7 +1,7 @@
 **You can delete sections that will not be needed/used.  The only special consideration is DamageScales.  If you don't need it, set NoGridOrArmorScaling = true and then delete away.**  
 
 
-## Invisible frag, bare minimum:
+## Invisible frag, bare minimum, NOT A PRIMARY AMMO FIRED FROM A WEAPON:
 ```CS
 private AmmoDef Example_Ammo => new AmmoDef
 {
@@ -18,7 +18,7 @@ private AmmoDef Example_Ammo => new AmmoDef
 ```
 
 
-## Invisible frag with grid/armor modifiers:
+## Invisible frag with grid/armor modifiers, NOT A PRIMARY AMMO FIRED FROM A WEAPON:
 ```CS
 private AmmoDef Example_Ammo => new AmmoDef
 {
@@ -48,12 +48,13 @@ private AmmoDef Example_Ammo => new AmmoDef
 };
 ```
 
-## Minimum for a tracer:
+## Minimum for a tracer, suitable as a primary from a weapon:
 ```CS
 private AmmoDef Example_Ammo => new AmmoDef
 {
     AmmoMagazine = "Energy",
     BaseDamage = 100,
+    HardPointUsable = true,
     NoGridOrArmorScaling = true, 
     Trajectory = new TrajectoryDef
     {
