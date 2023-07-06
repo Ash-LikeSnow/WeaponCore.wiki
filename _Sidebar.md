@@ -30,6 +30,8 @@ Multi-Turret Creation (Page in Progress)
 
 [Weapon - Critical Reactions/Warheads](https://github.com/sstixrud/WeaponCore/wiki/Critical-Reaction---Warheads)
 
+[Weapon - Minimal Configurations](https://github.com/sstixrud/WeaponCore/wiki/Weapon-%E2%80%90-Minimal-Configuration)
+
 
 ***
 
