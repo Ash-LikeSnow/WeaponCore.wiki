@@ -10,7 +10,6 @@
                         MuzzlePartId = "None", 
                         AzimuthPartId = "None", 
                         ElevationPartId = "None",
-                        DurabilityMod = 0.5f,
                     },
                     
                  },
