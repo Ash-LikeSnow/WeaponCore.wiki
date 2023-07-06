@@ -122,7 +122,6 @@ WeaponDefinition LargeBlockArtilleryTurret => new WeaponDefinition
                     RateOfFire = 80,
                     BarrelsPerShot = 1,
                     TrajectilesPerBarrel = 1,
-                    SkipBarrels = 0,
                     ReloadTime = 720,
                     MagsToLoad = 1,
                 },
