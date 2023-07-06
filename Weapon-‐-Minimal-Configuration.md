@@ -130,7 +130,6 @@ WeaponDefinition LargeBlockArtilleryTurret => new WeaponDefinition
                     FiringSound = "WepLargeCalibreShot",
                     FiringSoundPerShot = true,
                     HardPointRotationSound = "WepTurretGatlingRotate",
-                    FireSoundNoBurst = true,
                 },
                 Graphics = new HardPointParticleDef
                 {
