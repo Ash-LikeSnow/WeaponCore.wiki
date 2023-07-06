@@ -136,10 +136,10 @@ WeaponDefinition LargeBlockArtilleryTurret => new WeaponDefinition
                 {
                     Effect1 = new ParticleDef
                     {
-                        Name = "Muzzle_Flash_LargeCalibre", // SubtypeId of muzzle particle effect.
+                        Name = "Muzzle_Flash_LargeCalibre",
                         Extras = new ParticleOptionDef
                         {
-                            Scale = 1f, // Scale of effect.
+                            Scale = 1f,
                         },
                     },
                 },
