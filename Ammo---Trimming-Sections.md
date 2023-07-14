@@ -6,6 +6,7 @@
 private AmmoDef Example_Ammo => new AmmoDef
 {
     AmmoMagazine = "Energy",
+    AmmoRound = "YourAmmoName",
     BaseDamage = 100,
     NoGridOrArmorScaling = true, 
     Trajectory = new TrajectoryDef
@@ -23,6 +24,7 @@ private AmmoDef Example_Ammo => new AmmoDef
 private AmmoDef Example_Ammo => new AmmoDef
 {
     AmmoMagazine = "Energy",
+    AmmoRound = "YourAmmoName",
     BaseDamage = 100,
     Trajectory = new TrajectoryDef
     {
@@ -53,6 +55,7 @@ private AmmoDef Example_Ammo => new AmmoDef
 private AmmoDef Example_Ammo => new AmmoDef
 {
     AmmoMagazine = "Energy",
+    AmmoRound = "YourAmmoName",
     BaseDamage = 100,
     HardPointUsable = true,
     NoGridOrArmorScaling = true, 
