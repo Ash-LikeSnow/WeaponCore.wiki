@@ -39,7 +39,7 @@ Multi-Turret Creation (Page in Progress)
 
 [Ammo - General Properties](https://github.com/sstixrud/WeaponCore/wiki/Ammo-Properties)
 
-[Ammo - Trimming Sections](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Trimming-Sections)
+[Ammo - Minimal Configurations](https://github.com/sstixrud/WeaponCore/wiki/Ammo---Trimming-Sections)
 
 [Ammo - Fragment Properties](https://github.com/sstixrud/WeaponCore/wiki/Fragment-System)
 
