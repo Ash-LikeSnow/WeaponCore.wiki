@@ -12,7 +12,7 @@ Beams.Enable = true,
 Trajectory.MaxLifeTime = 1,
 Trajectory.DesiredSpeed = 0,
 ```
-* In the weapon config, enable Critical Reaction and set the ammo type
+* In the weapon config, enable Critical Reaction and set the ammo type.  Ensure the reload time is set to zero on the weapon.
 
 ```
 CriticalReaction = new CriticalDef
