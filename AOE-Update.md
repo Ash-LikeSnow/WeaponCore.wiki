@@ -62,7 +62,7 @@ _You can enable transparency on hits by setting debug to true in your weapon con
 
 ## AOE Shield Interactions
 ### Damage calculation:
-AOE damage versus shields is calculated by multiplying the damage by the falloff averages listed below.  
+AOE damage versus shields is calculated by multiplying the damage by the falloff averages listed below.  This is capped by MaxAbsorb as well.
 
 NoFalloff: 1 * radius
 
