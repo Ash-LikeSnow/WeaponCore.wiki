@@ -32,6 +32,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * The WC CTC will automatically detect mounted weapons.  Note that with WC weapons, instead of adding them to the weapons/tools list you will want to put them in a group on your hotbar to toggle manual shoot modes, before controlling the turret.  That way you can turn click to shoot on or off same as you do normally.
 
+* CTC, or cockpit, actions from Warfare will not work with WC.  WC can not pass selected targets back to these blocks for action to take place.
+
 * The AI range will equal the longest projectile range of the mounted weapon(s).
 
 # **Help! This weapon won't shoot automatically or pick a target!**
