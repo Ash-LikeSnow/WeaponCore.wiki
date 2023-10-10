@@ -78,6 +78,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * /wc stickypainter to preserve your painted target even if LOS is lost
 
+* /wc unsupportedmode to cycle unsupported mode.  Note that if you are in unsupported mode, no support will be given for bugs/issues/conflicts.
+
 * "Del" cycles the top hud between compact or full information
 
 * "Numpad ." is the default to cycle WC Hud Info
