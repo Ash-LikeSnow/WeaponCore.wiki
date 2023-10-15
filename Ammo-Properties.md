@@ -42,7 +42,8 @@ There is an additional group of effects, collectively called EWAR, that can be u
 ## **Beam Section**
 - Weapon RPM should be 3600 for "laser" type constant effects.
 - VirtualBeams and OneParticle should be used (true) for optimal performance
-- Beams require a tracer & trail to function properly
+- Beams require a tracer to function properly
+- Beams that should interact with asteroids must have FakeVoxelHitTicks > 0
 
 ## **Trajectory Section**
 - Please set a MaxLifeTime!  Since projectiles inherit ship velocities, you can accidentally make a projectile that sits in space "forever"
