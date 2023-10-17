@@ -107,7 +107,7 @@ Make sure you have selected a category AND turn "Target Subsystems" on
 
 * Thrust:  Thrusters, obviously.  Weapon-based thrusters like afterburners will not be included in this category
 
-* Utility: Custom upgrade modules, Antennas (radio or laser), Remote Controls, Ship Tools, Medical Rooms, or Cameras.
+* Utility: Custom upgrade modules (like Defense Shield emitters), Antennas (radio or laser), Remote Controls, Ship Tools, Medical Rooms, or Cameras.
 
 **If you have a target selected with your HUD, your weapons will target subsystems if they are working or not.**  Deselect the target if you want your weapons to only target subsystem blocks that are working.
 
