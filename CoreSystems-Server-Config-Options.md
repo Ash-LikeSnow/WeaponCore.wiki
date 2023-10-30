@@ -28,7 +28,7 @@
     </Ammos>
     <Weapons>
       <WeaponMod>
-        <PartName>LargeGatlingTurret</PartName>
+        <PartName>Large Gatling Turret</PartName>
         <Variable>MaxTargetDistance</Variable>
         <Value>1500</Value>
       </WeaponMod>
