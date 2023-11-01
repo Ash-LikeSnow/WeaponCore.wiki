@@ -1,3 +1,5 @@
+Set Debug = true in the weapon config, and it will show lines to help when debugging, as well as output damage done to each block in the log.  AOE hits will also become translucent.
+
 ### Blue line
 BarrelTestLine:  16m long line drawn from the weapon center out toward the forward direction of the pivot point.  AKA "a line drawn from the pivot through the barrel"
 
