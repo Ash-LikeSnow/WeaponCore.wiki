@@ -51,11 +51,11 @@
 ## Ammo Modifiers
 * BaseDamage
 > Accepts decimal values > 0
-* AreaEffectDamage
+* AreaEffectDamage (By Block Hit section of AreaOfDamage)
 > Accepts decimal values >= 0
 * AreaEffectRadius
 > Accepts decimal values >= 0
-* DetonationDamage
+* DetonationDamage (End of Life section of AreaOfDamage)
 > Accepts decimal values >= 0
 * DetonationRadius
 > Accepts decimal values >= 0
