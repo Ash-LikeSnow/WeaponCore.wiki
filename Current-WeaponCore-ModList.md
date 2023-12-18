@@ -216,3 +216,25 @@
 
 ### SOBST Warfare Systems -- https://steamcommunity.com/sharedfiles/filedetails/?id=2854025571
 ![](https://steamuserimages-a.akamaihd.net/ugc/1755861898564688319/7C8B10948AD727F4B2C6FEB3D348FBE9F32E8A1C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
+
+***
+
+### Defense Shields -- https://steamcommunity.com/sharedfiles/filedetails/?id=1365616918
+![](https://steamuserimages-a.akamaihd.net/ugc/826883318595366904/38985295BB7A7E4CAB6EB2C3D5A57C0822AAC542/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
+### Extra Cannons Part 1 (WeaponCore) -- https://steamcommunity.com/sharedfiles/filedetails/?id=2928957140
+![](https://steamuserimages-a.akamaihd.net/ugc/2024966396067766199/E5D3B5698E46E54FF4A28FE4A904A995850D4A97/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
+### Aryx Weapon Enterprises - Naval Arsenal -- https://steamcommunity.com/sharedfiles/filedetails/?id=2945133999
+![](https://steamuserimages-a.akamaihd.net/ugc/2046361661477036810/46A4A6E7E88BAB457E544296C54581C2D3D26333/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
+### WeaponCore Specialised & Hightech Resistive Armour -- https://steamcommunity.com/sharedfiles/filedetails/?id=2950377941
+![](https://steamuserimages-a.akamaihd.net/ugc/2047488292154034702/8D95AE1D80EE121F2809ED85B710EFF42A70EF3B/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
+
+### Assault Weapons Pack WeaponCore Edition -- https://steamcommunity.com/sharedfiles/filedetails/?id=2947221992
+![](https://steamuserimages-a.akamaihd.net/ugc/2049739992185646077/E7037C198E79BBF395AFF03C89C2FCEFC9F34B2E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
+### Replace FlareLauncher with WeaponCore -- https://steamcommunity.com/sharedfiles/filedetails/?id=3086057676
+![](https://steamuserimages-a.akamaihd.net/ugc/2225402665766917160/0343A7BD3703BB0F5B0234E397316D331A918188/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
+
