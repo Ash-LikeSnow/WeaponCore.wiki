@@ -47,6 +47,7 @@
 
 ### Note that the MinHudFocusDistance means the minimum range that all grids with a WC weapon anywhere on them will have, even if it is greater than the max weapon range.  It is NOT a minimum filter that prohibits hud targeting within that distance.
 ### Note that *AmmoName* takes the --AmmoRound-- field from the AmmoDef rather than the name of the AmmoDef.
+### The *PartName* for weapons is found in the HardPoint section of the weapon's configuration file
 ### Currently available modifiers are listed below:
 ## Ammo Modifiers
 * BaseDamage
