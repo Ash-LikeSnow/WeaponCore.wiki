@@ -20,7 +20,7 @@ A brief tutorial world that shows the various shoot and control modes in action 
 
 * Burst can set the number of shots per "fire" command, up to the magazine maximum.
 
-_A major driver for this change was the unsynchronized client/server updates that SE utilizes.  It created conditions where a client believed it fired, but the server did not conduct a firing action.  This would result in incorrect damage being rendered, phantom projectiles, or other discrepancies between action and result for clients.  There is now a behind-the-scenes handshake between server and client to ensure that weapon fire is synchronized.  An example of sync issues can be found [here.](https://github.com/sstixrud/CoreSystems/wiki/A-Blurb-about-Sync)_
+_A major driver for this change was the unsynchronized client/server updates that SE utilizes.  It created conditions where a client believed it fired, but the server did not conduct a firing action.  This would result in incorrect damage being rendered, phantom projectiles, or other discrepancies between action and result for clients.  There is now a behind-the-scenes handshake between server and client to ensure that weapon fire is synchronized.  An example of sync issues can be found [here.](https://github.com/Ash-LikeSnow/WeaponCore/wiki/A-Blurb-about-Sync)_
 
 # **Decoys**
 
