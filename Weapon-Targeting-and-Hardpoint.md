@@ -17,7 +17,7 @@
 
 
 ## Communication
-`¯\_(ツ)_/¯`  [https://github.com/sstixrud/CoreSystems/wiki/Weapon---Communications](https://github.com/sstixrud/CoreSystems/wiki/Weapon---Communications)
+`¯\_(ツ)_/¯`  [https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon---Communications](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon---Communications)
 
 
 ## Hardpoint AimLeadingPrediction types:
