@@ -22,7 +22,7 @@
 * Bug with cycling weapons on/off to skip charging fixed
 * Block restriction area detection improved, you can no longer place a block inside another restriction zone that is larger
 * New mod-level API call for incoming projectile positions
-* Automaton Update: AI Offensive Combat block can fire fixed weapons, including smart launchers.  CTC Sun Tracking option exposed.  Searchlights functional like turrets.  Details on Automaton integration: [Automaton-Update-Key-Notes](https://github.com/sstixrud/CoreSystems/wiki/Automaton-Update-Key-Notes)
+* Automaton Update: AI Offensive Combat block can fire fixed weapons, including smart launchers.  CTC Sun Tracking option exposed.  Searchlights functional like turrets.  Details on Automaton integration: [Automaton-Update-Key-Notes](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Automaton-Update-Key-Notes)
 
 
 ## 8 Mar 2023
