@@ -1,67 +1,67 @@
 **WeaponCore Quick Links**
 ***
-* **[Changes and Additions in CoreSystems](https://github.com/sstixrud/CoreSystems/wiki/Changes-and-Additions-in-CoreSystems)**
+* **[Changes and Additions in CoreSystems](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Changes-and-Additions-in-CoreSystems)**
 
-* **[Player Tips/FAQ](https://github.com/sstixrud/CoreSystems/wiki/Player-Tips)**
+* **[Player Tips/FAQ](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Player-Tips)**
 
-* **[Automaton Update Key Notes](https://github.com/sstixrud/CoreSystems/wiki/Automaton-Update-Key-Notes)**
+* **[Automaton Update Key Notes](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Automaton-Update-Key-Notes)**
 
-* [CoreSystems Server Config Overhaul](https://github.com/sstixrud/CoreSystems/wiki/CoreSystems-Server-Config-Options)
+* [CoreSystems Server Config Overhaul](https://github.com/Ash-LikeSnow/WeaponCore/wiki/CoreSystems-Server-Config-Options)
 
-* [Before you post an issue](https://github.com/sstixrud/CoreSystems/wiki/Before-you-post-an-issue)
+* [Before you post an issue](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Before-you-post-an-issue)
 
-* [Issue Posting Guidelines](https://github.com/sstixrud/CoreSystems/wiki/Issue-Posting-Guidelines)
+* [Issue Posting Guidelines](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Issue-Posting-Guidelines)
 
-* [Git Version of CoreSystems & CoreParts FAQ](https://github.com/sstixrud/CoreSystems/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
+* [Git Version of CoreSystems & CoreParts FAQ](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
 
 ***
 
 ## Weapon Configuration
 
-[Weapon - Cubeblock Set-up](https://github.com/sstixrud/CoreSystems/wiki/Weapon-Block-Types-(Sorters,-Gatling,-MissileTurret,-Interior,-RocketLauncher))
+[Weapon - Cubeblock Set-up](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-Block-Types-(Sorters,-Gatling,-MissileTurret,-Interior,-RocketLauncher))
 
 Weapon Properties (Page in Progress)
 
 Multi-Turret Creation (Page in Progress)
 
-[Weapon - Targeting & Hardpoint](https://github.com/sstixrud/CoreSystems/wiki/Weapon-Targeting-and-Hardpoint)
+[Weapon - Targeting & Hardpoint](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-Targeting-and-Hardpoint)
 
-[Weapon - Communications](https://github.com/sstixrud/CoreSystems/wiki/Weapon---Communications)
+[Weapon - Communications](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon---Communications)
 
-[Weapon - Critical Reactions/Warheads](https://github.com/sstixrud/CoreSystems/wiki/Critical-Reaction---Warheads)
+[Weapon - Critical Reactions/Warheads](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Critical-Reaction---Warheads)
 
-[Weapon - Minimal Configurations](https://github.com/sstixrud/CoreSystems/wiki/Weapon-%E2%80%90-Minimal-Configuration)
+[Weapon - Minimal Configurations](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-%E2%80%90-Minimal-Configuration)
 
-[Weapon - Debug Mode](https://github.com/sstixrud/CoreSystems/wiki/Weapon-%E2%80%90-Debug)
+[Weapon - Debug Mode](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-%E2%80%90-Debug)
 
 
 ***
 
 ## Ammo Configuration
 
-[Ammo - General Properties](https://github.com/sstixrud/CoreSystems/wiki/Ammo-Properties)
+[Ammo - General Properties](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo-Properties)
 
-[Ammo - Minimal Configurations](https://github.com/sstixrud/CoreSystems/wiki/Ammo---Trimming-Sections)
+[Ammo - Minimal Configurations](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Trimming-Sections)
 
-[Ammo - Fragment Properties](https://github.com/sstixrud/CoreSystems/wiki/Fragment-System)
+[Ammo - Fragment Properties](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Fragment-System)
 
-[Ammo - Pattern](https://github.com/sstixrud/CoreSystems/wiki/Ammo---Pattern)
+[Ammo - Pattern](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Pattern)
 
-[Ammo - Damage Modifiers](https://github.com/sstixrud/CoreSystems/wiki/Ammo-DamageScales)
+[Ammo - Damage Modifiers](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo-DamageScales)
 
-[Ammo - AOE Properties](https://github.com/sstixrud/CoreSystems/wiki/AOE-Update)
+[Ammo - AOE Properties](https://github.com/Ash-LikeSnow/WeaponCore/wiki/AOE-Update)
 
-[Ammo - Electronic Warfare System (EWAR)](https://github.com/sstixrud/CoreSystems/wiki/Electronic-Warfare-System)
+[Ammo - Electronic Warfare System (EWAR)](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Electronic-Warfare-System)
 
-[Ammo - Guidance System (Homing, Mines, Self-Guided)](https://github.com/sstixrud/CoreSystems/wiki/Projectile-Guidance-Systems)
+[Ammo - Guidance System (Homing, Mines, Self-Guided)](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Projectile-Guidance-Systems)
 
-[Ammo - Approaches Overview](https://github.com/sstixrud/CoreSystems/wiki/Ammo---Approaches-Overview)
+[Ammo - Approaches Overview](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Approaches-Overview)
 
-[Ammo - Approaches Detailed](https://github.com/sstixrud/CoreSystems/wiki/Ammo---Approaches-Detailed)
+[Ammo - Approaches Detailed](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Approaches-Detailed)
 
-[Ammo - Drone Config](https://github.com/sstixrud/CoreSystems/wiki/Ammo---Drone-Config)
+[Ammo - Drone Config](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Drone-Config)
 
-[Ammo - Audio Visual](https://github.com/sstixrud/CoreSystems/wiki/Ammo---Audio-Visual)
+[Ammo - Audio Visual](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Audio-Visual)
 
 
 ***
@@ -74,4 +74,4 @@ Armor System (Page in Progress)
 
 ## Animation System
 
-[Animation Basics](https://github.com/sstixrud/CoreSystems/wiki/Animation-Basics)
+[Animation Basics](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Animation-Basics)
