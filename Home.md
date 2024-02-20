@@ -1,6 +1,6 @@
 # Welcome to the WeaponCore Modder Wiki!
 
-WeaponCore 2.X, or CoreSystems, comprises the APIs and code base, whereas CoreParts contains the weapon, armor, or system modder-level "blueprint" for creation.  Take a look at [CoreParts](https://github.com/sstixrud/CoreParts) for the proper structure and sample files. 
+WeaponCore 2.X, or CoreSystems, comprises the APIs and code base, whereas CoreParts contains the weapon, armor, or system modder-level "blueprint" for creation.  Take a look at [CoreParts](https://github.com/Ash-LikeSnow/CoreParts) for the proper structure and sample files. 
 
 The Weapon and Ammo entries in this Wiki are meant to supplement the comments found in the CoreParts sample files.  Only nuances, exceptions, or clarifications will be noted in the Wiki.
 
