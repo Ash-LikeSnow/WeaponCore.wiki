@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Feb 2024
+* Fixed NRE when stopping turret rotation sounds or some phantom spawns
+
 ## 12 June 2023
 * Added "Arm" action for WC-based warheads
 * Fixed additional insta-recharge exploits related to certain target changes
