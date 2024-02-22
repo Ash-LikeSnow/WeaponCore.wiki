@@ -2,6 +2,8 @@
 
 ## Feb 2024
 * Fixed NRE when stopping turret rotation sounds or some phantom spawns
+* Added check for PD targeting- should not try to shoot underwater if the fired projectiles will die hitting the water surface
+* Upped cooperative PD range check to the grids MaxTargetingDistance
 * Fixed some projectiles hanging in space indefinitely
 
 ## 12 June 2023
