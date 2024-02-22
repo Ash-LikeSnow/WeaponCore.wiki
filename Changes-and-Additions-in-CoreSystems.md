@@ -2,6 +2,7 @@
 
 ## Feb 2024
 * Fixed NRE when stopping turret rotation sounds or some phantom spawns
+* Fixed some projectiles hanging in space indefinitely
 
 ## 12 June 2023
 * Added "Arm" action for WC-based warheads
