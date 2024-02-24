@@ -4,7 +4,7 @@
 ```xml
 <?xml version="1.0" encoding="utf-16"?>
 <ServerSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <Version>6</Version>
+  <Version>28</Version>
   <Debug>-1</Debug>
   <AdvancedOptimizations>true</AdvancedOptimizations>
   <DirectDamageModifer>1</DirectDamageModifer>
@@ -18,32 +18,55 @@
   <MaxHudFocusDistance>10000</MaxHudFocusDistance>
   <BlockModifers />
   <ShipSizes />
-  <ServerModifiers>
-    <Ammos>
-      <AmmoMod>
-        <AmmoName>25mm NATO</AmmoName>
-        <Variable>BaseDamage</Variable>
-        <Value>10</Value>
-      </AmmoMod>
-    </Ammos>
-    <Weapons>
-      <WeaponMod>
-        <PartName>Large Gatling Turret</PartName>
-        <Variable>MaxTargetDistance</Variable>
-        <Value>1500</Value>
-      </WeaponMod>
-    </Weapons>
-  </ServerModifiers>
   <DisableTargetCycle>false</DisableTargetCycle>
   <DisableHudTargetInfo>false</DisableHudTargetInfo>
   <DisableHudReload>false</DisableHudReload>
-  <AdvancedProjectileSync>true</AdvancedProjectileSync>
-  <UnsupportedMode>false</UnsupportedMode> 
+  <AdvancedProjectileSync>false</AdvancedProjectileSync>
+  <UnsupportedMode>false</UnsupportedMode>
+  <DisableSmallVsLargeBuff>false</DisableSmallVsLargeBuff>
+  <DefinitionOverrides>
+    <AmmoOverrides>
+      <AmmoOverride AmmoName="AmmoRound1">
+        <BaseDamage>1</BaseDamage>
+        <EnergyBaseDamage>true</EnergyBaseDamage>
+      </AmmoOverride>
+      <AmmoOverride AmmoName="AmmoRound2">
+        <AreaEffectDamage>100</AreaEffectDamage>
+        <AreaEffectRadius>2.5</AreaEffectRadius>
+        <EnergyAreaEffectDamage>false</EnergyAreaEffectDamage>
+      </AmmoOverride>
+    </AmmoOverrides>
+    <WeaponOverrides>
+      <WeaponOverride PartName="PartName1">
+        <RateOfFire>600</RateOfFire>
+      </WeaponOverride>
+      <WeaponOverride PartName="PartName2">
+        <DeviateShotAngle>5</DeviateShotAngle>
+        <AimingTolerance>10</AimingTolerance>
+      </WeaponOverride>
+    </WeaponOverrides>
+    <ArmorOverrides>
+      <ArmorOverride>
+        <SubtypeIds>
+          <SubtypeId>Subtype1</SubtypeId>
+          <SubtypeId>Subtype2</SubtypeId>
+        </SubtypeIds>
+        <KineticResistance>1</KineticResistance>
+        <EnergeticResistance>0.35</EnergeticResistance>
+      </ArmorOverride>
+      <ArmorOverride>
+        <SubtypeIds>
+          <SubtypeId>Subtype3</SubtypeId>
+        </SubtypeIds>
+        <KineticResistance>0.9</KineticResistance>
+      </ArmorOverride>
+    </ArmorOverrides>
+  </DefinitionOverrides>
 </ServerSettings>
 
 ```
 ### You can find the config file at:
- *Users\username\AppData\Roaming\SpaceEngineers\Saves\SteamID\YourWorldSave\Storage\1918681825.sbm_CoreSystems\CoreSystemsServer.cfg*
+ *Users\username\AppData\Roaming\SpaceEngineers\Saves\SteamID\YourWorldSave\Storage\3154371364.sbm_CoreSystems\CoreSystemsServer.cfg*
 
 ### Note that the MinHudFocusDistance means the minimum range that all grids with a WC weapon anywhere on them will have, even if it is greater than the max weapon range.  It is NOT a minimum filter that prohibits hud targeting within that distance.
 ### Note that *AmmoName* takes the --AmmoRound-- field from the AmmoDef rather than the name of the AmmoDef.
