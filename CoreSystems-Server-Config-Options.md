@@ -144,3 +144,9 @@
 > Accepts integer values >= 0
 > 
 ### More options, including heat and placement limitations, will be added later.
+
+## Armor Modifiers
+* KineticResistance
+> Accepts decimal values > 0
+* EnergeticResistance
+> Accepts decimal values > 0
