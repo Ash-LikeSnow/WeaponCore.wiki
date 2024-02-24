@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## Feb 2024
+* Updated projectile targeting logic to respect "Target Neutrals" toggle on weapons
 * Updated ProjectileLockedOn and ProjectileLockedOnPos API methods to only return projectiles locked onto the input grid
 * Fixed NRE when stopping turret rotation sounds or some phantom spawns
 * Added check for PD targeting- should not try to shoot underwater if the fired projectiles will die hitting the water surface
