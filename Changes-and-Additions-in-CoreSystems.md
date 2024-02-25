@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## Feb 2024
+* Fixed cases where searchlights might have idle movement enabled, which couldn't be cycled off by players as the control was removed.  Resulted in some jittering of searchlights in some cases. 
 * Bugfix to cache faction info on projectiles.
 * Fixed grid AI.MaxTargetingRange (used to gather info on nearby potential targets or obstructions).  Throughout WC it was based on the lesser of AI aiming max distance or trajectory of the longest ranged weapon.  On grid initialization it was only looking at the trajectory max.  This AI.MaxTargetingRange value now updates on weapon removal as well, when it previously did not decrease until a world load event or copy/paste of the grid.
 * Updated projectile targeting logic to respect "Target Neutrals" toggle on weapons
