@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## Feb 2024
+* Bugfix to cache faction info on projectiles.
 * Fixed grid AI.MaxTargetingRange (used to gather info on nearby potential targets or obstructions).  Throughout WC it was based on the lesser of AI aiming max distance or trajectory of the longest ranged weapon.  On grid initialization it was only looking at the trajectory max.  This AI.MaxTargetingRange value now updates on weapon removal as well, when it previously did not decrease until a world load event or copy/paste of the grid.
 * Updated projectile targeting logic to respect "Target Neutrals" toggle on weapons
 * Updated ProjectileLockedOn and ProjectileLockedOnPos API methods to only return projectiles locked onto the input grid
