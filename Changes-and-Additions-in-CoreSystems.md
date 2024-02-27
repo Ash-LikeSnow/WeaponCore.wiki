@@ -1,6 +1,11 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## Feb 2024
+## 26 Feb 2024
+* Fixed camera aiming voxel prefetch for planets (camera ray wouldn't return terrain if no grids nearby, causing weapons to aim around erratically)
+* Added Supportive PD Terminal and Hotbar controls - players can now choose if their weapons target all enemy projectiles in the area (option on) vs only projectiles targeting the construct that the weapon is on (option off)
+* Added Disable Supporting PD option to weapons, in the UI def section.  Default is false.  If set to true, the weapon will be limited to defending the construct it's on and the Terminal/Hotbar options will not be available
+
+## 25 Feb 2024
 * Updated ProjectileLockedOn and ProjectileLockedOnPos API methods to utilize master AI to account for subgrids
 * Fixed cases where searchlights might have idle movement enabled, which couldn't be cycled off by players as the control was removed.  Resulted in some jittering of searchlights in some cases. 
 * Bugfix to cache faction info on projectiles.
