@@ -2,7 +2,7 @@
 
 ## 26 Feb 2024
 * Fixed camera aiming voxel prefetch for planets (camera ray wouldn't return terrain if no grids nearby, causing weapons to aim around erratically)
-* Added Supportive PD Terminal and Hotbar controls - players can now choose if their weapons target all enemy projectiles in the area (option on) vs only projectiles targeting the construct that the weapon is on (option off)
+* Added Supportive PD Terminal and Hotbar controls - players can now choose if their weapons can try to target all enemy projectiles in the area (option on) vs only projectiles targeting the construct that the weapon is on (option off)
 * Added Disable Supporting PD option to weapons, in the UI def section.  Default is false.  If set to true, the weapon will be limited to defending the construct it's on and the Terminal/Hotbar options will not be available
 
 ## 25 Feb 2024
