@@ -1,8 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 2 Mar 2024
-* Fixed certain particles related to animation states (like prefire) hanging in space indefinitely after block removal
-* Fixed TimedSpawns criteria for using the DirectAimCone- it's now only used if the pointing mode is direct AND DirectAimCone has a value
+- Fixed certain particles related to animation states (like prefire) hanging in space indefinitely after block removal
+- Fixed TimedSpawns criteria for using the DirectAimCone- it's now only used if the pointing mode is direct AND DirectAimCone has a value
 
 ## 28 Feb 2024
 * Fixed camera aiming voxel prefetch for planets (camera ray wouldn't return terrain if no grids nearby, causing weapons to aim around erratically or enabling selection of grids that should have been blocked)
