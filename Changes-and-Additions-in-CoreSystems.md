@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## 2 Mar 2024
+## 3 Mar 2024
+- Fixed searchlights to maintain their orientation between world loading events
 - Fixed certain particles related to animation states (like prefire) hanging in space indefinitely after block removal
 - Fixed TimedSpawns criteria for using the DirectAimCone- it's now only used if the pointing mode is direct AND DirectAimCone has a value
 
