@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 5 Mar 2024
+- Added support for TimedSpawn proximity for painted targets
 - Reworked warheads/critical reactions
 - Fixed searchlights to maintain their orientation between world loading events
 - Fixed certain particles related to animation states (like prefire) hanging in space indefinitely after block removal
