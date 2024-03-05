@@ -2,7 +2,7 @@
 
 ## 5 Mar 2024
 - Added support for TimedSpawn proximity for painted targets
-- Reworked warheads/critical reactions
+- Reworked warheads/critical reactions [https://github.com/Ash-LikeSnow/WeaponCore/wiki/Critical-Reaction---Warheads](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Critical-Reaction---Warheads)
 - Fixed searchlights to maintain their orientation between world loading events
 - Fixed certain particles related to animation states (like prefire) hanging in space indefinitely after block removal
 - Fixed TimedSpawns criteria for using the DirectAimCone- it's now only used if the pointing mode is direct AND DirectAimCone has a value
