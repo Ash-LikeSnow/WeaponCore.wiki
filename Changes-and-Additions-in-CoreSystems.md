@@ -1,6 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 5 Mar 2024
+- Reworked hit particles to remove a chance of them appearing to lag in space behind the actual impact point
 - Added support for TimedSpawn proximity for painted targets
 - Reworked warheads/critical reactions [https://github.com/Ash-LikeSnow/WeaponCore/wiki/Critical-Reaction---Warheads](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Critical-Reaction---Warheads)
 - Fixed searchlights to maintain their orientation between world loading events
