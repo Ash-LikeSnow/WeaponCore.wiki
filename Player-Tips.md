@@ -4,7 +4,7 @@ A brief tutorial world that shows the various shoot and control modes in action 
 
 # **Targeting Basics**
 
-* Each grid maintains an internal "database" of possible targets, and turrets select from that list based on their range.  The grid-level "database" range is equal to the longest range weapon on the grid.
+* Each grid maintains an internal "database" of possible targets, and turrets select from that list based on their range.  The grid-level "database" range is equal to the longest range weapon on the grid, but cannot exceed sync distance or the max targeting range in the server settings (default 10km).
 
 * Some specialty blocks act as a "radar" to extend this range.  They are basically weapons that do not shoot, and WILL NOT alter the targeting/firing range of the other turrets on your grid.
 
