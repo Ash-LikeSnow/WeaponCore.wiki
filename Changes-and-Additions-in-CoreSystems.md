@@ -1,7 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 8 Mar 2024
-- Added prohibit options for shot delay and burst count for instances where players utilizing quirks of salvos may go against intended balance/functionality
+- Added prohibit options for shot delay and burst count under weapon UI.  This is meant for instances where players utilizing quirks of salvos may go against intended balance/impair functionality of weapons.
 
 ## 5 Mar 2024
 - Reworked hit particles to remove a chance of them appearing to lag in space behind the actual impact point
