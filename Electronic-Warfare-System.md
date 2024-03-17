@@ -49,6 +49,9 @@ The EWAR effect (except DOT) will be applied for the specified duration.  You ca
 ## Anti Smart
 
 -Minimum of 1 health, 0 will not work
+
 -EWAR radius is what captures the attention of missiles (not projectile size)
+
 -pulsing can be used as a rand % chance of capturing the attention of a missile
+
 -1 flare (at 1 health) will net 1 missile (missile must heave health/be targetable)
