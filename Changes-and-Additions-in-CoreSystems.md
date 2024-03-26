@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 26 Mar 2024
+- Corrected wiki/git links (not on steam yet)
+- Fixed chat command for mod development debug mode (not on steam yet)
+
 ## 13 Mar 2024
 - Corrected character targeting failure if a player was hiding behind an unowned grid/armor blocks
 - Added prohibit options for shot delay and burst count under weapon UI.  This is meant for instances where players utilizing quirks of salvos may go against intended balance/impair functionality of weapons.
