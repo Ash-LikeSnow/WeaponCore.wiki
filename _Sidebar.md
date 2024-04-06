@@ -6,7 +6,7 @@
 
 * **[Automaton Update Key Notes](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Automaton-Update-Key-Notes)**
 
-* [CoreSystems Server Config Overhaul](https://github.com/Ash-LikeSnow/WeaponCore/wiki/CoreSystems-Server-Config-Options)
+* [CoreSystems Server Config](https://github.com/Ash-LikeSnow/WeaponCore/wiki/CoreSystems-Server-Config-Options)
 
 * [Before you post an issue](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Before-you-post-an-issue)
 
