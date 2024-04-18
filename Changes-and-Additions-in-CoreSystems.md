@@ -1,8 +1,11 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 18 Apr 2024
+- Added option to prohibit cooling when a weapon is turned off
+
 ## 26 Mar 2024
-- Corrected wiki/git links (not on steam yet)
-- Fixed chat command for mod development debug mode (not on steam yet)
+- Corrected wiki/git links
+- Fixed chat command for mod development debug mode
 
 ## 13 Mar 2024
 - Corrected character targeting failure if a player was hiding behind an unowned grid/armor blocks
