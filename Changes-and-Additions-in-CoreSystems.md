@@ -2,8 +2,6 @@
 
 ## 18 Apr 2024
 - Added option to prohibit cooling when a weapon is turned off
-
-## 26 Mar 2024
 - Corrected wiki/git links
 - Fixed chat command for mod development debug mode
 
