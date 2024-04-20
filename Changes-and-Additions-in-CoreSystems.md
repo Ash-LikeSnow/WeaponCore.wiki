@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 20 Apr 2024
+- Added SkipBlocksForAOE option under ObjectsHit in ammo definition.  Allows primary damage to count toward max block hits (if enabled) while keeping AOE damage either objects hit or blocks hit limited.  See ammo def note updates.
+
 ## 18 Apr 2024
 - Added option to prohibit cooling when a weapon is turned off
 - Corrected wiki/git links
