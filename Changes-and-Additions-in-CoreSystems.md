@@ -2,6 +2,7 @@
 
 ## 20 Apr 2024
 - Added SkipBlocksForAOE option under ObjectsHit in ammo definition.  Allows primary damage to count toward max block hits (if enabled) while keeping AOE damage either objects hit or blocks hit limited.  See ammo def note updates.
+- Touched up MaxAbsorb + Pooled to act as described in the ammo template
 
 ## 18 Apr 2024
 - Added option to prohibit cooling when a weapon is turned off
