@@ -55,3 +55,5 @@ The EWAR effect (except DOT) will be applied for the specified duration.  You ca
 -pulsing can be used as a rand % chance of capturing the attention of a missile
 
 -1 flare (at 1 health) will net 1 missile (missile must heave health/be targetable)
+
+This will assign the ewared projectile to target the anti smart projectile.  It can never retarget grids after being snagged by an anti smart.
