@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 26 Apr 2024
+- Deconflicted faction color on ammo and color variance- previously having a color variance would suppress faction colors
+
 ## 20 Apr 2024
 - Added SkipBlocksForAOE option under ObjectsHit in ammo definition.  Allows primary damage to count toward max block hits (if enabled) while keeping AOE damage either objects hit or blocks hit limited.  See ammo def note updates.
 - Touched up MaxAbsorb + Pooled to act as described in the ammo template
