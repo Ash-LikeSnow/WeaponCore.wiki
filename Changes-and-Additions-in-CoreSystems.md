@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 28 April 2024
+- Clarified Override tooltip
+
 ## 26 Apr 2024
 - Deconflicted faction color on ammo and color variance- previously having a color variance would suppress faction colors
 
