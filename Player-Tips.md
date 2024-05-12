@@ -30,7 +30,7 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * Keen doesn't allow modification of the vanilla CTC (no ModAPI methods), so a completely new one had to be made for WC.  Various quirks from the Vanilla CTC will not be replicated or available when WC is loaded.  Things like orienting your ship (AKA Auto Aim), or steering player made missiles may be feasible but troubleshooting those alternative uses is not supported by WC staff.  
 
-* The WC CTC will automatically detect mounted weapons.  Note that with WC weapons, instead of adding them to the weapons/tools list you will want to put them in a group on your hotbar to toggle manual shoot modes, before controlling the turret.  That way you can turn click to shoot on or off same as you do normally.
+* The WC CTC will automatically detect mounted weapons and utilize those, the selection listbox is disabled and will remain empty.  Note that with WC weapons, instead of adding them to the weapons/tools list you will want to put them in a group on your hotbar to toggle manual shoot modes, before controlling the turret.  That way you can turn click to shoot on or off same as you do normally.
 
 * CTC, or cockpit, actions from Warfare will not work with WC.  WC can not pass selected targets back to these blocks for action to take place.
 
