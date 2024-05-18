@@ -54,8 +54,6 @@ The EWAR effect (except DOT) will be applied for the specified duration.  You ca
 
 -Pulsing can be used as a rand % chance of capturing the attention of a missile (PulseChance = 50, would equal a 50% chance).  Note this is checked per pulse, per projectile.
 
--The anti-smart projectile must have a minimum of one health, zero will not work
-
--One anti-smart projectile (at one health) will net one missile (missile must heave health/be targetable)
+-The anti-smart projectile must have a minimum of one health, zero will not work.  The health of the anti-smart projectile decreases by 1 for each projectile that gets distracted
 
 Anti-Smart acts somewhat like a flare or similar countermeasure that attracts the attention of an incoming smart projectile.  If an enemy smart projectile is ever within the EWAR radius of this "flare" it will retarget the "flare" and attempt to chase it down.  Note that smart projectiles that have been fooled by a flare can never retarget grids.
