@@ -48,12 +48,14 @@ The EWAR effect (except DOT) will be applied for the specified duration.  You ca
 
 ## Anti Smart
 
--Minimum of 1 health, 0 will not work
+-Must use the "Field" type
 
--EWAR radius is what captures the attention of missiles (not projectile size)
+-EWAR radius is what captures the attention of missiles (not projectile size, since projectile size is only used for collisions)
 
 -pulsing can be used as a rand % chance of capturing the attention of a missile
 
--1 flare (at 1 health) will net 1 missile (missile must heave health/be targetable)
+-The anti-smart projectile must have a minimum of one health, zero will not work
 
-This will assign the ewared projectile to target the anti smart projectile.  It can never retarget grids after being snagged by an anti smart.
+-One anti-smart projectile (at one health) will net one missile (missile must heave health/be targetable)
+
+Anti-Smart acts somewhat like a flare or similar countermeasure that attracts the attention of an incoming smart projectile.  If an enemy smart projectile is ever within the EWAR radius of this "flare" it will retarget the "flare" and attempt to chase it down.  Note that smart projectiles that have been fooled by a flare can never retarget grids.
