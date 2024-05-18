@@ -48,11 +48,11 @@ The EWAR effect (except DOT) will be applied for the specified duration.  You ca
 
 ## Anti Smart
 
--Must use the "Field" type
+-Must use the "Field" type (note that anti-smart will ignore grow time)
 
 -EWAR radius is what captures the attention of missiles (not projectile size, since projectile size is only used for collisions)
 
--pulsing can be used as a rand % chance of capturing the attention of a missile
+-Pulsing can be used as a rand % chance of capturing the attention of a missile (PulseChance = 50, would equal a 50% chance).  Note this is checked per pulse, per projectile.
 
 -The anti-smart projectile must have a minimum of one health, zero will not work
 
