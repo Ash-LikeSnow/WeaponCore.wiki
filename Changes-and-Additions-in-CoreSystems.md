@@ -2,6 +2,7 @@
 
 ## 18 May 2024
 - Added AntiSmartv2 that uses ewar strength and projectile health fields to distract smarts.  See EWAR section on wiki, and new enum in coreparts.
+- Fixed burst count defaulting to 1 for certain sequencing actions, resulting in short cycling of weapons
 
 ## 2 May 2024
 - Added SG and LG flare/firework launchers to an exemption.  They should no longer be removed.
