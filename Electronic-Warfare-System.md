@@ -55,7 +55,7 @@ The EWAR effect (except DOT) will be applied for the specified duration.  You ca
 
 -Pulsing can be used as a rand % chance of capturing the attention of a missile (PulseChance = 50, would equal a 50% chance).  Note this is checked per pulse, per projectile.
 
--ORIGINAL:  The anti-smart projectile must have a minimum of one health, zero will not work.  The health of the anti-smart projectile decreases by 1 for each projectile that gets distracted, and the health mirrored over to an ewar base pool must be less than zero (deducting health hit modifier
+-ORIGINAL:  The anti-smart projectile must have a minimum of one health, zero will not work.  The health of the anti-smart projectile decreases by 1 for each projectile that gets distracted, and the health mirrored over to an ewar base pool must be less than zero (deducting health hit modifier of the distracted projectile).  _yeahhhhh_
 
 -V2:  The ewar "strength" field sets the amount of enemy projectile HP it can net (so ewar strength 30 could snag 5 torps at 6 hp).  If there is insufficient strength remaining, it will not distract any more projectiles.  This can also keep a strength 30 ewar projectile from distracting a 50 HP projectile.
 
