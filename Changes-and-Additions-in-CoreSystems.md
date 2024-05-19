@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 18 May 2024
+- Added AntiSmartv2 that uses ewar strength and projectile health fields to distract smarts.  See EWAR section on wiki, and new enum in coreparts.
+
 ## 2 May 2024
 - Added SG and LG flare/firework launchers to an exemption.  They should no longer be removed.
 - Added some debugging to catch an elusive SharpDX audio error
