@@ -14,6 +14,7 @@
 ### Specialized
 * Dot - Damage over time
 * AntiSmart - attracts Smart projectiles, like a decoy
+* AntiSmartv2 - attracts Smart projectiles with some different limits
 
 ### Physics Effects (Uses Force = new PushPullDef values)
 * Tractor - pins target in place by applying forces
@@ -46,7 +47,7 @@ The EWAR effect (except DOT) will be applied for the specified duration.  You ca
 
 ***
 
-## Anti Smart
+## Anti Smart (original and v2)
 
 -Must use the "Field" type (note that anti-smart will ignore grow time)
 
@@ -54,6 +55,8 @@ The EWAR effect (except DOT) will be applied for the specified duration.  You ca
 
 -Pulsing can be used as a rand % chance of capturing the attention of a missile (PulseChance = 50, would equal a 50% chance).  Note this is checked per pulse, per projectile.
 
--The anti-smart projectile must have a minimum of one health, zero will not work.  The health of the anti-smart projectile decreases by 1 for each projectile that gets distracted
+-ORIGINAL:  The anti-smart projectile must have a minimum of one health, zero will not work.  The health of the anti-smart projectile decreases by 1 for each projectile that gets distracted, and the health mirrored over to an ewar base pool must be less than zero (deducting health hit modifier
+
+-V2:  The ewar "strength" field sets the amount of enemy projectile HP it can net (so ewar strength 30 could snag 5 torps at 6 hp).  If there is insufficient strength remaining, it will not distract any more projectiles.  This can also keep a strength 30 ewar projectile from distracting a 50 HP projectile.
 
 Anti-Smart acts somewhat like a flare or similar countermeasure that attracts the attention of an incoming smart projectile.  If an enemy smart projectile is ever within the EWAR radius of this "flare" it will retarget the "flare" and attempt to chase it down.  Note that smart projectiles that have been fooled by a flare can never retarget grids.
