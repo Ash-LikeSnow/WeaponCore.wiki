@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 24 May 2024
+- Added RegisterSubGrid error handling for a modified FatBlocks collection
+- Repel tooltip note clarification
+
 ## 18 May 2024
 - Added AntiSmartv2 that uses ewar strength and projectile health fields to distract smarts.  See EWAR section on wiki, and new enum in coreparts.
 - Fixed burst count defaulting to 1 for certain sequencing actions, resulting in short cycling of weapons
