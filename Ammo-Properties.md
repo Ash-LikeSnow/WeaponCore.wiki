@@ -12,6 +12,12 @@
 - Health is the projectile's HP pool when facing point-defense weapons or AntiSmart EWAR.  Projectiles with a Health of 0 are NOT targetable or interceptable by AntiSmart EWAR.
 - Typical projectile health values range from 1-5 for rockets/small missiles, 6-20 for heavier "torpedoes," and upwards of 80 for drones.
 - The "damage" done in projectile on projectile hits is derived from the HealthHitModifier, not BaseDamage
+- Further info on damage vs health in projectile on projectile hits:
+    - If your attacking projectile has a health > 0, it will deduct the HealthHitModifier damage done to the target from its own health.
+    - If your attacking projectile has a health = 0, the HealthHitModifier damage it does will be deducted from the primary damage field.
+    - If the attacking projectile health or primary damage drops below 0, it will die.
+    - In either case, a projectile with EOL will detonate on hitting another projectile and die.
+    - This should not have a noticeable impact on non-smart anti projectile weapons.
 
 ## Mass/Recoil Physics 
 - Mass is kilograms, and is multiplied by velocity upon impact.  Shape diameter has no impact, as we're not modelling point loads.
