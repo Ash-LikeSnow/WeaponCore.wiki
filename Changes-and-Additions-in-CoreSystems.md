@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 29 May 2024
+- Bugfix for corner case of a block violating restricted placement boxes due to subgrids throwing an error with GetFatBlocks
+
 ## 25 May 2024
 - Rework of projectile on projectile damage calcs, as previously you could end up with a high primary damage projectile unintentionally surviving multiple hits and doing nearly infinite damage against other projectiles.  This was more apparent with smarts that would select and chase a new target.  Projectiles with EOL detonations could also explode multiple times without dying.
     - If your attacking projectile has a health > 0, it will deduct the HealthHitModifier damage done to the target from its own health.
