@@ -1,5 +1,10 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 2 June 2024
+- Clarified crash messages for duplicate weapons from different mods
+- Clarified Focus Fire tooltip
+- Added grav-aligned particle option (see Hit particle in ammo example on coreparts)
+
 ## 30 May 2024
 - Bugfix for corner case of a block violating restricted placement boxes due to subgrids throwing an error with GetFatBlocks
 - Fixed direction of ejector dummy on handweapons, it's no longer forced to be parallel to the muzzle
