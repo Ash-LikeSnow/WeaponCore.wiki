@@ -2,7 +2,7 @@
 ## **Graphics Section**
 
 
-### Note: If your particles seem to be displaying at random angles, use `Offset = Vector(x: double.MaxValue, y: double.MaxValue, z: double.MaxValue),`
+### Note: If your particles seem to be displaying at random angles, use `Offset = Vector(double.MinValue, double.MinValue, double.MinValue),`
 
 
 ```CS
