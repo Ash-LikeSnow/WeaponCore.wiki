@@ -4,6 +4,7 @@
 - Clarified crash messages for duplicate weapons from different mods
 - Clarified Focus Fire tooltip
 - Added grav-aligned particle option (see Hit particle in ammo example on coreparts)
+- Added speed variance option to ejected components
 
 ## 30 May 2024
 - Bugfix for corner case of a block violating restricted placement boxes due to subgrids throwing an error with GetFatBlocks
