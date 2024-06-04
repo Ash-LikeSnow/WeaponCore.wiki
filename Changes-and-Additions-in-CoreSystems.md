@@ -1,10 +1,11 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## 3 June 2024
+## 4 June 2024
 - Clarified crash messages for duplicate weapons from different mods
 - Clarified Focus Fire tooltip
 - Added grav-aligned particle option (see Hit particle in ammo example on coreparts)
 - Added rotation option to ejected components and new fields for RNG on speed, direction, and rotation
+- Bugfix for CTCs shooting at dead NPC characters and not giving up until they were removed from the world
 
 ## 30 May 2024
 - Bugfix for corner case of a block violating restricted placement boxes due to subgrids throwing an error with GetFatBlocks
