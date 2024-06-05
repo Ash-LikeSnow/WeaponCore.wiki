@@ -2,6 +2,7 @@
 
 ## 5 June 2024
 - Added option for ammo to override weapon muzzle Effect1
+- Added optional Terminal Name for ammo, to specify something other than AmmoRound to appear in the terminal (such as your magazine type)
 
 ## 4 June 2024
 - Clarified crash messages for duplicate weapons from different mods
