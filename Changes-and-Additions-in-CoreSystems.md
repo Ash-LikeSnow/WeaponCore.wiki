@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 5 June 2024
+- Added option for ammo to override weapon muzzle Effect1
+
 ## 4 June 2024
 - Clarified crash messages for duplicate weapons from different mods
 - Clarified Focus Fire tooltip
