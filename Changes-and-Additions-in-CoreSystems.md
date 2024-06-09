@@ -1,7 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 8 June 2024
-- Bugfix on invoked actions happening after world unload (would sometimes occur during nexus re-routing)
+- Bugfix on invoked actions happening after world unload (would sometimes occur during Nexus re-routing)
 
 ## 5 June 2024
 - Added option for ammo to override weapon muzzle Effect1
