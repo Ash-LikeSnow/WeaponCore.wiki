@@ -2,7 +2,7 @@
 
 ## 11 June 2024
 - Fixed "No Lead Group" message appearing in the terminal for fixed launchers with smart munitions
-- Added Server Settings options for global small grid/large grid multipliers
+- Added Server Settings options for global small grid/large grid damage multipliers
 - Added velocity inheritance to ejected components
 - Started extorting modders when they request feature changes
 
