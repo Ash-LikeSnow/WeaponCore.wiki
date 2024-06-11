@@ -1,5 +1,11 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 11 June 2024
+- Fixed "No Lead Group" message appearing in the terminal for fixed launchers with smart munitions
+- Added Server Settings options for global small grid/large grid multipliers
+- Added velocity inheritance to ejected components
+- Started extorting modders when they request feature changes
+
 ## 8 June 2024
 - Bugfix on invoked actions happening after world unload (would sometimes occur during Nexus re-routing)
 
