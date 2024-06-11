@@ -4,7 +4,7 @@
 ```xml
 <?xml version="1.0" encoding="utf-16"?>
 <ServerSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <Version>28</Version>
+  <Version>29</Version>
   <Debug>-1</Debug>
   <AdvancedOptimizations>true</AdvancedOptimizations>
   <DirectDamageModifer>1</DirectDamageModifer>
@@ -62,6 +62,8 @@
       </ArmorOverride>
     </ArmorOverrides>
   </DefinitionOverrides>
+  <LargeGridDamageMultiplier>1</LargeGridDamageMultiplier>
+  <SmallGridDamageMultiplier>1</SmallGridDamageMultiplier>
 </ServerSettings>
 
 ```
