@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 13 June 2024
+- Added optional low/fill-to thresholds for weapon inventories.  If not specified, weapons will continue to use the 25% low / 75% fill thresholds that were previously hardcoded.
+
 ## 11 June 2024
 - Fixed "No Lead Group" message appearing in the terminal for fixed launchers with smart munitions
 - Added Server Settings options for global small grid/large grid damage multipliers
