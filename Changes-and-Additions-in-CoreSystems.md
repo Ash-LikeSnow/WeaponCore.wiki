@@ -2,6 +2,7 @@
 
 ## 13 June 2024
 - Added optional low/fill-to thresholds for weapon inventories.  If not specified, weapons will continue to use the 25% low / 75% fill thresholds that were previously hardcoded.
+- Corrected voxel prefetch to use the new server-side setting for a max distance
 
 ## 11 June 2024
 - Fixed "No Lead Group" message appearing in the terminal for fixed launchers with smart munitions
