@@ -12,7 +12,7 @@
 
 * [Issue Posting Guidelines](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Issue-Posting-Guidelines)
 
-* [Git Version of CoreSystems & CoreParts FAQ](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Git-Version-of-CoreSystems-&-CoreParts-FAQ)
+* [Vanilla Replacers](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Vanilla-Replacers)
 
 ***
 
