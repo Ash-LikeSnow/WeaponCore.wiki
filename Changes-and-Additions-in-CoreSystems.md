@@ -1,8 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## 20 June 2024
+## 22 June 2024
 - Changed vanilla replacer check to .Contains, allowing WC to detect a vanilla replacer with "WCVanilla" anywhere in the file path or steam name
 - Added additional notes on subpart naming errors for modders
+- Added error correction for ammo list changes and existing BPs/worlds.
 
 ## 16 June 2024
 - Added optional low/fill-to thresholds for weapon inventories.  If not specified, weapons will continue to use the 25% low / 75% fill thresholds that were previously hardcoded.
