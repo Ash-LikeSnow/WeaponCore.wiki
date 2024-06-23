@@ -1,7 +1,3 @@
-# **Tutorial World**
-A brief tutorial world that shows the various shoot and control modes in action can be found here:
-[https://steamcommunity.com/sharedfiles/filedetails/?id=2904121849](https://steamcommunity.com/sharedfiles/filedetails/?id=2904121849)
-
 # **Targeting Basics**
 
 * Each grid maintains an internal "database" of possible targets, and turrets select from that list based on their range.  The grid-level "database" range is equal to the longest range weapon on the grid, but cannot exceed sync distance or the max targeting range in the server settings (default 10km).
