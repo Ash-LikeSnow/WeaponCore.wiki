@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 26 June 2024
+- Added drag option under Trajectory.
+
 ## 22 June 2024
 - Changed vanilla replacer check to .Contains, allowing WC to detect a vanilla replacer with "WCVanilla" anywhere in the file path or steam name
 - Added additional notes on subpart naming errors for modders
