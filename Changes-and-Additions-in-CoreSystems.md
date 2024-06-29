@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 29 June 2024
+- Fixed TravelTo estimation returning the target position without lead if TimedSpawns were not used but their field serialized with defaults
+
 ## 26 June 2024
 - Added drag option under Trajectory.
 
