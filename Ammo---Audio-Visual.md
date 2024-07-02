@@ -2,8 +2,9 @@
 ## **Graphics Section**
 
 
-### Note: If your particles seem to be displaying at random angles, use `Offset = Vector(double.MaxValue, double.MaxValue, double.MaxValue),`
-
+Note you can alter the directionality of particles by passing different offset options:
+- Vector(double.MinValue, double.MinValue, double.MinValue), will align the "Up" direction of the particle opposite gravity.  Note this is computationally expensive and should not be used with rapid fire weapons
+- Vector(double.MaxValue, double.MaxValue, double.MaxValue), will align the "Forward" direction of the particle opposite the trajectory it was going when it hit
 
 ```CS
  AmmoGraphics = new GraphicDef
