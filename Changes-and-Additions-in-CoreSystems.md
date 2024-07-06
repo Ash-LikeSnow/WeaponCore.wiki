@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 6 July 2024
+- Clarified some error messages for modders
+
 ## 29 June 2024
 - Fixed TravelTo estimation returning the target position without lead if TimedSpawns were not used but their field serialized with defaults
 
