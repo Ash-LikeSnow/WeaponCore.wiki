@@ -1,9 +1,10 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## 13 July 2024
+## 15 July 2024
 - More message/error clarifications
 - Bugfix for painter used on fixed smarts that have a dumb terminal stage
 - Whitelisted Gauge's grappling hook turret
+- Fixed PD targeting corner case where valid target projectiles would get kicked out from tracking
 
 ## 6 July 2024
 - Clarified some error messages for modders
