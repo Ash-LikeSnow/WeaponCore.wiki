@@ -5,6 +5,7 @@
 - Bugfix for painter used on fixed smarts that have a dumb terminal stage
 - Whitelisted Gauge's grappling hook turret
 - Fixed PD targeting corner case where valid target projectiles would get kicked out from tracking
+- Fixed erroneous velocity inheritance for travel-to without frag that drops velocity (yes, it's as odd as it sounds)
 
 ## 6 July 2024
 - Clarified some error messages for modders
