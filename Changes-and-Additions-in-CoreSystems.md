@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 20 July 2024
+- Fixed inconsistent trigger distances for TimedSpawns using proximity - modders see pin in #coresys-wc-dev
+
 ## 15 July 2024
 - More message/error clarifications
 - Bugfix for painter used on fixed smarts that have a dumb terminal stage
