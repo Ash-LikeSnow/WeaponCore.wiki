@@ -2,6 +2,7 @@
 
 ## 20 July 2024
 - Fixed inconsistent trigger distances for TimedSpawns using proximity - modders see pin in #coresys-wc-dev
+- Update min/max size thresholds on targeting to include "or equal"
 
 ## 15 July 2024
 - More message/error clarifications
