@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 25 July 2024
+- Fixed weapons that use TargetGridCenter ignoring terminal settings on target types
+- Fixed a PD corner case where TargetGridCenter-fired projectiles might have been ignored 
+
 ## 20 July 2024
 - Fixed inconsistent trigger distances for TimedSpawns using proximity - modders see pin in #coresys-wc-dev
 - Update min/max size thresholds on targeting to include "or equal"
