@@ -1,7 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 27 July 2024
-- Added weapon camera channels to spotlights, to be consistent with other turrets
+- Added weapon camera channels to searchlights, to be consistent with other turrets
 - Fixed emissive initial state setting in world load, which used to fire per keyframe instead of per unique emissive.  May have previously caused IndexOutOfRangeException in MyConcurrentTwoLevelQueue.Enqueue
 
 ## 25 July 2024
