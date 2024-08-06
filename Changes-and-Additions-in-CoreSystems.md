@@ -1,5 +1,11 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 6 Aug 2024
+- Fixed painter mark cancellation discrepancy between client, server, and other clients.
+- Fixed Advanced Settings tick box- now refreshes terminal when pressed and hides Track Angular Motion
+- Updated RNG option descriptions for weapon targeting in CoreParts
+- Fixed RNG not randomizing on the first usage
+
 ## 27 July 2024
 - Added weapon camera channels to searchlights, to be consistent with other turrets
 - Fixed emissive initial state setting in world load, which used to fire per keyframe instead of per unique emissive.  May have previously caused IndexOutOfRangeException in MyConcurrentTwoLevelQueue.Enqueue
