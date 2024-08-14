@@ -22,6 +22,5 @@
 
 ## Hardpoint AimLeadingPrediction types:
 - Off: No leading, fire straight at current target position.
-- Basic: Accounts for relative motion between firing and target grids, but not projectile acceleration time.  Does not account for gravity.
-- Accurate: Accounts for relative motion between firing and target grids, but not projectile acceleration time.  Accounts for gravity.
-- Advanced: Accounts for relative motion between firing and target grids, and projectile acceleration time.  Accounts for gravity.
+- Basic: Accounts for gravity and relative motion between firing and target grids.
+- Accurate/Advanced: Accounts for relative motion between firing and target grids, projectile acceleration time, target acceleration, and gravity.
