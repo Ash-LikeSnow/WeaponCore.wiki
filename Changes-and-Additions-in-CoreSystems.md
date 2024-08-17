@@ -1,7 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## 10 Aug 2024
+## 17 Aug 2024
 - Added Objective Mode terminal control and action.  Default applies the previous behavior in WC of hud-focused targets getting blocks destroyed, while targets that weren't hud-focused would only have blocks shot at until disabled.  Now players can select if they want their weapons to use that default, destroy any blocks they target, or disable any blocks they target.  The destroy/disable options apply to all targets, including hud-focused ones. 
+- Sync fix for Objective Mode in MP
+- Removed excessive debug log messages about aiming/gravity
 
 ## 6 Aug 2024
 - Fixed painter mark cancellation discrepancy between client, server, and other clients.
