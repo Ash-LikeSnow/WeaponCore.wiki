@@ -1,7 +1,10 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
-## 24 Aug 2024
+## 27 Aug 2024
 - Fixed NRE with smarts using painter if the firing grid jumps out of sync of the target
+- Fixed corner case exception with packet pool cleanup
+- Fixed application of force to only occur once per projectile impact, not per block hit
+- Added penetration mechanic- see latest coreparts
 
 ## 17 Aug 2024
 - Added Objective Mode terminal control and action.  Default applies the previous behavior in WC of hud-focused targets getting blocks destroyed, while targets that weren't hud-focused would only have blocks shot at until disabled.  Now players can select if they want their weapons to use that default, destroy any blocks they target, or disable any blocks they target.  The destroy/disable options apply to all targets, including hud-focused ones. 
