@@ -1,5 +1,5 @@
 ## Threats
-- Threats are the target types the Turret will seek.  The order of the Threats list also sets priority.  If your Turret does not have a Threat type listed, players will not be able to enable or disable it in the control panel.
+- Threats are the target types the Turret will seek.  The order of the Threats list also sets priority.  If your Turret does not have a Threat type listed, players will not be able to enable or disable it in the control panel.  This must be populated for a CTC to utilize a fixed weapon.
 
 ## Subsystems and Decoys
 - Thrust: Thrusters
