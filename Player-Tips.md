@@ -45,6 +45,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * Turret ranges _will never_ exceed sync distance.  If your 10km turret only picks a target at 5km, check your sync distance.
 
+* If you have "Ignore Safezones" or "Can Use All Terminals" checked in the admin menu, your character will not be targeted by weapons.
+
 # **WeaponCore Lead Indicator**
 
 * Each weapon, or group of weapons, that you want a lead indicator for will need to be assigned to a "Target Lead Group" in the terminal control panel, at the very bottom of the options.  
