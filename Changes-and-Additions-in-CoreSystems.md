@@ -1,7 +1,7 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
 ## 10 Sep 2024
-- Speculative fix for odd interactions with Seamless based on join events (changed from PlayerRespawnRequest to PlayerConnected)
+- Speculative fix for odd interactions with Seamless based on join events (added PlayerConnected event)
 - Reworked terminal info display to be more player-friendly and contextually hide/show relevant information
 
 ## 27 Aug 2024
