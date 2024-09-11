@@ -45,6 +45,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * Turret ranges _will never_ exceed sync distance.  If your 10km turret only picks a target at 3km (the default), check your sync distance.
 
+* Turrets can have limitations on azimuth/elevation.  Try pointing them in the direction of your test target and slowly angle away to see how much of an arc your weapons might have.
+
 * If you have "Ignore Safezones" or "Can Use All Terminals" checked in the admin menu, your character will not be targeted by weapons.
 
 # **WeaponCore Lead Indicator**
