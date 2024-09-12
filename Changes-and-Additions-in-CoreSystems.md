@@ -4,6 +4,7 @@
 - Projected and built blocks will no longer be built in a loaded/charged state.  Does not apply to instant projector, creative mode, or survival with creative mode tools on.
 - Speculative fix for odd interactions with Seamless based on join events (added PlayerConnected event)
 - Reworked terminal info display to be more player-friendly and contextually hide/show relevant information
+- Fixed rare race condition in starting hardpoint sounds
 
 ## 27 Aug 2024
 - Fixed NRE with smarts using painter if the firing grid jumps out of sync of the target
