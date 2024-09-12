@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 12 Sep 2024
+- Switched QueuedSounds race condition fix back to list with locks
+- Reverted connect event (speculative seamless fix)
+
 ## 11 Sep 2024
 - Projected and built blocks will no longer be built in a loaded/charged state.  Does not apply to instant projector, creative mode, or survival with creative mode tools on.
 - Speculative fix for odd interactions with Seamless based on join events (added PlayerConnected event)
