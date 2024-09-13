@@ -3,6 +3,7 @@
 ## 12 Sep 2024
 - Switched QueuedSounds race condition fix back to list with locks
 - Reverted connect event (speculative seamless fix)
+- Minor tweak to DroneAdvanced to scale orbits to target grid size
 
 ## 11 Sep 2024
 - Projected and built blocks will no longer be built in a loaded/charged state.  Does not apply to instant projector, creative mode, or survival with creative mode tools on.
