@@ -1,5 +1,10 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 14 Sep 2024
+- Revised terminal info to show internal WC ammo name followed by inventory item name in parenthesis if they are different
+- "Force Reload" on block weapons/turrets will now kick out any full magazines to inventory.  If a magazine is partially expended or there isn't enough room in the weapon's inventory, it will be lost
+- Fixed floating point error in ammo inventory pull logic
+
 ## 12 Sep 2024
 - Switched QueuedSounds race condition fix back to list with locks
 - Reverted connect event (speculative seamless fix)
