@@ -4,6 +4,7 @@
 - Revised terminal info to show internal WC ammo name followed by inventory item name in parenthesis if they are different
 - "Force Reload" on block weapons/turrets will now kick out any full magazines to inventory.  If a magazine is partially expended or there isn't enough room in the weapon's inventory, it will be lost
 - Fixed floating point error in ammo inventory pull logic
+- Fixed some entities (like characters) not counting toward objects hit, preventing custom AV or AOE from happening.
 
 ## 12 Sep 2024
 - Switched QueuedSounds race condition fix back to list with locks
