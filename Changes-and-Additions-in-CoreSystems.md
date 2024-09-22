@@ -1,5 +1,10 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## 22 Sep 2024
+- Tweaked some terminal info display fields to account for optional custom ammo names
+- Added option to limit painter targeting to the same as the weapons max targeting, vs ammo trajectory
+- Tweaked some targeting to more consistently use the same position on the weapon
+
 ## 14 Sep 2024
 - Revised terminal info to show internal WC ammo name followed by inventory item name in parenthesis if they are different
 - "Force Reload" on block weapons/turrets will now kick out any full magazines to inventory.  If a magazine is partially expended or there isn't enough room in the weapon's inventory, it will be lost
