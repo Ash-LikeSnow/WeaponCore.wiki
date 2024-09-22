@@ -33,7 +33,7 @@ _A major driver for this change was the unsynchronized client/server updates tha
 * The AI range will equal the longest projectile range of the mounted weapon(s).
 
 # **Help! This weapon won't shoot automatically or pick a target!**
-* Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo (and select the right kind in the terminal), power, line of sight, and a valid target.
+* Turrets that do not have a target will state "no target" on the right hand HUD.  Otherwise, ensure they have ammo (and select the right kind in the terminal), power, line of sight, and a valid target.  Check the info panel in the terminal with the weapon selected (bottom right corner).
 
 * The onboard AI will only target enemies (or neutrals, if the weapon is set to Target Neutrals) that have power and present some sort of threat.  This would typically include weapons but a potential collision course will also mark a grid as an eligible target.  This can be overridden in the control panel or by selecting a target via the scroll wheel, page up, page down, or right clicking.
 
