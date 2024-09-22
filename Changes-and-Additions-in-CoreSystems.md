@@ -3,7 +3,7 @@
 ## 22 Sep 2024
 - Tweaked some terminal info display fields to account for optional custom ammo names
 - Added option to limit painter targeting to the same as the weapons max targeting, vs ammo trajectory
-- Tweaked some targeting to more consistently use the same position on the weapon
+- Adjusted some weapon position checks to more consistently use the same spot on the weapon
 
 ## 14 Sep 2024
 - Revised terminal info to show internal WC ammo name followed by inventory item name in parenthesis if they are different
