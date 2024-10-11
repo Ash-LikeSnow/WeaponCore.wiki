@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Oct 2024
+- Fixed bug with weapons targeting characters through voxel
+- Added PB API method for waterlilly.  Returns sorted threats with the entity ID as the key.
+
 ## 22 Sep 2024
 - Tweaked some terminal info display fields to account for optional custom ammo names
 - Added option to limit painter targeting to the same as the weapons max targeting, vs ammo trajectory
