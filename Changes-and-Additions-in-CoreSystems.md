@@ -3,6 +3,9 @@
 ## Oct 2024
 - Fixed bug with weapons targeting characters through voxel
 - Added PB API method for waterlilly.  Returns sorted threats with the entity ID as the key.
+- Reworked hud info display to show size (diameter) of enemies instead of a block count based figure
+- Reworked hud info to show speed, range, and name when minimized instead of threat, range, and name
+- Added v205 (Contact) weapons to vanilla replacer
 
 ## 22 Sep 2024
 - Tweaked some terminal info display fields to account for optional custom ammo names
