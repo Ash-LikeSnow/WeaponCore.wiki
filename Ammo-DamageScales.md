@@ -9,7 +9,7 @@
 
 
 ### MaxIntegrity
-- Any block with an integrity higher than this amount will be immune to damage.  If you want to cap damage done to blocks, consider utilizing MaxAbsorb in AOE damage types.
+- Any block with an integrity higher than this amount will be immune to damage.  If you want to cap damage done to blocks, consider utilizing MaxAbsorb in AOE damage types or BaseDamageCutoff.  See the CoreParts ammo def for more info.
 
 ### FallOff
 - Distance is measured as origin of the projectile to the current position.  After the projectile has travelled your set distance, falloff will start to apply.  MinMultiplier is a 0-1f field, -1 to disable, and sets how low the damage can drop.  Falloff is proportional to max trajectory, starting after Distance, and stops once MinMultiplier is reached.  
