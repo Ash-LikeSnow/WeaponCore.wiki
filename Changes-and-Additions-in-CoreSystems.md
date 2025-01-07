@@ -1,5 +1,10 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Jan 2025
+- Fixed corner case of Automaton controlled weapons not ceasing fire for enemies that move out of range
+- Added bad modder message if ammo SBC has a magazine capacity of zero
+- Temp additional debugging info in NormalShootRayCallBack and RemoveIncompatibleBlock
+
 ## Nov 2024
 - More negative entity ID fixes for hud targeting/target cycling
 
