@@ -16,7 +16,7 @@
 - Added v205 (Contact) weapons to vanilla replacer
 - Fixed BaseDamageCutoff not including scaling
 - Updated default behavior for targeting biologicals (on if turret can target characters) and neutrals (off) to be consistent across survival and creative world.  Only applies to newly placed turrets, will not impact existing BPs.
-- Fix for corner case of grid entity IDs being negative (really IDK how that was happening on one server)
+- Fix for corner case of grid entity IDs being negative (really IDK how that was happening on one server (turns out it was Nexus))
 
 ## 22 Sep 2024
 - Tweaked some terminal info display fields to account for optional custom ammo names
