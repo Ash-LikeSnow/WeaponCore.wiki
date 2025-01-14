@@ -4,6 +4,8 @@
 - Fixed corner case of Automaton controlled weapons not ceasing fire for enemies that move out of range
 - Added bad modder message if ammo SBC has a magazine capacity of zero
 - Temp additional debugging info in NormalShootRayCallBack and RemoveIncompatibleBlock
+- Fixed issue with grids not tracking players who enter cockpits while the power is off
+- Added new optional variable to set a minimum speed even if drag is used
 
 ## Nov 2024
 - More negative entity ID fixes for hud targeting/target cycling
