@@ -8,6 +8,9 @@
 - Added new optional variable to set a minimum speed even if drag is used
 - Optimized AI Targeting to reduce raycasts and processing overhead
 - Fixed NRE caused by Section plugin
+- Removed angular tracking button from fixed weps
+- Limited log retention to current and previous session only
+- Added more logging for the elusive SharpDX crashes
 
 ## Nov 2024
 - More negative entity ID fixes for hud targeting/target cycling
