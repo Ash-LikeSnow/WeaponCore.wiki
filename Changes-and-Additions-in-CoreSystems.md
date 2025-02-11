@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Feb 2025
+- Expanded localization text options (If you are willing to assist with localizations for WeaponCore, please reach out on Discord)
+
 ## Jan 2025
 - Fixed corner case of Automaton controlled weapons not ceasing fire for enemies that move out of range
 - Added bad modder message if ammo SBC has a magazine capacity of zero
