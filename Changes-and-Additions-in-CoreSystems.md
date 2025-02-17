@@ -2,6 +2,7 @@
 
 ## Feb 2025
 - Expanded localization text options (If you are willing to assist with additional language localizations for WeaponCore, please reach out on Discord)
+- Clarified "Tracking" control labels, added "Ships" option to filter targeting down to ships only
 
 ## Jan 2025
 - Fixed corner case of Automaton controlled weapons not ceasing fire for enemies that move out of range
