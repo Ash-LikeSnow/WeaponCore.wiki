@@ -47,6 +47,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * Turrets can have limitations on azimuth/elevation.  Try pointing them in the direction of your test target and slowly angle away to see how much of an arc your weapons might have.
 
+* Check the grid size and mobility options, ensure your weapons aren't set to only fire at stations if you expect them to fire at ships.
+
 * If you have "Ignore Safezones" or "Can Use All Terminals" checked in the admin menu, your character will not be targeted by weapons.
 
 # **WeaponCore Lead Indicator**
