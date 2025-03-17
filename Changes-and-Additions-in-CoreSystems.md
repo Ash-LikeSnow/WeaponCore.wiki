@@ -1,5 +1,10 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Mar 2025
+- Fixed WC so it can work with a local copy and steam offline
+- Added server-level option to disable HUD painter
+- Made burst delay time setting in terminal more dynamic, max value is based on the greater of reload time * 3 or 600 ticks
+
 ## Feb 2025
 - Expanded localization text options (If you are willing to assist with additional language localizations for WeaponCore, please reach out on Discord)
 - Clarified "Tracking" control labels, added "Ships" option to filter targeting down to ships only
