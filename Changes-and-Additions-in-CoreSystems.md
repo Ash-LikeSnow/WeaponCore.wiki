@@ -4,6 +4,8 @@
 - Fixed WC so it can work with a local copy and steam offline
 - Added server-level option to disable HUD painter
 - Made burst delay time setting in terminal more dynamic, max value is based on the greater of reload time * 3 or 600 ticks
+- Fixed bug with AI blocks that are turned off interfering with players commanding weapons to fire
+- Fixed additional localization text
 
 ## Feb 2025
 - Expanded localization text options (If you are willing to assist with additional language localizations for WeaponCore, please reach out on Discord)
