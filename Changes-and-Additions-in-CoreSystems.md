@@ -7,6 +7,7 @@
 - Fixed bug with AI blocks that are turned off interfering with players commanding weapons to fire
 - Fixed additional localization text
 - UI Rework and clarifications
+- Added "Force Reload" button in terminal
 
 ## Feb 2025
 - Expanded localization text options (If you are willing to assist with additional language localizations for WeaponCore, please reach out on Discord)
