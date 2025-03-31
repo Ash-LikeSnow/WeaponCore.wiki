@@ -1,5 +1,10 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Apr 2025
+- CTC will now use a camera, if selected, for LOS and aiming checks
+- CTC's controlling smarts will now share the target selected to all mounted smart weapons
+- LOS checks through friendlies and terrain should work somewhat better, but weapon firing events will be delayed a few milliseconds as they wait to ensure LOS is clear
+
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
 - Added server-level option to disable HUD painter
