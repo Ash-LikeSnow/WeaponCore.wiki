@@ -3,6 +3,8 @@
 ## Apr 2025
 - CTC will now use a camera, if selected, for LOS and aiming checks
 - CTC's controlling smarts will now share the target selected to all mounted smart weapons
+- Improved CTC aiming for smarts- will no longer excessively lead and slew out of firing arc
+- Improved CTC aiming for beam or hit scan weapons, skips lead estimation checks
 - LOS checks through friendlies and terrain should work somewhat better, but weapon firing events will be delayed a few milliseconds as they wait to ensure LOS is clear
 
 ## Mar 2025
