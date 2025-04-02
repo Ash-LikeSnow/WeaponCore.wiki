@@ -5,7 +5,7 @@
 - CTC's controlling smarts will now share the target selected to all mounted smart weapons
 - Improved CTC aiming for smarts- will no longer excessively lead and slew out of firing arc
 - Improved CTC aiming for beam or hit scan weapons, skips lead estimation checks
-- LOS checks through friendlies and terrain should work somewhat better, but weapon firing events will be delayed a few milliseconds as they wait to ensure LOS is clear
+- LOS checks through friendlies and terrain should work somewhat better, but weapon firing events will be delayed a few milliseconds as they wait to ensure LOS is clear (excluding point defense against projectiles)
 
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
