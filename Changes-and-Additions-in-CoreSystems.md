@@ -7,6 +7,10 @@
 - Improved CTC aiming for beam or hit scan weapons, skips lead estimation checks
 - LOS checks through friendlies and terrain should work somewhat better, but weapon firing events will be delayed a few milliseconds as they wait to ensure LOS is clear (excluding point defense against projectiles)
 
+- Reduced planetary voxel prefetch time from 90 to 10 ticks, should eliminate "twitching" weapons when they are following your mouse across voxel
+- Weapons in Test Mode (Override) will no longer wait for LOS ray check callbacks
+- Default character damage fixed to match notes in DamageScales.  Would erroneously default to zero instead of 1
+
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
 - Added server-level option to disable HUD painter
