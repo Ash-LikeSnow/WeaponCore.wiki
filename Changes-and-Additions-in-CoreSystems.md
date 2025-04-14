@@ -11,6 +11,11 @@
 - Weapons in Test Mode (Override) will no longer wait for LOS ray check callbacks
 - Default character damage fixed to match notes in DamageScales.  Would erroneously default to zero instead of 1
 
+- Added new weapon cfg option in "Other": AllowScopeOutsideObb.  By default the LoS check origin is adjusted to be inside the weapon block bounds, setting this true uses the actual scope position.  (coreparts structure update needed for modders)
+- Changed CastRayParallel calls to CastRay.  Delays for LoS checks should be eliminated and false-positive firing at terrain or friendlies should be further reduced
+- Fixed a bug with LoS on weapons that target grid center, if there was nothing at the center of the grid the ray would return a false miss and the weapon would give up that grid target
+- Added additional weapon debug draws for the scope and scope forward (yellow ball at scope and line)
+
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
 - Added server-level option to disable HUD painter
