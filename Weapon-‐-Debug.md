@@ -14,3 +14,6 @@ PivotPos:  The pivot position of the weapon.
 
 ### Cyan line
 Azimuth Forward line:  A 19m line from the center of the weapon forward in the middle of the azimuth plane.
+
+### Yellow ball/line
+Scope and forward
