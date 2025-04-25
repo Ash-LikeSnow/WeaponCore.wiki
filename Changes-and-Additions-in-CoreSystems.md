@@ -13,6 +13,8 @@
 - Changed CastRayParallel calls to CastRay.  Delays for LoS checks should be eliminated and false-positive firing at terrain or friendlies should be further reduced
 - Fixed a bug with LoS on weapons that target grid center, if there was nothing at the center of the grid the ray would return a false miss and the weapon would give up that grid target
 - Added additional weapon debug draws for the scope and scope forward (yellow ball at scope and line)
+- Fixed subgrid layering corner cases that resulted in apparent phasing of damage
+- Prohibited "Focus Fire" terminal/hotbar option for weapons that rely on comms for their target
 
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
