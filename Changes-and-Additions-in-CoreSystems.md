@@ -19,6 +19,7 @@
 - Clarified HUD messages (right hand side) and terminal for weapon status, added new displays to indicate if a turret is turning to track a target, wep needs a target, or a potential target is inside min range or outside max range
 - Clarified terminal ammo message to indicate if the selected ammo type isn't available, but other ammo is found in inventory (prompting user to check their selected ammo type)
 - Added optional shield hit particle to ammo
+- Corrected bug with fixed weps that need a target queueing up a shot with key toggle, causing them to unexpectedly fire at the next hud selected target
 
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
