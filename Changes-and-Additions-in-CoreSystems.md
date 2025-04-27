@@ -14,8 +14,11 @@
 - Fixed a bug with LoS on weapons that target grid center, if there was nothing at the center of the grid the ray would return a false miss and the weapon would give up that grid target
 - Added additional weapon debug draws for the scope and scope forward (yellow ball at scope and line)
 - Fixed subgrid layering corner cases that resulted in apparent phasing of damage
-- Prohibited "Focus Fire" terminal/hotbar option for weapons that rely on comms for their target
+- Prohibited "Focus Fire" terminal/hotbar option for weapons that rely on comms for their target (caused them to be unable to target)
 - Added ammo switching logic for interior turret ammo compatibility for legacy BPs upon placement
+- Clarified HUD messages (right hand side) and terminal for weapon status, added new displays to indicate if a turret is turning to track a target, wep needs a target, or a potential target is inside min range or outside max range
+- Clarified terminal ammo message to indicate if the selected ammo type isn't available, but other ammo is found in inventory (prompting user to check their selected ammo type)
+- Added optional shield hit particle to ammo
 
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
