@@ -15,6 +15,7 @@
 - Added additional weapon debug draws for the scope and scope forward (yellow ball at scope and line)
 - Fixed subgrid layering corner cases that resulted in apparent phasing of damage
 - Prohibited "Focus Fire" terminal/hotbar option for weapons that rely on comms for their target
+- Added ammo switching logic for interior turret ammo compatibility for legacy BPs upon placement
 
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
