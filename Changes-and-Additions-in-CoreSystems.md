@@ -20,6 +20,7 @@
 - Clarified terminal ammo message to indicate if the selected ammo type isn't available, but other ammo is found in inventory (prompting user to check their selected ammo type)
 - Added optional shield hit particle to ammo
 - Corrected bug with fixed weps that need a target queueing up a shot with key toggle, causing them to unexpectedly fire at the next hud selected target
+- Beam hit/shield hit effects will now respect HitPlayChance
 
 ## Mar 2025
 - Fixed WC so it can work with a local copy and steam offline
