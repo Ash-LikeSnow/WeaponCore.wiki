@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## May 2025
+- Bugfixes for new shield particle orientation
+- Added PBApi method "GetAmmoCount" to see how much ammo a weapon has internally
+
 ## Apr 2025
 - CTC will now use a camera, if selected, for LOS and aiming checks
 - CTC's controlling smarts will now share the target selected to all mounted smart weapons
