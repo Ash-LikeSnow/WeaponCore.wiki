@@ -3,7 +3,7 @@
 - The Offensive Combat Block won't recognize some WC weapons that are sorter based, and would not be able to fire weapons properly if they were added to the list.  WC monitors this and will fire weapons as detailed below.
 - Fixed weapons that do not fire a smart munition (missile, torpedo, etc) will fire when the ship is aligned with its target
 - Fixed launchers (missile, torpedo, etc) will fire if the target is anywhere within the aiming arc defined in the weapon configuration
-- The Keen targeting system is intact and utilized for the block, but lacks the ability to discern all WC weapons as actual weapons.  Selecting weapons as the Threatening Subsystem criteria may not be ideal.
+- The Keen targeting system is intact and utilized for the block, but lacks the ability to discern all WC weapons as actual weapons.  Selecting weapons as the Threatening Subsystem criteria may not be ideal.  Ranges are based on the Keen AI blocks, and can be altered from their default of 2.5km with mods.
 - Hit and Run:  Fixed weapons should be aligned with the forward direction of the flight block
 - Stay At Range or Circle/Orbit:  Utilize Facing Mode: Manual facing priority and ensure your weapons are aligned with the selected axis
 - Turrets will continue to operate independently
