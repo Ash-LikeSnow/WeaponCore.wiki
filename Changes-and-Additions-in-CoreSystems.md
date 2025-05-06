@@ -3,6 +3,7 @@
 ## May 2025
 - Bugfixes for new shield particle orientation
 - Added PBApi method "GetAmmoCount" to see how much ammo a weapon has internally
+- Reverted CTC optimization, will now lead for weapons using smarts (needed for some guns, was eliminated to save on processing and subpart movements but oh well)
 
 ## Apr 2025
 - CTC will now use a camera, if selected, for LOS and aiming checks
