@@ -60,7 +60,7 @@ _A major driver for this change was the unsynchronized client/server updates tha
 * If you have multiple lead groups set, an average aim point circle will also appear.  Note that mixing/matching weapons with drastically different velocities will result in misses against small or fast moving targets.
 
 * In the pic below, gatling guns are group 2, and missiles are group 1.  The average circle is also visible on the line
-![](https://github.com/sstixrud/WeaponCore/blob/master/.github/lead_indicators.png)
+![](https://github.com/Ash-LikeSnow/WeaponCore/blob/master/.github/lead_indicators.png)
 
 # **Drone Controls**
 
