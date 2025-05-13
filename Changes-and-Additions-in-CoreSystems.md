@@ -4,6 +4,8 @@
 - Bugfixes for new shield particle orientation
 - Added PBApi method "GetAmmoCount" to see how much ammo a weapon has internally
 - Reverted CTC optimization, will now lead for weapons using smarts (needed for some guns, was eliminated to save on processing and subpart movements but oh well)
+- QC pass on hotbar actions/terminal controls, aligned CTC and hotbar to current weapon terminal order
+- Added CanTargetSubmerged option to weapons, now they'll no longer rely on having an ammo that ignores water to aim at submerged things if used
 
 ## Apr 2025
 - CTC will now use a camera, if selected, for LOS and aiming checks
