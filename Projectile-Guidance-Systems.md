@@ -10,13 +10,13 @@
 
 ## Smart Steering
 - Aggressiveness should ideally be between 3 and 5, and alters the turn rate to match bearing.  Read up on proportional nav, aggressiveness is the N or proportionality constant.
-
 - NavAcceleration is ideally half of Aggressiveness
-
 - MaxLateralThrust is 0-1 of how much acceleration thrust can be used, per tick, to turn.  Very low values will give a very gentle curve
-
 - SteeringLimit sets a hard limit on how many degrees per tick, and is more realistic that MaxLateralThrust
-
 - AccelClearance and TrackingDelay are two methods to allow a Smart to get clear of the firing grid
-
 - OffsetMinRange sets a distance from target to stop "drunk" missile or random trajectory changes
+
+## Notes on smarts and focus (hud or AI) targets
+- If you want to simulate a fire and forget weapon, set FocusOnly to true and MaxTargets to 1
+- For a pseudo "beam ride" where you want the player to have to keep the focused target selected, set FocusOnly to true, FocusEviction to true and MaxTargets to 1
+- If you want the projectile to follow any changes of the hud selected target while in flight, set FocusOnly to true and MaxTargets to 0 (unlimited)
