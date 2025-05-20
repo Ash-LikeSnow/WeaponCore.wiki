@@ -7,7 +7,7 @@ The Weapon and Ammo entries in this Wiki are meant to supplement the comments fo
 ```
 Mod Folder
 └── Data
-    ├── Scripts/WeaponThread
+    ├── Scripts/CoreParts
     │           ├── script
     │           │   └──[slave files]
     │           ├── AdvancedAnimation.cs
