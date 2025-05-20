@@ -9,7 +9,7 @@ Your Mod Folder/ (can be any name)
 └── Data/
     ├── Scripts/CoreParts/ (note "CoreParts" here can be any name of your choosing)
     │           ├── script/
-    │           │   ├──PartCompile.cs (these three are mandatory, latest can be found [here](https://github.com/Ash-LikeSnow/CoreParts/tree/master/Data/Scripts/CoreParts/script))
+    │           │   ├──PartCompile.cs (these three are mandatory, latest can be found in CoreParts repo)
     |           |   ├──Slave.cs
     |           |   └──Structure.cs
     │           ├── YourOwnOrganization/ (Optional extra folder structure if desired)
