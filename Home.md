@@ -5,14 +5,16 @@ WeaponCore 2.X, or CoreSystems, comprises the APIs and code base, whereas CorePa
 The Weapon and Ammo entries in this Wiki are meant to supplement the comments found in the CoreParts sample files.  Only nuances, exceptions, or clarifications will be noted in the Wiki.
 
 ```
-Mod Folder
-└── Data
-    ├── Scripts/CoreParts
-    │           ├── script
-    │           │   └──[slave files]
-    │           ├── AdvancedAnimation.cs
-    │           ├── AmmoTypes.cs
-    │           ├── Weapon.cs
+Your Mod Folder/ (can be any name)
+└── Data/
+    ├── Scripts/CoreParts/ (note "CoreParts" here can be any name of your choosing)
+    │           ├── script/
+    │           │   ├──PartCompile.cs
+    |           |   ├──Slave.cs
+    |           |   └──Structure.cs
+    │           ├── YourOwnOrganization/ (Optional extra folder structure if desired)
+    |           |   └──Your animation, ammo, or weapon files.cs (can be any name)
+    │           ├── Your animation, ammo, or weapon files.cs (can be any name)
     │           └── MasterConfig.cs
     └── [SBC files]
 ```
