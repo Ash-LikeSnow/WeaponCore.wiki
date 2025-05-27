@@ -6,6 +6,9 @@
 - Reverted CTC optimization, will now lead for weapons using smarts (needed for some guns, was eliminated to save on processing and subpart movements but oh well)
 - QC pass on hotbar actions/terminal controls, aligned CTC and hotbar to current weapon terminal order
 - Added CanTargetSubmerged option to weapons, now they'll no longer rely on having an ammo that ignores water to aim at submerged things if used
+- Added option in Smarts to "IgnoreAntiSmarts"
+- Fixed Energy ammo reloading, mags to load was ignored but is now factored in to the amount of energy ammo that is "loaded" per reload event
+- Fixed corner case of virtual beam updates throwing an exception if the firing grid was deleted while hit checks were waiting on a thread.
 
 ## Apr 2025
 - CTC will now use a camera, if selected, for LOS and aiming checks
