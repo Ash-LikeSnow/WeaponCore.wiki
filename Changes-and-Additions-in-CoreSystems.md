@@ -9,6 +9,8 @@
 - Added option in Smarts to "IgnoreAntiSmarts"
 - Fixed Energy ammo reloading, mags to load was ignored but is now factored in to the amount of energy ammo that is "loaded" per reload event
 - Fixed corner case of virtual beam updates throwing an exception if the firing grid was deleted while hit checks were waiting on a thread.
+- Fixed reputation changes not appearing in SP or hosted games
+- Fixed voxel LOS checks and other pauses in firing for lack of LOS
 
 ## Apr 2025
 - CTC will now use a camera, if selected, for LOS and aiming checks
