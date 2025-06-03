@@ -1,5 +1,11 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Jun 2025
+- Added Water Hit Sound, Water Hit Particle, and Voxel Hit Particle options to ammo defs
+- Added clarifications on how the various hit sounds for ammo interacted in CoreParts repo
+- Fixed bug where particles would fail to draw if the projectile didn't have a tracer
+- Eliminated use of Water Mod API to render Water Mod splashes- this was ludicrously expensive and hardly noticeable
+
 ## May 2025
 - Bugfixes for new shield particle orientation
 - Added PBApi method "GetAmmoCount" to see how much ammo a weapon has internally
