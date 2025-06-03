@@ -5,6 +5,9 @@
 - Added clarifications on how the various hit sounds for ammo interacted in CoreParts repo
 - Fixed bug where particles would fail to draw if the projectile didn't have a tracer
 - Eliminated use of Water Mod API to render Water Mod splashes- this was ludicrously expensive and hardly noticeable
+- Added toolbar actions to increase/decrease max range of turrets/smarts
+- Clarified toolbar action names/display for setting min/max target size
+- Added "No LOS" to right hud display options, corrected weapons reporting "Too Far" (was default) excessively
 
 ## May 2025
 - Bugfixes for new shield particle orientation
