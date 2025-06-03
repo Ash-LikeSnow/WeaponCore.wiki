@@ -8,6 +8,7 @@
 - Added toolbar actions to increase/decrease max range of turrets/smarts
 - Clarified toolbar action names/display for setting min/max target size
 - Added "No LOS" to right hud display options, corrected weapons reporting "Too Far" (was default) excessively
+- Added feedback for hud display modes when cycling with Numpad .
 
 ## May 2025
 - Bugfixes for new shield particle orientation
