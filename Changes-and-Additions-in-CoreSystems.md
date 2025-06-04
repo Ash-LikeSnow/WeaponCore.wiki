@@ -9,7 +9,7 @@
 - Clarified toolbar action names/display for setting min/max target size
 - Added "No LOS" to right hud display options, corrected weapons reporting "Too Far" (was default) excessively
 - Added feedback for hud display modes when cycling with Numpad .
-- Fixed bug with custom AOE sounds and hit sounds being the same and an apparent loss of the AOE sound
+- Fixed bug with custom AOE sounds and hit sounds that were the same not producing an audible sound
 - Added definition-level options to prohibit weapons from targeting LG or SG, with user feedback in terminal
 
 ## May 2025
