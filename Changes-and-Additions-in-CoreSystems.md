@@ -11,6 +11,7 @@
 - Added feedback for hud display modes when cycling with Numpad .
 - Fixed bug with custom AOE sounds and hit sounds that were the same not producing an audible sound
 - Added definition-level options to prohibit weapons from targeting LG or SG, with user feedback in terminal
+- Fixed Automaton Combat Block assignment of target to WC focus target, and firing of fixed smarts that use comms
 
 ## May 2025
 - Bugfixes for new shield particle orientation
