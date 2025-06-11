@@ -13,6 +13,7 @@
 - Added definition-level options to prohibit weapons from targeting LG or SG, with user feedback in terminal
 - Fixed Automaton Combat Block assignment of target to WC focus target, and firing of fixed smarts that use comms
 - Weapons that target grid center respect objective mode options, at the level of the whole grid.  In this context disabled means no power.
+- WaterMod support now includes tides
 
 ## May 2025
 - Bugfixes for new shield particle orientation
