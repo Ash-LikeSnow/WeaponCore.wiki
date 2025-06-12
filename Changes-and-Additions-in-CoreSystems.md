@@ -14,6 +14,7 @@
 - Fixed Automaton Combat Block assignment of target to WC focus target, and firing of fixed smarts that use comms
 - Weapons that target grid center respect objective mode options, at the level of the whole grid.  In this context disabled means no power.
 - WaterMod support now includes tides
+- Improved UI to hide terminal controls/hotbar actions that may not apply to weapons (like point defense that can only ever target projectiles)
 
 ## May 2025
 - Bugfixes for new shield particle orientation
