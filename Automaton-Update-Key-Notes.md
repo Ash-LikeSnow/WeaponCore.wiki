@@ -1,5 +1,5 @@
 ### Offensive Combat Block
-- **Weapons do not need to be selected in the weapon list of the block**
+- **Weapons do not need to be selected in the weapon list of the block.**  WC will populate this list with what it is monitoring.
 - The Offensive Combat Block logic won't recognize some WC weapons that are sorter based, and would not be able to fire weapons properly if they were added to the list.  WC monitors what the Offensive Combat Block is doing and will fire weapons as detailed below:
   - Fixed weapons that do not fire a smart munition (missile, torpedo, etc) will fire when the ship is aligned with its target
   - Fixed launchers (missile, torpedo, etc) will fire if the target is anywhere within the aiming arc defined in the weapon configuration
