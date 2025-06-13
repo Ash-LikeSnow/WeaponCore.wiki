@@ -15,6 +15,8 @@
 - Weapons that target grid center respect objective mode options, at the level of the whole grid.  In this context disabled means no power.
 - WaterMod support now includes tides
 - Improved UI to hide terminal controls/hotbar actions that may not apply to weapons (like point defense that can only ever target projectiles)
+- Fixed weapon list names sometimes being blank for AI Offensive Block
+- Fixed CTC display of controlled weapons, including updates for loss of rotors/hinges or changing them
 
 ## May 2025
 - Bugfixes for new shield particle orientation
