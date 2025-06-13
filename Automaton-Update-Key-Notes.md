@@ -23,8 +23,8 @@
 
 
 ### CTC Sun Tracking
-- Requires a camera to be selected in the CTC to establish an aim direction (this is vanilla behavior)
-- Once a camera is selected, an option to aim at the sun will appear.  If selected, WC turret aiming logic will cease to run and the vanilla sun tracking behavior will be in control.
+- Requires a camera to be selected in the CTC to establish an aim direction (this is underlying Keen behavior) and will be greyed out if there isn't a camera selected.
+- If Sun Tracking is enabled  WC turret aiming logic will cease to run and the vanilla sun tracking behavior will be in control.
 
 ### Searchlights
 - Searchlights now have turret-type targeting controls to illuminate hostile characters/grids/projectiles.  Max detection range is 2500m, light beam max range is 800m.
