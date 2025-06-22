@@ -17,6 +17,10 @@
 - Improved UI to hide terminal controls/hotbar actions that may not apply to weapons (like point defense that can only ever target projectiles)
 - Fixed weapon list names sometimes being blank for AI Offensive Block
 - Fixed CTC display of controlled weapons, including updates for loss of rotors/hinges or changing them
+-  Updated hit particle options:`DisableCameraCulling` now correctly lets you start draws for offscreen particles, best used for large special effects
+-  Updated hit particle options: You can add the `MaxDistance` field to the `Options` of your particle to set a further max draw distance.  No need for a Structure or Coreparts update
+- Existing hit particle behaviors are preserved (draws within 600m and on screen will occur)
+- Fixed "No LOS" appearing for weapons that ignore LOS
 
 ## May 2025
 - Bugfixes for new shield particle orientation
