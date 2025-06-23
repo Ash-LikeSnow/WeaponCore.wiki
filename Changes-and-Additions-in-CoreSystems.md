@@ -21,6 +21,7 @@
 -  Updated hit particle options: You can add the `MaxDistance` field to the `Options` of your particle to set a further max draw distance.  No need for a Structure or Coreparts update
 - Existing hit particle behaviors are preserved (draws within 600m and on screen will occur)
 - Fixed "No LOS" appearing for weapons that ignore LOS
+- Fixed a lack of LOS to valid nearby targets preventing weapons from firing in direct Control or Test Mode
 
 ## May 2025
 - Bugfixes for new shield particle orientation
