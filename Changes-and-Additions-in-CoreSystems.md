@@ -22,6 +22,7 @@
 - Existing hit particle behaviors are preserved (draws within 600m and on screen will occur)
 - Fixed "No LOS" appearing for weapons that ignore LOS
 - Fixed a lack of LOS to valid nearby targets preventing weapons from firing in direct Control or Test Mode
+- Updated LOS checks for possible projectile targets to use the weapon scope, similar to block/grid targets
 
 ## May 2025
 - Bugfixes for new shield particle orientation
