@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Jul 2025
+- Exposed shoot on and shoot off actions that WC was adding, then hiding
+
 ## Jun 2025
 - Added Water Hit Sound, Water Hit Particle, and Voxel Hit Particle options to ammo defs
 - Added clarifications on how the various hit sounds for ammo interacted in CoreParts repo
