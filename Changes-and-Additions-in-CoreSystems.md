@@ -2,6 +2,8 @@
 
 ## Jul 2025
 - Exposed shoot on and shoot off actions that WC was adding, then hiding
+- (WC Radar API info) Added locked on bool for projectiles that target grid center, but may be targeting a subgrid
+- Code cleanup in AOE, it was gross
 
 ## Jun 2025
 - Added Water Hit Sound, Water Hit Particle, and Voxel Hit Particle options to ammo defs
