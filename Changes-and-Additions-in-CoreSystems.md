@@ -5,6 +5,7 @@
 - (WC Radar API info) Added locked on bool for projectiles that target grid center, but may be targeting a subgrid
 - Code cleanup in AOE, it was gross
 - Fixed manual mode smarts chasing after a painter target if one is marked after they are fired.  They will now stick to the crosshair
+- Fixed Character multiplier in DamageScales not defaulting to 1 as the note indicates
 
 ## Jun 2025
 - Added Water Hit Sound, Water Hit Particle, and Voxel Hit Particle options to ammo defs
