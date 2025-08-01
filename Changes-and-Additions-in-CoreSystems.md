@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Aug 2025
+- Code cleanup of implicit/explicit Vector3 and Vector3D casts
+- Corrected vanilla subparts getting left behind after turret movement
+
 ## Jul 2025
 - Exposed shoot on and shoot off actions that WC was adding, then hiding
 - (WC Radar API info) Added locked on bool for projectiles that target grid center, but may be targeting a subgrid
