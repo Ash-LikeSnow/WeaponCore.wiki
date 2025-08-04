@@ -2,7 +2,8 @@
 
 ## Aug 2025
 - Code cleanup of implicit/explicit Vector3 and Vector3D casts
-- Corrected vanilla subparts getting left behind after turret movement
+- Corrected vanilla subparts getting left behind after turret movement (TBD!!!)
+- Fixed CTC Share Control not passing mouse trigger inputs to fixed smart launchers
 
 ## Jul 2025
 - Exposed shoot on and shoot off actions that WC was adding, then hiding
