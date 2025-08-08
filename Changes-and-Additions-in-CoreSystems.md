@@ -4,6 +4,8 @@
 - Code cleanup of implicit/explicit Vector3 and Vector3D casts
 - Corrected vanilla subparts getting left behind after turret movement (TBD!!!)
 - Fixed CTC Share Control not passing mouse trigger inputs to fixed smart launchers
+- Fixed Detection Equipment breaking smart hand wep targeting (bad Ari!)
+- Corrected incompatible toolbar action removal to reference the slot ID properly (thanks Cheerkin!)
 
 ## Jul 2025
 - Exposed shoot on and shoot off actions that WC was adding, then hiding
