@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Sep 2025
+- Added mod API method to get info on all smart projectiles
+- Added terminal info display for weapons that don't have enough power to turn on or shoot
+
 ## Aug 2025
 - Code cleanup of implicit/explicit Vector3 and Vector3D casts
 - Corrected vanilla subparts getting left behind after turret movement (TBD!!!)
