@@ -4,6 +4,7 @@
 - Added mod API method to get info on all smart projectiles
 - Added terminal info display for weapons that don't have enough power to turn on or shoot
 - Updated Autocannon and Gatling projectile speeds to match vanilla (400->800m/s)
+- Added option to define a mod as WC Vanilla replacer by putting a blank text file in: "Data\WCVanilla.txt"
 
 ## Aug 2025
 - Code cleanup of implicit/explicit Vector3 and Vector3D casts
