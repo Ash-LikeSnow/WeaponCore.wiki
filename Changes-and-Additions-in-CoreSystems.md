@@ -6,6 +6,7 @@
 - Updated Autocannon and Gatling projectile speeds to match vanilla (400->800m/s)
 - Added option to define a mod as WC Vanilla replacer by putting a blank text file in: "Data\WCVanilla.txt"
 - Improved terminal and hotbar Rate of Fire controls (if enabled for a weapon)
+- Fixed power refresh calc bug, would sometimes prevent weapon firing after disconnecting from another grid
 
 ## Aug 2025
 - Code cleanup of implicit/explicit Vector3 and Vector3D casts
