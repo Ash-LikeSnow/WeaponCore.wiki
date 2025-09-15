@@ -68,6 +68,8 @@ Multi-Turret Creation (Page in Progress)
 
 ## Additional System Details
 
+[Damage Types/Info](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Damage-Types-%E2%80%90-ModAPI-and-SE-Damage-Handler)
+
 Armor System (Page in Progress)
 
 ***
