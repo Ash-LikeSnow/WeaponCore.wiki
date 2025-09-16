@@ -10,6 +10,7 @@
 - Fixed character LOS checks in the case of NPCs/bots.
 - Fixed corner case where fragments wouldn't damage distant static grids
 - Added WC damage type (Kinetic/Energy) to ExtraInfo in damage methods
+- Added friendly character logic to weapon LOS checks
 
 ## Aug 2025
 - Code cleanup of implicit/explicit Vector3 and Vector3D casts
