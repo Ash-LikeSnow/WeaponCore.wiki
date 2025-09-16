@@ -6,4 +6,4 @@ WC passes damage types (from the Keen enum) as follows
 - Block self damage (weapons that damage themselves firing): grinder
 - Block explosive/AOE damage: explosion
 
-WC will also pass Energy or Kinetic in the ExtraInfo for projectile and AOE damage.
+WC will also pass Energy or Kinetic in the ExtraInfo for projectile and AOE damage to blocks.
