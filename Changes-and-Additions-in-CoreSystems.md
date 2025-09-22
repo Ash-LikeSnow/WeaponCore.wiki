@@ -11,6 +11,7 @@
 - Fixed corner case where fragments wouldn't damage distant static grids
 - Added WC damage type (Kinetic/Energy) to ExtraInfo in damage methods
 - Added friendly character logic to weapon LOS checks
+- Fixed hand weapon fragments not interacting with firing player
 
 ## Aug 2025
 - Code cleanup of implicit/explicit Vector3 and Vector3D casts
