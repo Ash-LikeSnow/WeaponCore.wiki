@@ -12,6 +12,8 @@
 - Added WC damage type (Kinetic/Energy) to ExtraInfo in damage methods
 - Added friendly character logic to weapon LOS checks
 - Fixed hand weapon fragments not interacting with firing player
+- Added terminal notes when a smart may have the ability to lock on to something, but its projectile has a limited tracking angle
+- Added new weapon variable in OtherDef to prohibit subsystem selection.  Targeting will still respect subsystem list in weapon def
 
 ## Aug 2025
 - Code cleanup of implicit/explicit Vector3 and Vector3D casts
