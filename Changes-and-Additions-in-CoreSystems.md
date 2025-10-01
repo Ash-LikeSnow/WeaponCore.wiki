@@ -1,5 +1,13 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Oct 2025
+- Tidied up formatting of some terminal info displays
+- Corrected manual range changes not propagating to AI Max Distance
+- Corner case fix for low/zero range being set and attempting to use manual, now points weps out to sync dist
+- Fixed projectile impulse calc at impact using Desired Speed instead of actual current speed
+- Fixed EWAR not using block or grid GeneralDamageModifier values
+
+
 ## Sep 2025
 - Added mod API method to get info on all smart projectiles
 - Added terminal info display for weapons that don't have enough power to turn on or shoot
