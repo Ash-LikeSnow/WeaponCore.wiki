@@ -8,6 +8,7 @@
 - Fixed EWAR not using block or grid GeneralDamageModifier values
 - Updated Chinese localization (thanks 晝食｜午餐/ᐠ｡ꞈ｡ᐟ\)
 - Fixed target selection circle directionality when selected target is off screen
+- Fixed terminal sliders in MP showing an incorrect value (appeared to lag one input behind user)
 
 
 ## Sep 2025
