@@ -6,6 +6,8 @@
 - Corner case fix for low/zero range being set and attempting to use manual, now points weps out to sync dist
 - Fixed projectile impulse calc at impact using Desired Speed instead of actual current speed
 - Fixed EWAR not using block or grid GeneralDamageModifier values
+- Updated Chinese localization (thanks 晝食｜午餐/ᐠ｡ꞈ｡ᐟ\)
+- Fixed target selection circle directionality when selected target is off screen
 
 
 ## Sep 2025
