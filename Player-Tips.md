@@ -82,6 +82,8 @@ _A major driver for this change was the unsynchronized client/server updates tha
 
 * /wc unsupportedmode to cycle unsupported mode.  Note that if you are in unsupported mode, no support will be given for bugs/issues/conflicts.
 
+* /wc ts will cycle a global permission to allow/prohibit shooting (only works if admins send the command)
+
 * "Del" cycles the top hud between compact or full information
 
 * "Numpad ." is the default to cycle WC Hud Info
