@@ -9,7 +9,9 @@
 - Updated Chinese localization (thanks 晝食｜午餐/ᐠ｡ꞈ｡ᐟ\)
 - Fixed target selection circle directionality when selected target is off screen
 - Fixed terminal sliders in MP showing an incorrect value (appeared to lag one input behind user)
-
+- Fixed constraint labels for inventories
+- Removed "*" affix on ammo selection if it matches the current type.  Was potentially unclear if a reload was needed
+- Added "/wc ts" to toggle global permission to shoot (Courtesy of NerdE1.  Please forward any issues to him)
 
 ## Sep 2025
 - Added mod API method to get info on all smart projectiles
