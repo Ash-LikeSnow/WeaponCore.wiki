@@ -12,6 +12,7 @@
 - Fixed constraint labels for inventories
 - Removed "*" affix on ammo selection if it matches the current type.  Was potentially unclear if a reload was needed
 - Added "/wc ts" to toggle global permission to shoot (Courtesy of NerdE1.  Please forward any issues to him)
+- Swapped data outputs for weapons/ammo/damage done from Comma delimited to Tab delimited, courty of NerdE1
 
 ## Sep 2025
 - Added mod API method to get info on all smart projectiles
