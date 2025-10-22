@@ -18,4 +18,4 @@ Warheads are sensitive (when armed) to several scenarios that can make them deto
  - Timer
  - Detonate Now button
 
-- The detection of a collision is based on a sphere (model bounds) that follows the warhead around.  This sphere is visible if Physics Primitives are shown in the debug menu and the warhead is armed
+The detection of a collision is based on a sphere (model bounds) that follows the warhead around.  This sphere is visible if Physics Primitives are shown in the debug menu and the warhead is armed.
