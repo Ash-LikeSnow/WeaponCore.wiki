@@ -12,7 +12,7 @@ Critical reactions are a way to setup a projectile that spawns when a weapon is 
 
 ----- Not in main branch yet -----
 
-* Warheads are sensitive (when armed) to several scenarios that can make them detonate:
+Warheads are sensitive (when armed) to several scenarios that can make them detonate:
  - Touch, at collision speeds greater than 5 m/s (based on vanilla)
  - Any bullet damage will cause an immediate detonation (based on vanilla)
  - Timer
