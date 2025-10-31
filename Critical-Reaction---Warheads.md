@@ -10,8 +10,6 @@ Critical reactions are a way to setup a projectile that spawns when a weapon is 
 
 - The first round that is fired should have a life of 1 tick and is unlikely to produce any actual hits.  It only exists to spawn fragments and provide AV via an EndOfLife custom particle.  Typical AOE is unlikely to work with this first shot.
 
------ Not in main branch yet -----
-
 Warheads are sensitive (when armed) to several scenarios that can make them detonate:
  - Touch, at collision speeds greater than 5 m/s (based on vanilla)
  - Any bullet damage will cause an immediate detonation (based on vanilla)
