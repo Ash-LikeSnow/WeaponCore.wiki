@@ -15,6 +15,7 @@
 - Swapped data outputs for weapons/ammo/damage done from Comma delimited to Tab delimited, courtesy of NerdE1
 - Clarified effective ROF (which includes reload times) vs cyclic ROF in terminal.  Updated both to include heat related slowdowns
 - Fixed ScanRange option so it's properly respected in weapon targeting or projectile checks (thanks DarkXerox)
+- WC based warheads (see wiki) are now impact sensitive
 
 ## Sep 2025
 - Added mod API method to get info on all smart projectiles
