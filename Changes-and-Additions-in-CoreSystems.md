@@ -13,6 +13,8 @@
 - Removed "*" affix on ammo selection if it matches the current type.  Was potentially unclear if a reload was needed
 - Added "/wc ts" to toggle global permission to shoot (Courtesy of NerdE1.  Please forward any issues to him)
 - Swapped data outputs for weapons/ammo/damage done from Comma delimited to Tab delimited, courtesy of NerdE1
+- Clarified effective ROF (which includes reload times) vs cyclic ROF in terminal.  Updated both to include heat related slowdowns
+- Fixed ScanRange option so it's properly respected in weapon targeting or projectile checks (thanks DarkXerox)
 
 ## Sep 2025
 - Added mod API method to get info on all smart projectiles
