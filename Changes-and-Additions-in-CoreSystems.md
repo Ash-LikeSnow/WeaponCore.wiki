@@ -1,5 +1,8 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Nov 2025
+- Corrected issue with projectile age not being passed when a client informs the server of a fixed weapon hit
+
 ## Oct 2025
 - Tidied up formatting of some terminal info displays
 - Corrected manual range changes not propagating to AI Max Distance
