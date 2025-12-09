@@ -2,6 +2,7 @@
 - Added support for controller/gamepad: right trigger to fire turrets when directly controlled (ignore any messages about turrets being out of ammo, it's a limitation at present)
 - Added support for controller/gamepad: left trigger to lock on to targets, left trigger on empty space to clear target selection
 - Added support for controller/gamepad: holding both bumpers for camera panning now brings up WC target selection crosshair
+- Added support for controller/gamepad: hold both bumpers and click left stick/right stick to scroll through targets, like mouse wheel or page up/page down
 - Added ability for directly controlled turrets to lock on to targets (right mouse click or left trigger)
 - Corrected issue with Keen silliness messing up inventory volume
 
