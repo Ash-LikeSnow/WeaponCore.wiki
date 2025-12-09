@@ -1,5 +1,9 @@
 ## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
 
+## Dec 2025
+- Added support for controller/gamepad right trigger to fire turrets when directly controlled
+- Corrected issue with Keen silliness messing up inventory volume
+
 ## Nov 2025
 - Corrected issue with projectile age not being passed when a client informs the server of a fixed weapon hit, preventing AOE from processing
 
