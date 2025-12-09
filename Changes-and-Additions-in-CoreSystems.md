@@ -1,7 +1,8 @@
-## These changes are implemented on the Git or WIP version of CoreSystems, and will typically be included in the next scheduled Steam update.
-
 ## Dec 2025
-- Added support for controller/gamepad right trigger to fire turrets when directly controlled
+- Added support for controller/gamepad: right trigger to fire turrets when directly controlled (ignore any messages about turrets being out of ammo, it's a limitation at present)
+- Added support for controller/gamepad: left trigger to lock on to targets, left trigger on empty space to clear target selection
+- Added support for controller/gamepad: holding both bumpers for camera panning now brings up WC target selection crosshair
+- Added ability for directly controlled turrets to lock on to targets (right mouse click or left trigger)
 - Corrected issue with Keen silliness messing up inventory volume
 
 ## Nov 2025
