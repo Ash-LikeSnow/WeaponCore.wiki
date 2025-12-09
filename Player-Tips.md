@@ -115,6 +115,13 @@ Make sure you have selected a category AND turn "Target Subsystems" on
 
 **If you have a target selected with your HUD, your weapons will target subsystems if they are working or not.**  Deselect the target if you want your weapons to only target subsystem blocks that are working.
 
+# **Gamepad/Controller Support**
+- Right trigger to fire turrets when directly controlled (ignore any messages about turrets being out of ammo, it's a limitation at present) or on mouse fire
+- Left trigger to lock on to targets, left trigger on empty space to clear target selection
+- Holding both bumpers for camera panning now brings up WC target selection crosshair
+- Hold both bumpers and click left stick/right stick to scroll through targets, like mouse wheel or page up/page down
+
+
 ***
 
 # Important Note About Shields and pure vanilla (not WC or WC replacer) Weapons
