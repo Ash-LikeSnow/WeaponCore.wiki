@@ -5,6 +5,7 @@
 - Added support for controller/gamepad: hold both bumpers and click left stick/right stick to scroll through targets, like mouse wheel or page up/page down
 - Added ability for directly controlled turrets to lock on to targets (right mouse click or left trigger)
 - Corrected issue with Keen silliness messing up inventory volume
+- Added terminal info for weapons using max reloads
 
 ## Nov 2025
 - Corrected issue with projectile age not being passed when a client informs the server of a fixed weapon hit, preventing AOE from processing
