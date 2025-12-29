@@ -6,6 +6,9 @@
 - Added ability for directly controlled turrets to lock on to targets (right mouse click or left trigger)
 - Corrected issue with Keen silliness messing up inventory volume
 - Added terminal info for weapons using max reloads
+- Added new var in Hardware section, "FixedInventorySize"  If true, forces inventory size to be exactly as specified without world multipliers
+- Clarified notes on Loading section and how world multipliers can be factored in optionally for ammo calcs
+- Refactored custom damage subtype logic to eliminate doubling/extra damage (thanks Nerd!)
 
 ## Nov 2025
 - Corrected issue with projectile age not being passed when a client informs the server of a fixed weapon hit, preventing AOE from processing
