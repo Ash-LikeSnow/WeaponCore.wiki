@@ -34,6 +34,7 @@ Multi-Turret Creation (Page in Progress)
 
 [Weapon - Debug Mode](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-%E2%80%90-Debug)
 
+[Weapon - Heat](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-%E2%80%90-Heat)
 
 ***
 
