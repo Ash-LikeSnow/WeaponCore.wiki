@@ -1,3 +1,10 @@
+## Jan 2026
+- Added new option for ammo to ignore grid impacts, useful for special effects
+- Added OverrideShotSound to ammo, will force the ammo's specified shot sound to play even if the weapon has its own
+- New heat degradation structure, see wiki for Weapon - Heat for explanations
+- If HUD painting is prohibited in server settings, those options will no longer appear in the terminal
+- Thank Nerd for this big batch of new hotness!
+
 ## Dec 2025
 - Added support for controller/gamepad: right trigger to fire turrets when directly controlled (ignore any messages about turrets being out of ammo, it's a limitation at present)
 - Added support for controller/gamepad: left trigger to lock on to targets, left trigger on empty space to clear target selection
