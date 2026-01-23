@@ -3,6 +3,7 @@
 - Added OverrideShotSound to ammo, will force the ammo's specified shot sound to play even if the weapon has its own
 - New heat degradation structure, see wiki for Weapon - Heat for explanations
 - If HUD painting is prohibited in server settings, those options will no longer appear in the terminal
+- Admin menu option "Untargetable" now used by WC
 - Thank Nerd for this big batch of new hotness!
 
 ## Dec 2025
