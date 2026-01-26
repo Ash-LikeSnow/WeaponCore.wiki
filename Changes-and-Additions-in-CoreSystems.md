@@ -5,6 +5,8 @@
 - If HUD painting is prohibited in server settings, those options will no longer appear in the terminal
 - Admin menu option "Untargetable" now used by WC
 - Thank Nerd for this big batch of new hotness!
+- Bugfix with NaN outputs from guidance
+- Changed HUD target scrolling to only cycle between the largest grid in a group instead of every subgrid
 
 ## Dec 2025
 - Added support for controller/gamepad: right trigger to fire turrets when directly controlled (ignore any messages about turrets being out of ammo, it's a limitation at present)
