@@ -1,3 +1,6 @@
+## Feb 2026
+- Fixed Infinity error in DPS calc, which flowed to threat scores going to infinity
+
 ## Jan 2026
 - Added new option for ammo to ignore grid impacts, useful for special effects
 - Added OverrideShotSound to ammo, will force the ammo's specified shot sound to play even if the weapon has its own
