@@ -17,7 +17,7 @@
 - Added support for controller/gamepad: holding both bumpers for camera panning now brings up WC target selection crosshair
 - Added support for controller/gamepad: hold both bumpers and click left stick/right stick to scroll through targets, like mouse wheel or page up/page down
 - Added ability for directly controlled turrets to lock on to targets (right mouse click or left trigger)
-- Corrected issue with Keen silliness messing up inventory volume
+- Corrected issue with Keen silliness messing up inventory volume (sorter and vanilla wep based items should now properly update inventory sizes on changes)
 - Added terminal info for weapons using max reloads
 - Added new var in Hardware section, "FixedInventorySize"  If true, forces inventory size to be exactly as specified without world multipliers
 - Clarified notes on Loading section and how world multipliers can be factored in optionally for ammo calcs
