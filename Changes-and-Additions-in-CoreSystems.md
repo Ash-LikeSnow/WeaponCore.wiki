@@ -1,3 +1,6 @@
+## Mar 2026
+- Fixed exploit with painted targets going out of range still being targeted by smarts (Thanks Merii!)
+
 ## Feb 2026
 - Fixed Infinity error in DPS calc, which flowed to threat scores going to infinity
 
