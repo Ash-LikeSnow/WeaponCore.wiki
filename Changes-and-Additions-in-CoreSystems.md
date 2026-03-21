@@ -4,6 +4,7 @@
 - Added API catch methods for invoked events to prevent server crashes
 - Corrected Painter aimed smarts to only show up for PD if the current grid is targeted (should reduce screen clutter with WC Radar)
 - Corrected duplication of targetable AIs during grid scan updates
+- Added mod name to the incompatible weapon message to help ID which mods may require unsupported mode or should be removed
 
 ## Feb 2026
 - Fixed Infinity error in DPS calc, which flowed to threat scores going to infinity
