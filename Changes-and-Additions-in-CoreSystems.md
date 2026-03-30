@@ -5,9 +5,8 @@
 - Corrected Painter aimed smarts to only show up for PD if the current grid is targeted (should reduce screen clutter with WC Radar)
 - Corrected duplication of targetable AIs during grid scan updates
 - Added mod name to the incompatible weapon message to help ID which mods may require unsupported mode or should be removed
-- Fixed weapon aiming to account for continuous spiral motion of grids for weapons with Advanced or Accurate prediction
+- Fixed weapon aiming to account for continuous curving motion (dodge-tank) of grids for weapons with Advanced or Accurate prediction
 - Deprecated TrackAngular terminal and hotbar controls
-- Fixed weapon aiming to better account for relative motion of shooter and target
 - Added new optional weapon var (UseLimitlessPDSolver) to enable more precise intercept calcs against aggressively maneuvering projectiles
 - Fixed grid/projectile collision detection ray that would give imprecise results at high relative velocities
 - Fixed error with EWAR damage going to zero if grid scaling was not specified (defaulted to zero)
