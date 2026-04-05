@@ -1,3 +1,6 @@
+## Apr 2026
+- Fixed corner cases with staging smarts fired in Test Mode getting a target beyond their intended range and being ignored by PD
+
 ## Mar 2026
 - Fixed exploit with painted targets going out of range still being targeted by smarts (Thanks Merii!)
 - Fixed frags losing manual mode information causing oddities with painter vs manual mode
