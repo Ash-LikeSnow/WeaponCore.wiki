@@ -3,7 +3,7 @@
 - Fixed corner case of TargetClosest and TargetSubsystems combining to do an excessive number of raycasts, hurting performance
 - Added debug message to help identify missing AmmoMagazine definitions
 - Added new optional modifier to make weapons less accurate against SG (primarily for big capital ship grade weapons)
-- Updated to loading process to only work when weapon is working (on and powered)
+- Updated loading process to only work when weapon is working (on and powered)
 
 ## Mar 2026
 - Fixed exploit with painted targets going out of range still being targeted by smarts (Thanks Merii!)
