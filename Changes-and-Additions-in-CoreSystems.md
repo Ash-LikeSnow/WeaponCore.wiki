@@ -4,6 +4,8 @@
 - Added debug message to help identify missing AmmoMagazine definitions
 - Added new optional modifier to make weapons less accurate against SG (primarily for big capital ship grade weapons)
 - Updated loading process to only work when weapon is working (on and powered)
+- Fix issue where default -1 large/small multipliers resulted in healing NerdShields
+
 
 ## Mar 2026
 - Fixed exploit with painted targets going out of range still being targeted by smarts (Thanks Merii!)
