@@ -38,6 +38,8 @@ Multi-Turret Creation (Page in Progress)
 
 [Weapon - Definition Priority](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-%E2%80%90-Definition-Priority-System)
 
+[Weapon - PD Tag System](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-%E2%80%90-PD-Tag-System)
+
 ***
 
 ## Ammo Configuration
