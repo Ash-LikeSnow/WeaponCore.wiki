@@ -36,6 +36,8 @@ Multi-Turret Creation (Page in Progress)
 
 [Weapon - Heat](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-%E2%80%90-Heat)
 
+[Weapon - Definition Priority](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Weapon-%E2%80%90-Definition-Priority-System)
+
 ***
 
 ## Ammo Configuration
