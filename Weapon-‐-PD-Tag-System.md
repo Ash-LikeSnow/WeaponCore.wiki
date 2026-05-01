@@ -11,8 +11,8 @@ Additionally, it is possible to let users assign them individually, and this is 
 - This UI requires advanced settings to be on to be shown.
 
 For ammos, most of these tags are manually defined and assigned in `ProjectileTags.cs` files, although WC automatically defines a couple based on a projectile's guidance type:
-`wc:dumb` - set if GuidanceType = None
-`wc:smart` - set if GuidanceType = Smart
-`wc:drone` - set if GuidanceType = DroneAdvanced
-`wc:mine` - set if GuidanceType is any of the mine types
-`wc:travelto` - set if GuidanceType = TravelTo
+- `wc:dumb` - set if GuidanceType = None
+- `wc:smart` - set if GuidanceType = Smart
+- `wc:drone` - set if GuidanceType = DroneAdvanced
+- `wc:mine` - set if GuidanceType is any of the mine types
+- `wc:travelto` - set if GuidanceType = TravelTo
