@@ -5,6 +5,9 @@
 - Added new optional modifier to make weapons less accurate against SG (primarily for big capital ship grade weapons)
 - Updated loading process to only work when weapon is working (on and powered)
 - Fix issue where default -1 large/small multipliers resulted in healing NerdShields
+- Improved heat bar graphic to help convey how long something takes to cool down from overheat (will be red and decrement heat level)
+- Added PD Tag System to weapon config (see wiki)
+- Added Weapon Definition Priority system (see wiki)
 
 
 ## Mar 2026
