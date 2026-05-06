@@ -20,18 +20,19 @@ Animations, function via subpart motion, this means all your animations are base
 ## Animation Definition Creation
 
 **"**
-```
-    WeaponAnimationSets = new[]
-            {
-          new PartAnimationSetDef
-                {
-                    SubpartId = Names("SubpartName", "SubpartNameIIExample"),
-                    BarrelId = "Any", //only used for firing events, use "Any" for all muzzles, muzzle triggers only this animation if not Any
-                    AnimationDelays = Delays(FiringDelay : 15, ReloadingDelay: 0, OverheatedDelay: 0, TrackingDelay: 30, LockedDelay: 0, OnDelay: 60, OffDelay: 30, BurstReloadDelay: 0, OutOfAmmoDelay: 0, PreFireDelay: 0),//Delay before animation starts
-                    Reverse = Events(),
-					TriggerOnce = Events(Tracking, StopTracking),
-                    Loop = Events(),
-                    EventMoveSets = new Dictionary<PartAnimationSetDef.EventTriggers, RelMove[]>
+```cs
+WeaponAnimationSets = new[]
+{
+new PartAnimationSetDef
+    {
+        SubpartId = Names("SubpartName", "SubpartNameIIExample"),
+        BarrelId = "Any", //only used for firing events, use "Any" for all muzzles, muzzle triggers only this animation if not Any
+        AnimationDelays = Delays(FiringDelay : 15, ReloadingDelay: 0, OverheatedDelay: 0, TrackingDelay: 30, LockedDelay: 0, OnDelay: 60, OffDelay: 30, BurstReloadDelay: 0, OutOfAmmoDelay: 0, PreFireDelay: 0),//Delay before animation starts
+        Reverse = Events(),
+        TriggerOnce = Events(Tracking, StopTracking),
+        Loop = Events(),
+        EventMoveSets = new Dictionary<PartAnimationSetDef.EventTriggers, RelMove[]>()
+        {
 ```
 **"**
 
@@ -43,27 +44,30 @@ Events, will be explained shortly, but are in the "MoveSet" definition when writ
 
 Delays, are in Ticks, and are used to create gaps between animations, delays between firing the animation & the event trigger
 
-
-***
-
-
-
 These animations are activated by triggers, IE Event types.
 
-## Event Types
-        
-*         Reloading,
-*         Firing,
-*         Tracking,
-*         Overheated,
-*         TurnOn,
-*         TurnOff,
-*         BurstReload,
-*         OutOfAmmo,
-*         PreFire,
-*         EmptyOnGameLoad,
-*         StopFiring,
-*         StopTracking
+## Event Types      
+* Reloading
+* Firing
+* Tracking
+* Overheated
+* TurnOn
+* TurnOff
+* BurstReload
+* NoMagsToLoad
+* PreFire
+* EmptyOnGameLoad
+* StopFiring
+* StopTracking
+* LockDelay
+* Init
+* Homing
+* TargetAligned
+* WhileOn
+* TargetRanged100
+* TargetRanged75
+* TargetRanged50
+* TargetRanged25
 
 Each of these Event types, react to specific situations, your weapon or block (Armor system supports animations), encounters.
 
@@ -86,23 +90,23 @@ Events, are used in the Header of an MoveSet, and are what set-off \ Activate sa
 This is the Start of the MoveSet Area, do not delete or modify this line.
 
 **"**
-```
- [Tracking] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
-                            {
-                                new RelMove
-                                {
-                                    CenterEmpty = "",
-                                    EmissiveName = "", //EmissiveName: from above Emissives definitions, TurnOn TurnOff
-                                    TicksToMove = 60, //number of ticks to complete motion, 60 = 1 second
-                                    MovementType = Linear,
-                                   LinearPoints = new[]
-                                    {
-                                        Transformation(0, 2f, 0), //linear movement
-                                    },
-                                    Rotation = Transformation(0, 0, 0), //degrees
-                                    RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
-                                },
-                            },
+```cs
+        [Tracking] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
+        {
+            new RelMove
+            {
+                CenterEmpty = "",
+                EmissiveName = "", //EmissiveName: from above Emissives definitions, TurnOn TurnOff
+                TicksToMove = 60, //number of ticks to complete motion, 60 = 1 second
+                MovementType = Linear,
+                LinearPoints = new[]
+                {
+                    Transformation(0, 2f, 0), //linear movement
+                },
+                Rotation = Transformation(0, 0, 0), //degrees
+                RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
+            },
+        },
 ```
 **"**
 
@@ -112,23 +116,23 @@ This one is controlled by the "Tracking" Event, which means once the Turret has 
 It moves, the Subpart Upwards (X, Y, Z) by 2 meters.
 
 **"**
-``` 
-[StopTracking] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
-                            {
-                                new RelMove
-                                {
-                                    CenterEmpty = "",
-                                    EmissiveName = "", //EmissiveName: from above Emissives definitions, TurnOn TurnOff
-                                    TicksToMove = 60, //number of ticks to complete motion, 60 = 1 second
-                                    MovementType = Linear,
-                                    LinearPoints = new[]
-                                    {
-                                        Transformation(0, -2f, 0), //linear movement
-                                    },
-                                    Rotation = Transformation(0, 0, 0), //degrees
-                                    RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
-                                },
-                            },
+``` cs
+        [StopTracking] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
+        {
+            new RelMove
+            {
+                CenterEmpty = "",
+                EmissiveName = "", //EmissiveName: from above Emissives definitions, TurnOn TurnOff
+                TicksToMove = 60, //number of ticks to complete motion, 60 = 1 second
+                MovementType = Linear,
+                LinearPoints = new[]
+                {
+                    Transformation(0, -2f, 0), //linear movement
+                },
+                Rotation = Transformation(0, 0, 0), //degrees
+                RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
+            },
+        },
 ```
 **"**
 
@@ -141,35 +145,33 @@ Without the "TriggerOnce", this animation in such a situation, could move the su
 **Not all animations need a trigger-once, such as barrel-spinners, but it is something you need to consider.**
 
 **"**
-```
-     EventMoveSets = new Dictionary<PartAnimationSetDef.EventTriggers, RelMove[]>
-                    {
-                        [Firing] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
-                            {
-                                new RelMove
-                                {
-                                    CenterEmpty = "",
-                                    EmissiveName = "", //EmissiveName: from above Emissives definitions, TurnOn TurnOff
-                                    TicksToMove = 5, //number of ticks to complete motion, 60 = 1 second
-                                    MovementType = Linear,
-                                    LinearPoints = new XYZ[0],
-                                    Rotation = Transformation(0, 0,  300f), //degrees
-                                    RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
-                                },
-                            },
-                        [StopFiring] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
-                            {
-                                new RelMove
-                                {
-                                    CenterEmpty = "",
-                                    EmissiveName = "", //EmissiveName: from above Emissives definitions, TurnOn TurnOff
-                                    TicksToMove = 1, //number of ticks to complete motion, 60 = 1 second
-                                    MovementType = Linear,
-                                    LinearPoints = new XYZ[0],
-                                    Rotation = Transformation(0, 0, 0f), //degrees
-                                    RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
-                                },
-                            },
+```cs
+        [Firing] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
+        {
+            new RelMove
+            {
+                CenterEmpty = "",
+                EmissiveName = "", //EmissiveName: from above Emissives definitions, TurnOn TurnOff
+                TicksToMove = 5, //number of ticks to complete motion, 60 = 1 second
+                MovementType = Linear,
+                LinearPoints = new XYZ[0],
+                Rotation = Transformation(0, 0,  300f), //degrees
+                RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
+            },
+        },
+        [StopFiring] = new[] //Firing, Reloading, etc, see Possible Events,  define a new[] for each
+        {
+            new RelMove
+            {
+                CenterEmpty = "",
+                EmissiveName = "", //EmissiveName: from above Emissives definitions, TurnOn TurnOff
+                TicksToMove = 1, //number of ticks to complete motion, 60 = 1 second
+                MovementType = Linear,
+                LinearPoints = new XYZ[0],
+                Rotation = Transformation(0, 0, 0f), //degrees
+                RotAroundCenter = Transformation(0, 0, 0), //degrees, rotation is around CenterEmpty
+            },
+        },
 ```
 **"**
 
@@ -184,54 +186,51 @@ The "StopFiring" event, is on an "0" Degree rotation, to stop the rotation, use 
 
 
 **"**
-```
-     [Firing] =
-                            new[] //Firing, Reloading, Overheated, Tracking, On, Off, BurstReload, OutOfAmmo, PreFire define a new[] for each
-                            {
-                                new RelMove
-                                {
-                                    CenterEmpty = "",
-                                    TicksToMove = 1, //number of ticks to complete motion, 60 = 1 second
-                                    MovementType = Hide,
-                                    LinearPoints = new[]
-                                    {
-                                        Transformation(0, 0, 0), //linear movement
-                                    },
-                                    Rotation = Transformation(0, 0, 0), //degrees
-                                    RotAroundCenter = Transformation(0, 0, 0), //degrees
-                                },
-
-
-                            },
-                        [Reloading] =
-                            new[] //Firing, Reloading, Overheated, Tracking, Locked, OnOff define a new[] for each
-                            {
-                                new RelMove
-                                {
-                                    CenterEmpty = "",
-                                    TicksToMove = 1180, //number of ticks to complete motion, 60 = 1 second
-                                    MovementType = Delay,
-                                    LinearPoints = new[]
-                                    {
-                                        Transformation(0, 0, 0), //linear movement
-                                    },
-                                    Rotation = Transformation(0, 0, 0), //degrees
-                                    RotAroundCenter = Transformation(0, 0, 0), //degrees
-                                },
-                                new RelMove
-                                {
-                                    CenterEmpty = "",
-                                    TicksToMove = 1, //number of ticks to complete motion, 60 = 1 second
-                                    MovementType = Show,
-                                    LinearPoints = new[]
-                                    {
-                                        Transformation(0, 0, 0), //linear movement
-                                    },
-                                    Rotation = Transformation(0, 0, 0), //degrees
-                                    RotAroundCenter = Transformation(0, 0, 0), //degrees
-                                },
-                                
-                            },
+```cs
+        [Firing] =
+        new[] //Firing, Reloading, Overheated, Tracking, On, Off, BurstReload, OutOfAmmo, PreFire define a new[] for each
+        {
+            new RelMove
+            {
+                CenterEmpty = "",
+                TicksToMove = 1, //number of ticks to complete motion, 60 = 1 second
+                MovementType = Hide,
+                LinearPoints = new[]
+                {
+                    Transformation(0, 0, 0), //linear movement
+                },
+                Rotation = Transformation(0, 0, 0), //degrees
+                RotAroundCenter = Transformation(0, 0, 0), //degrees
+            },
+        },
+        [Reloading] =
+        new[] //Firing, Reloading, Overheated, Tracking, Locked, OnOff define a new[] for each
+        {
+            new RelMove
+            {
+                CenterEmpty = "",
+                TicksToMove = 1180, //number of ticks to complete motion, 60 = 1 second
+                MovementType = Delay,
+                LinearPoints = new[]
+                {
+                    Transformation(0, 0, 0), //linear movement
+                },
+                Rotation = Transformation(0, 0, 0), //degrees
+                RotAroundCenter = Transformation(0, 0, 0), //degrees
+            },
+            new RelMove
+            {
+                CenterEmpty = "",
+                TicksToMove = 1, //number of ticks to complete motion, 60 = 1 second
+                MovementType = Show,
+                LinearPoints = new[]
+                {
+                    Transformation(0, 0, 0), //linear movement
+                },
+                Rotation = Transformation(0, 0, 0), //degrees
+                RotAroundCenter = Transformation(0, 0, 0), //degrees
+            },
+        },
 ```
 **"**
 
@@ -243,24 +242,22 @@ The TickstoMove, in this case, is the speed of the concealment.
 
 
 **"**
-```
-[EmptyOnGameLoad] = new[] //Firing, Reloading, Overheated, Tracking, On, Off, BurstReload, OutOfAmmo, PreFire, EmptyOnGameLoad define a new[] for each
-                        {
-                            new RelMove
-                            {
-                                CenterEmpty = "",
-                                TicksToMove = 1, //number of ticks to complete motion, 60 = 1 second
-                                MovementType = Hide,
-                                LinearPoints = new[]
-                                {
-                                    Transformation(0, 0, 0), //linear movement
-                                },
-                                Rotation = Transformation(0, 0, 0), //degrees
-                                RotAroundCenter = Transformation(0, 0, 0), //degrees
-                            },
-
-
-                        },
+```cs
+        [EmptyOnGameLoad] = new[] //Firing, Reloading, Overheated, Tracking, On, Off, BurstReload, OutOfAmmo, PreFire, EmptyOnGameLoad define a new[] for each
+        {
+            new RelMove
+            {
+                CenterEmpty = "",
+                TicksToMove = 1, //number of ticks to complete motion, 60 = 1 second
+                MovementType = Hide,
+                LinearPoints = new[]
+                {
+                    Transformation(0, 0, 0), //linear movement
+                },
+                Rotation = Transformation(0, 0, 0), //degrees
+                RotAroundCenter = Transformation(0, 0, 0), //degrees
+            },
+        },
 ```
 **"**
 

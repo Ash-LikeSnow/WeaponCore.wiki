@@ -95,7 +95,7 @@ The turret will now, no longer have Keen's AI, which will fight with WeaponCore.
 
 ***
 
-```
+```xml
 <Definition xsi:type="MyObjectBuilder_ConveyorSorterDefinition">
 <Id>
 <TypeId>ConveyorSorter</TypeId>
@@ -148,7 +148,7 @@ Sorter Cubeblock Example
 
 ***
 
-```
+```xml
    <Definition xsi:type="MyObjectBuilder_LargeTurretBaseDefinition">
       <Id>
         <TypeId>LargeMissileTurret</TypeId>

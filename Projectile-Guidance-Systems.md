@@ -6,7 +6,7 @@
 - SmartDetectTravelTo, DetectSmart, DetectFixed:  Mines.  Explore and let me know
 
 ## Total Acceleration
-- Total acceleration is usable on all guidance types.  It limits how much acceleration (in m/s) can be applied, and counts BOTH straight line acceleration and turning.  Note that drag is not modelled, and projectiles do not constantly "thrust."
+- Total acceleration is usable on `Smart` ammos.  It limits how much acceleration (in m/s) can be applied, and counts BOTH straight line acceleration and turning.  Note that drag is not modelled, and projectiles do not constantly "thrust."
 
 ## Smart Steering
 - Aggressiveness should ideally be between 3 and 5, and alters the turn rate to match bearing.  Read up on proportional nav, aggressiveness is the N or proportionality constant.
