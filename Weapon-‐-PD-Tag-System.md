@@ -6,6 +6,7 @@ For turrets, tags can be "hardcoded" defined in `Targeting.ProjectileTagsList`, 
 - `WhitelistOr` - the weapon will ONLY fire at a projectile if it has atleast one of the above tags
 - `WhitelistAnd` - the weapon will ONLY fire at a projectile if it has ALL of the above tags
 (where above tags refers to `Targeting.ProjectileTagsList`)
+
 Additionally, it is possible to let users assign them individually, and this is done through the `Hardpoint.Ui.UiSetTags` settings. `Enable` enables this to happen, `UiSetTags.ProjectileTagsList` is the list of tags that are either the only ones allowable, or blocked from being set by the user, depending on whether `ListIsBlacklist` (if true then they are the ones being blocked from being set). `AllowUserWhitelistChange` adds a dropdown menu to set the meaning of the lists, effectively giving them control over `ProjectileTagsMeaning` from above.
 - The two lists operate in tandem but are only interpeted as the same things. This means that the hardcoded list will be joined with whatever values the user set based on `ProjectileTagsMeaning` to filter targets.
 - This UI requires advanced settings to be on to be shown.
