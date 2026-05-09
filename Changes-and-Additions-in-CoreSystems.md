@@ -1,3 +1,11 @@
+## May 2026
+- Fixed Approaches end condition 3 not actually working (& refactored approach condition code to NOT inline these)
+- Fixed Approaches condition Or always returning true if condition 1 or 2 was Ignore
+- Fixed Approaches UpOriginDirection using OriginForward rather than OriginUp
+- Fixed log init errors not showing properly and an OOM exception caused when moving logs that were too big
+- Fixed issue where projectiles would fail to remove themselves from their target's Seeker list if they were killed
+- Fixed idle power requirement not applying right when a weapon is built/placed
+
 ## Apr 2026
 - Fixed corner cases with staging smarts fired in Test Mode getting a target beyond their intended range and being ignored by PD
 - Fixed corner case of TargetClosest and TargetSubsystems combining to do an excessive number of raycasts, hurting performance
