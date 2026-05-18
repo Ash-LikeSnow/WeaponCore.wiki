@@ -5,6 +5,7 @@
 - Fixed log init errors not showing properly and an OOM exception caused when moving logs that were too big
 - Fixed issue where projectiles would fail to remove themselves from their target's Seeker list if they were killed
 - Fixed idle power requirement not applying right when a weapon is built/placed
+- Added bool in approaches to define if the current stage should invoke "docking" (suppresses EoL and frag spawning)
 
 ## Apr 2026
 - Fixed corner cases with staging smarts fired in Test Mode getting a target beyond their intended range and being ignored by PD
