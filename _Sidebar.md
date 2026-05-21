@@ -82,3 +82,7 @@ Multi-Turret Creation (Page in Progress)
 ## Animation System
 
 [Animation Basics](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Animation-Basics)
+
+## WC APIs
+
+[Mod API](https://github.com/Ash-LikeSnow/WeaponCore/wiki/WC-Mod-API)
