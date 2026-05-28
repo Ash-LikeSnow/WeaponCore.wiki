@@ -1,5 +1,7 @@
 This is a much more in depth and configurable system which allows for multiple lines, trails, and even individual tris/quads to be drawn in any orientation relative to the projectile. Performance wise this has slightly more overhead than the current system for a line/a trail, but allows for simplistic distance-based LODs to be setup along with cutting trail billboard counts down using `DelayBetweenSpawns`.
 
+Note that this system is not tested and is likely not compatible with beams.
+
 This system can be used with the previous `LineDef` without issue, and you may want to use both in certain scenarios as the new system lacks width/color random variance currently.
 (the two systems are completely separate implementation-wise)
 
