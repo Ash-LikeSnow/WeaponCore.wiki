@@ -109,7 +109,7 @@ Make sure you have selected a category AND turn "Target Subsystems" on
 
 * Steering: Gyros and cockpits that you can control a ship from (this would exclude generic seats)
 
-* Thrust:  Thrusters, obviously.  Weapon-based thrusters like afterburners will not be included in this category
+* Thrust: Keen thrusters. Weapon-based thrusters like afterburners will not be included in this category
 
 * Utility: Custom upgrade modules (like Defense Shield emitters), Antennas (radio or laser), Remote Controls, Ship Tools, Medical Rooms, or Cameras.
 

@@ -7,6 +7,12 @@
 - Fixed idle power requirement not applying right when a weapon is built/placed
 - Added bool in approaches to define if the current stage should invoke "docking" (suppresses EoL and frag spawning)
 - Fixed uint overflow in logic that added time to weapons reloading that were turned off
+- Fixed TimedSpawns sometimes spawning projectiles in incorrect places if LastHit was set
+- Fixed clients being able to spoof who they were (switched to `RegisterSecureMessageHandler`)
+- Reduced network load slightly
+- Fixed appraoch `Spawn` condition not reutnring true if it's Operator was `Or`
+- Added a new alternate graphics system for ammos - see this [wiki page](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo%E2%80%90%E2%80%90%E2%80%90Audio%E2%80%90Visual%E2%80%90Advanced%E2%80%90Billboards) for more information
+- Added several new settings to further specify model orientation during approaches - see the bottom of this [wiki page](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Approaches-Detailed) for more information.
 
 ## Apr 2026
 - Fixed corner cases with staging smarts fired in Test Mode getting a target beyond their intended range and being ignored by PD

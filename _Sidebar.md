@@ -61,12 +61,12 @@ Multi-Turret Creation (Page in Progress)
 [Ammo - Guidance System (Homing, Mines, Self-Guided)](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Projectile-Guidance-Systems)
 
 [Ammo - Approaches Overview](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Approaches-Overview)
-
 [Ammo - Approaches Detailed](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Approaches-Detailed)
 
 [Ammo - Drone Config](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Drone-Config)
 
 [Ammo - Audio Visual](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo---Audio-Visual)
+[Ammo - Audio Visual - Advanced Billboards](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo%E2%80%90%E2%80%90%E2%80%90Audio%E2%80%90Visual%E2%80%90Advanced%E2%80%90Billboards)
 
 
 ***

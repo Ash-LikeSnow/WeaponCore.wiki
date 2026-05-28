@@ -1,4 +1,4 @@
-# The Definition Priority System (put on wiki)
+# The Definition Priority System
 Previously:
 Having multiple weapon definitions on the same block with the same part name would crash WC during setup as there were duplicate weapons essentially. This meant that in order to modify a WC mod, you had to either copy the entire mod and get permission from the mod author, or use WC server overrides, which do not contain every variable and cannot add new ammo types. It has also meant that WC vanilla replacers required some way of telling WC not to load its own vanilla replacer, and this was done through a WCVanilla name tag or file. Even then, loading multiple WC vanilla replacers would crash even if they were say bundled as a larger modpack.
 

@@ -8,4 +8,4 @@ Download the zip from Git, and extract it to C:\Users\{username}\AppData\Roaming
 
 **"when do I need to update coreparts and why?"**
 
-Always!  CoreParts will have compatibility updates in sync with new features or bugfixes implemented in CoreSystems.
+Always! CoreParts will have compatibility updates in sync with new features or bugfixes implemented in CoreSystems.

@@ -335,6 +335,8 @@ This allows for lightning-like effects on the base tracer, NOT trail.
 * MinLength and MaxLength determine the minimum and maximum length between segments. Note that smaler values on large tracers mean that many more billboards are used per projectile, see above. Divide Tracer.Length by MinLength to get the maximum amount of billboards seen per tick.
 * Note: The segmentation starts at the back of the projectile (or start of the beam) and so long as there is some distance left of the tracer to cover with OffsetEffect then it will fill it without regard to how much distance is left. In other words, this effect can overshoot the front of the projectile (or end of the beam).
 
+## Advanced Billboard Section
+- See [the advanced billboard page](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Ammo%E2%80%90%E2%80%90%E2%80%90Audio%E2%80%90Visual%E2%80%90Advanced%E2%80%90Billboards).
 
 ***
 

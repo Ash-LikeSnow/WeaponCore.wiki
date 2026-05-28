@@ -46,15 +46,15 @@ There is an additional group of effects, collectively called EWAR, that can be u
 
 
 ## **Beam Section**
-- Weapon RPM should be 3600 for "laser" type constant effects.
-- VirtualBeams and OneParticle should be used (true) for optimal performance. Note that VirtualBeams will require Pattern setups.
-- Beams that should interact with asteroids should have FakeVoxelHitTicks > 0 to avoid lag - Raycasting into voxels is incredibly performance intensive. 
+- Weapon RPM should be 3600 for "laser" type constant effects. Otherwise, make sure to put a trail w/ decent `TimeRendered` on the beam to avoid flashing lights.
+- `VirtualBeams` and `OneParticle` should be used (true) for optimal performance. Note that `VirtualBeams` will require Pattern setups.
+- Beams that should interact with asteroids should have `FakeVoxelHitTicks` > 0 to avoid lag - Raycasting into voxels is incredibly performance intensive. 
 
 ## **Trajectory Section**
-- Please set a MaxLifeTime!  Since projectiles inherit ship velocities, you can accidentally make a projectile that sits in space "forever"
-- TotalAcceleration is essentially dV, used for **both** accel and turning. Only works with Smart ammos.
-- GravityMultiplier >0 will allow a projectile to experience gravity.  Low values, like 0.20, can be used to have a projectile slowly fall, whereas higher values can give a greatly exaggerated arc.  Artificial gravity does nothing to projectiles. Because Keen gravity falls off to the seventh power, "normal" gravity arc math is adopted by WC.  This means the gravity amount/direction can't be updated after firing.
-- DeaccelRate: Only works for mines and EWAR projectiles.  Any value >0 will cause the projectile to slow based upon acceleration (must be >0 to work) to stop at max trajectory.  Make sure max life time is long enough for projectile to slow, or oddities may occur.
+- Please set a `MaxLifeTime`!  Since projectiles inherit ship velocities, you can accidentally make a projectile that sits in space "forever"
+- `TotalAcceleration` is essentially deltaV, used for **both** accel and turning. Only works with Smart ammos, and does NOT account for gravity.
+- `GravityMultiplier` > 0 will allow a projectile to experience gravity.  Low values, like 0.20, can be used to have a projectile slowly fall, whereas higher values can give a greatly exaggerated arc.  Artificial gravity does nothing to projectiles. Because Keen gravity falls off to the seventh power, "normal" gravity arc math is adopted by WC.  This means the gravity amount/direction can't be updated after firing.
+- `DeaccelRate`: Only works for mines and EWAR projectiles.  Any value >0 will cause the projectile to slow based upon acceleration (must be >0 to work) to stop at max trajectory.  Make sure max life time is long enough for projectile to slow, or oddities may occur.
 
 Visit the [Ammo - Guidance System (Homing, Mines, Self-Guided)](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Projectile-Guidance-Systems)
  for details on smarts and guidance types.
