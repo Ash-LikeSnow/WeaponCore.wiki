@@ -1,3 +1,6 @@
+## Jun 2026
+- Fixed input conflict with Proximity Entry that could cause target scrolling to fail
+
 ## May 2026
 - Fixed Approaches end condition 3 not actually working (& refactored approach condition code to NOT inline these)
 - Fixed Approaches condition Or always returning true if condition 1 or 2 was Ignore
