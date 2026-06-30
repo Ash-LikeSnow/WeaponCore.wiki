@@ -1,5 +1,6 @@
 ## Jun 2026
 - Fixed input conflict with Proximity Entry that could cause target scrolling to fail
+- Fixed AimTolerance bug hunting accidentally blocking VLS style anti-projectile weapons.  They'll now properly use their AimTolerance to auto-engage projectiles.
 
 ## May 2026
 - Fixed Approaches end condition 3 not actually working (& refactored approach condition code to NOT inline these)
