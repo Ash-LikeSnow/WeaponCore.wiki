@@ -1,6 +1,9 @@
 ## Jun 2026
 - Fixed input conflict with Proximity Entry that could cause target scrolling to fail
 - Fixed AimTolerance bug hunting accidentally blocking VLS style anti-projectile weapons.  They'll now properly use their AimTolerance to auto-engage projectiles.
+- Added Mod and PB API methods to get current and max weapon heat levels.  Added Mod API method to set weapon heat level
+- Fixed faction-colored AV not working correctly if the faction color was black
+- Added new command "/wc cs" to check global shooting permission in game.
 
 ## May 2026
 - Fixed Approaches end condition 3 not actually working (& refactored approach condition code to NOT inline these)
