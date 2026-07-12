@@ -1,5 +1,8 @@
 The converter mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3763050326
 
+## DESCRIPTION
+Adding this mod to a save game will attempt to convert any vanilla-based block weapons within all mods to a WeaponCore-compatible format, allowing you to combine them with WeaponCore weapon mods. It currently is not compatible with Vanilla+ weapons.
+
 ## LIMITATIONS/NOTES
 ### THIS TRANSLATES VANILLA STATS ONLY! Vanilla+ stats will BE IGNORED
 - Missile Richochets will be ignored: WC lacks them entirely
