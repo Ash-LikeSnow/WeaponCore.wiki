@@ -14,6 +14,8 @@
 
 * [Vanilla Replacers](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Vanilla-Replacers)
 
+* [Vanilla Converter](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Vanilla-Converter)
+
 * [Distributed Fire Control Settings](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Fire-Control)
 
 ***
