@@ -1,8 +1,11 @@
-Enables itself when in the presence of: https://steamcommunity.com/sharedfiles/filedetails/?id=3763050326
+The converter mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3763050326
+
+## DESCRIPTION
+Adding this mod to a save game will attempt to convert any vanilla-based block weapons within all mods to a WeaponCore-compatible format, allowing you to combine them with WeaponCore weapon mods. It currently is not compatible with Vanilla+ weapons.
 
 ## LIMITATIONS/NOTES
 ### THIS TRANSLATES VANILLA STATS ONLY! Vanilla+ stats will BE IGNORED
-- Missile Richochets will be ignored; WC lacks them entirely
+- Missile Richochets will be ignored: WC lacks them entirely
 - Weapon setting `DeviateShotAngleAiming` will be ignored
 - Missile weapons with acceleration will always start from 0m/s.
 	- If there is no acceleration specified and skip acceleration is false, then acceleration will be set to 0.001m/s², starting from 0m/s velocity.
