@@ -1,3 +1,6 @@
+## Jul 2026
+- Added opt-in vanilla conversion (see https://github.com/Ash-LikeSnow/WeaponCore/wiki/Vanilla-Converter)
+
 ## Jun 2026
 - Fixed input conflict with Proximity Entry that could cause target scrolling to fail
 - Fixed AimTolerance bug hunting accidentally blocking VLS style anti-projectile weapons.  They'll now properly use their AimTolerance to auto-engage projectiles.
