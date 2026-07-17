@@ -12,6 +12,8 @@
 
 * [Distributed Fire Control Settings](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Fire-Control)
 
+* [Example Mods for Development](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Example-Mods)
+
 ***
 
 ## Weapon Configuration
