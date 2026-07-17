@@ -1,5 +1,6 @@
 ## Jul 2026
 - Added opt-in vanilla conversion (see https://github.com/Ash-LikeSnow/WeaponCore/wiki/Vanilla-Converter)
+- Fixed terminal desync when using SetWeaponHeat
 
 ## Jun 2026
 - Fixed input conflict with Proximity Entry that could cause target scrolling to fail
