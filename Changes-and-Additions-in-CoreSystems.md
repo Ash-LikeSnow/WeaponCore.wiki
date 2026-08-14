@@ -1,3 +1,6 @@
+## Aug 2026
+- Fixed inconsistencies in damage cutoff not applying/scaling properly or causing AOE end effects to occur
+
 ## Jul 2026
 - Added opt-in vanilla conversion (see https://github.com/Ash-LikeSnow/WeaponCore/wiki/Vanilla-Converter)
 - Fixed terminal desync when using SetWeaponHeat
