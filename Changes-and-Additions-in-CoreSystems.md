@@ -4,6 +4,7 @@
 - Fixed aim check failing on cockpit/couch/seat blocks where the raycheck did not touch any colliders
 - Added more options to damage cutoff for projectiles
 - Streamlined terminal changes and addressed desync between clients with certain settings
+- Added support for ToolCore, now categorizes ToolCore tools as Utility subtype, consistent with vanilla tools
 
 ## Jul 2026
 - Added opt-in vanilla conversion (see https://github.com/Ash-LikeSnow/WeaponCore/wiki/Vanilla-Converter)
