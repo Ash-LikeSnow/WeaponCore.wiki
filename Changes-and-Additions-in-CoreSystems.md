@@ -1,3 +1,7 @@
+## Sep 2026
+- Second attempt at resolving some block types being able to fire even if they don't have enough power
+- WC Warhead terminal and hotbar touchups/text changes for clarity.  Added hotbar actions to start/stop countdown and show remaining time
+
 ## Aug 2026
 - Fixed inconsistencies in damage cutoff not applying/scaling properly or causing AOE end effects to occur
 - Added new armor def options such as sacrificial plates (think ERA) and minimum threshold for any damage to occur
