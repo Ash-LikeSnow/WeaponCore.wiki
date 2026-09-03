@@ -1,6 +1,12 @@
 ## Sep 2026
-- Second attempt at resolving some block types being able to fire even if they don't have enough power
+- Fixed some blocks not requiring/consuming idle power if present at world load
 - WC Warhead terminal and hotbar touchups/text changes for clarity.  Added hotbar actions to start/stop countdown and show remaining time
+- Added /wc debugserver, which enables/disables DebugMode for all connected clients and server. Admin only
+- Added a lot of logging, refactored log instances to use a bunch of constants instead of string literals
+- Fixed No LOS client flicker via client killing server replicated targets
+- "fixed" ShootTime subtick race condition (commented out offending code)
+- Fixed SendAdvSyncTargetPacket memory leak
+- Fixed duplicate ProtoInclude for WeaponAmmoPacket
 
 ## Aug 2026
 - Fixed inconsistencies in damage cutoff not applying/scaling properly or causing AOE end effects to occur
