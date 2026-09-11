@@ -9,6 +9,7 @@
 - Fixed SendAdvSyncTargetPacket memory leak
 - Fixed duplicate ProtoInclude for WeaponAmmoPacket
 - Added per-weapon control mode options (IE painter only, auto only, etc)
+- Removed "Energy" magazines from admin item creation menu (they do/did nothing)
 
 ## Aug 2026
 - Fixed inconsistencies in damage cutoff not applying/scaling properly or causing AOE end effects to occur
