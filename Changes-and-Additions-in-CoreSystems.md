@@ -1,3 +1,6 @@
+## Oct 2026
+- Fixed camera channel hotbar actions not showing the current channel, decrease action not appearing, and decrease action not working properly
+
 ## Sep 2026
 - Fixed some blocks not requiring/consuming idle power if present at world load
 - WC Warhead terminal and hotbar touchups/text changes for clarity.  Added hotbar actions to start/stop countdown and show remaining time
