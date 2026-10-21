@@ -99,6 +99,18 @@
 > Accepts decimal values >= 0
 * GravityMultiplier
 > Accepts decimal values >= 0
+* GridSizeLarge (Damage to Largegrids)
+> Accepts decimal values >= -1
+* GridSizeSmall (Damage to Smallgrids)
+> Accepts decimal values >= -1
+* Armor (Damage to Armor)
+> Accepts decimal values >= -1
+* ArmorLight (Damage to Light Armor)
+> Accepts decimal values >= -1
+* ArmorHeavy (Damage to Heavy Armor)
+> Accepts decimal values >= -1
+* ArmorNonArmor (Damage to Non Armor)
+> Accepts decimal values >= -1
 * ShieldModifier
 > Accepts decimal values >= 0
 * ShieldBypass
