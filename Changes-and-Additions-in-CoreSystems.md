@@ -1,5 +1,6 @@
 ## Oct 2026
 - Fixed camera channel hotbar actions not showing the current channel, decrease action not appearing, and decrease action not working properly
+- Added additional server overrides for armor types and grid sizes (thanks official_zealiux!)
 
 ## Sep 2026
 - Fixed some blocks not requiring/consuming idle power if present at world load
