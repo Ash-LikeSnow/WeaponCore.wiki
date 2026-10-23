@@ -1,6 +1,7 @@
 ## Oct 2026
 - Fixed camera channel hotbar actions not showing the current channel, decrease action not appearing, and decrease action not working properly
 - Added additional server overrides for armor types and grid sizes (thanks official_zealiux!)
+- Fixed ammo magazine pull requests sometimes calculating 0 magazines needed for cases where 1 magazine was a significant portion of the inventory space
 
 ## Sep 2026
 - Fixed some blocks not requiring/consuming idle power if present at world load
