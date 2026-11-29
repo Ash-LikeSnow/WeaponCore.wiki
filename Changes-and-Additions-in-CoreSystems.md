@@ -10,6 +10,7 @@
 - Force Reload (in terminal and hotbar) now only appears for weapons with multiple ammo types, or magazines with multiple rounds in them
 - WF3 blocks added to internal definitions with approximate values.  Feedback on guidance settings is welcome
 - Added "Any in block" ammo selection option for weapons with multiple ammo types.  Added weapon def options to make this available and/or default for weapons.
+- Fixed trails sometime spazzing out and connecting between the wrong projectiles
 
 ## Oct 2026
 - Fixed camera channel hotbar actions not showing the current channel, decrease action not appearing, and decrease action not working properly
