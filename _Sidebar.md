@@ -4,6 +4,8 @@
 
 * **[Player Tips/FAQ](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Player-Tips)**
 
+* **[Automaton Update Notes](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Automaton-Update-Key-Notes)**
+
 * [CoreSystems Server Config](https://github.com/Ash-LikeSnow/WeaponCore/wiki/CoreSystems-Server-Config-Options)
 
 * [Vanilla Replacers](https://github.com/Ash-LikeSnow/WeaponCore/wiki/Vanilla-Replacers)
