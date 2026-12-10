@@ -1,3 +1,6 @@
+## Dec 2026
+- Added new options for how to account for launching grid speed on maneuvering smarts
+
 ## Nov 2026
 - Corrected some PB methods that would report range for the subgrid they are on vs the max lock range of the entire ship.
 - Fixed power mode for charging weapons to use any available power.  Weapons with idle power requirements (that do not charge) will need their idle power requirement to be met to be functional.  Weapons using both idle power requirements AND charging will use the charging power group and will be functional if _any_ power is available.
