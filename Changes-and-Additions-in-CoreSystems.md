@@ -1,5 +1,7 @@
 ## Dec 2026
 - Added new options for how to account for launching grid speed on maneuvering smarts
+- Fixed some vanilla weps missing shield damage multipliers
+- Fixed Force Reload hotbar action not appearing for weapons that load multiple magazines
 
 ## Nov 2026
 - Corrected some PB methods that would report range for the subgrid they are on vs the max lock range of the entire ship.
