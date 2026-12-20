@@ -2,6 +2,10 @@
 - Added new options for how to account for launching grid speed on maneuvering smarts
 - Fixed some vanilla weps missing shield damage multipliers
 - Fixed Force Reload hotbar action not appearing for weapons that load multiple magazines
+- Fixed bug with AdvOffsets stacking across multiple fragments (thx Nerd!)
+- Fixed initial targeting raycast that would ignore voxels
+- Fixed accelerating smarts sliding oddly if you were reversing or going lateral relative to the target
+- Corrected MaxLateralThrust not clamping properly (it's max radians per tick)
 
 ## Nov 2026
 - Corrected some PB methods that would report range for the subgrid they are on vs the max lock range of the entire ship.
