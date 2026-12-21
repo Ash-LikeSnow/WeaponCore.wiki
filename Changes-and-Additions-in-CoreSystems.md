@@ -4,8 +4,7 @@
 - Fixed Force Reload hotbar action not appearing for weapons that load multiple magazines
 - Fixed bug with AdvOffsets stacking across multiple fragments (thx Nerd!)
 - Fixed initial targeting raycast that would ignore voxels
-- Fixed accelerating smarts sliding oddly if you were reversing or going lateral relative to the target
-- Corrected MaxLateralThrust not clamping properly (it's max radians per tick)
+- Reverted previous guidance fixes as some mods had values that caused breakage.  Split off a new guidance system allowing Degrees Per Second to be specified with directionality decoupled from velocity vector.
 
 ## Nov 2026
 - Corrected some PB methods that would report range for the subgrid they are on vs the max lock range of the entire ship.
